@@ -1,16 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Property True T">
-  <defs>
-    <linearGradient id="plate" x1="8" y1="0" x2="56" y2="64" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#020617"/>
-      <stop offset="50%" stop-color="#0b1c3d"/>
-      <stop offset="100%" stop-color="#1f5fd4"/>
-    </linearGradient>
-  </defs>
-
-  <!-- jewel plate -->
-  <rect width="64" height="64" rx="15" fill="url(#plate)"/>
-
-  <!-- simple bold capital T -->
-  <rect x="15" y="16" width="34" height="9" rx="1.5" fill="#ffffff"/>
-  <rect x="27" y="16" width="10" height="32" rx="1.5" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Property True">
+  <style>
+    .tile { fill: #04183B; }
+    .mark { fill: #FFFFFF; }
+    .accent { fill: #3B82F6; }
+    @media (prefers-color-scheme: light) {
+      .tile { fill: #F7F9FC; }
+      .mark { fill: #04183B; }
+      .accent { fill: #2159D3; }
+    }
+  </style>
+  <rect class="tile" width="120" height="120" rx="26"/>
+  <g transform="translate(12.8 8.4) scale(0.94)">
+    <path class="mark" d="M 53.367,24.313 L 24.476,41.478 L 24.476,98.387 L 36.193,105.694 L 36.193,48.696 L 53.510,38.449 L 70.230,48.138 L 43.856,63.696 L 43.856,77.675 L 44.011,103.165 L 55.546,96.112 L 55.546,84.120 L 81.879,67.997 L 81.879,41.383 Z"/>
+    <path class="accent" d="M 70.230,48.138 L 70.230,62.014 L 43.856,77.675 L 43.856,63.696 Z"/>
+  </g>
 </svg>

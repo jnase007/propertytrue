@@ -10,8 +10,12 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Manrope:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="icon" href="/assets/favicon.svg?v=t-simple-2" type="image/svg+xml" />
-  <style>
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" href="/assets/favicon.svg?v=logo-vector-1" type="image/svg+xml" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png?v=logo-vector-1" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png?v=logo-vector-1" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=logo-vector-1" />
+<style>
     :root {
       --ink: #0f1114;
       --muted: #6b7280;
@@ -173,16 +177,14 @@
       text-transform: uppercase;
       font-weight: 600;
     }
-    .brand-mark {
-      width: 34px; height: 34px;
-      display: grid; place-items: center;
-      border: 0;
-      border-radius: 8px;
-      overflow: hidden;
-      background: transparent;
-      box-shadow: 0 8px 18px rgba(47,111,237,0.25);
+    .brand-line .brand-logo {
+      display: block;
+      height: 28px;
+      width: auto;
+      max-width: min(280px, 70vw);
+      object-fit: contain;
+      object-position: left center;
     }
-    .brand-mark img { width: 100%; height: 100%; display: block; object-fit: cover; }
     .disclaimer {
       font-size: 0.78rem;
       line-height: 1.45;
@@ -324,7 +326,7 @@
     <!-- 1 Title -->
     <section class="slide photo is-active" data-title="Title" style="background-image:url('/assets/hero-storage.jpg')">
       <div class="slide-inner">
-        <div class="brand-line"><span class="brand-mark" aria-hidden="true"><img src="/assets/pt-mark.svg?v=t-simple-2" alt="" width="44" height="44" /></span> Property True · Confidential Relationship Materials</div>
+        <div class="brand-line"><img class="brand-logo" src="/assets/PropertyTrue-Logo-Dark.svg?v=logo-vector-1" alt="Property True" /><span>Confidential Relationship Materials</span></div>
         <div class="kicker">Latest Offering · Pitch Deck</div>
         <h1>TrueStorage Menifee</h1>
         <p class="lead">Principal co-invest self-storage — land + ~10,000 sq ft ground-up in Menifee / Inland Empire. First chapter of TrueStorage.</p>

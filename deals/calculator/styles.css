@@ -89,6 +89,13 @@ h3 { font-size: 0.92rem; margin: 0.8rem 0 0.35rem; }
   font-size: 0.78rem;
   text-transform: uppercase;
 }
+.brand img {
+  height: 24px;
+  width: auto;
+  max-width: min(230px, 62vw);
+  object-fit: contain;
+  object-position: left center;
+}
 .top-nav { display: flex; gap: 0.9rem; font-weight: 700; font-size: 0.85rem; }
 .wrap { width: min(1180px, calc(100% - 1.4rem)); margin: 0 auto; padding: 1rem 0 3rem; }
 .page-head, .head-actions, .row-actions {
