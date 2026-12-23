@@ -4320,9 +4320,9 @@ main { z-index: 0 !important; }
 }
 .brand-logo {
   display: block;
-  height: 30px;
+  height: 22px;
   width: auto;
-  max-width: min(292px, calc(100vw - 7.25rem));
+  max-width: min(218px, calc(100vw - 7.25rem));
   object-fit: contain;
   object-position: left center;
   flex: 0 0 auto;
@@ -4341,17 +4341,17 @@ body.menu-open .site-header .brand-logo-dark { display: block; }
 .footer-brand img,
 .site-footer .footer-brand img {
   display: block;
-  height: 28px;
+  height: 21px;
   width: auto;
-  max-width: min(260px, 100%);
+  max-width: min(195px, 100%);
   object-fit: contain;
   object-position: left center;
 }
 @media (max-width: 720px) {
-  .brand-logo { height: 24px; max-width: min(230px, calc(100vw - 6.4rem)); }
+  .brand-logo { height: 18px; max-width: min(172px, calc(100vw - 6.4rem)); }
   .footer-brand img,
-  .site-footer .footer-brand img { height: 24px; }
+  .site-footer .footer-brand img { height: 18px; }
 }
 @media (max-width: 380px) {
-  .brand-logo { height: 22px; max-width: min(210px, calc(100vw - 5.8rem)); }
+  .brand-logo { height: 17px; max-width: min(160px, calc(100vw - 5.8rem)); }
 }

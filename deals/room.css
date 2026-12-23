@@ -3,7 +3,7 @@
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Manrope,system-ui,sans-serif}
 a{color:var(--blue)}.hidden{display:none!important}
 .top{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:.55rem .85rem;background:rgba(238,242,247,.96);border-bottom:1px solid var(--line)}
-.brand{font-weight:800;font-size:.75rem;letter-spacing:.05em;color:var(--ink);text-decoration:none;display:flex;gap:.4rem;align-items:center}.brand img{height:22px;width:auto;max-width:min(210px,58vw);object-fit:contain;object-position:left center}.site{color:var(--muted);font-weight:700;font-size:.78rem;text-decoration:none}
+.brand{font-weight:800;font-size:.75rem;letter-spacing:.05em;color:var(--ink);text-decoration:none;display:flex;gap:.4rem;align-items:center}.brand img{height:17px;width:auto;max-width:min(160px,58vw);object-fit:contain;object-position:left center}.site{color:var(--muted);font-weight:700;font-size:.78rem;text-decoration:none}
 .gate{min-height:calc(100dvh - 48px);display:flex;align-items:center;justify-content:center;padding:.75rem}
 .box{width:min(360px,100%);background:#fff;border:1px solid var(--line);border-radius:18px;padding:1.1rem;text-align:center}
 .kicker{color:var(--blue);font-size:.7rem;font-weight:800;letter-spacing:.12em}
