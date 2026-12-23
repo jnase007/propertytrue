@@ -90,9 +90,9 @@ h3 { font-size: 0.92rem; margin: 0.8rem 0 0.35rem; }
   text-transform: uppercase;
 }
 .brand img {
-  height: 24px;
+  height: 18px;
   width: auto;
-  max-width: min(230px, 62vw);
+  max-width: min(172px, 62vw);
   object-fit: contain;
   object-position: left center;
 }
