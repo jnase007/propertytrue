@@ -132,7 +132,7 @@
 
       const foot = document.createElement("div");
       foot.className = "mobile-menu-foot";
-      foot.innerHTML = "<strong>Private Capital</strong>By invitation · Direct relationships · Not a marketplace";
+      foot.innerHTML = "<strong>Private Capital</strong>By invitation · Direct relationships";
 
       shell.appendChild(top);
       shell.appendChild(foot);
