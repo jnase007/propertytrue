@@ -1,0 +1,34 @@
+# Property True
+
+> Property True is a private real estate capital brand for accredited investors and operator partners. Discretion. Discipline. Direct relationships.
+
+Property True (propertytrue.com) is Justin Nassie’s principal brand for private capital conversations, operator partnerships, and storage-forward co-sponsorship. The public site is informational only. It is not an offer or solicitation of securities. Private placements, if any, are made only through confidential documents to qualified investors.
+
+Investor and operator conversations start on the access page. There is no public marketplace, deal board, or invest button.
+
+## Start here
+
+- [Request access](https://propertytrue.com/access.html): Request a private conversation with Property True.
+- [Home](https://propertytrue.com/): Principal real estate capital brand for operators and investors.
+
+## Brand
+
+- [About](https://propertytrue.com/about.html): About Justin Nassie, Principal of Property True — private real estate capital, operator partnerships, and long-horizon investing.
+- [Approach](https://propertytrue.com/approach.html): Direct capital relationships, defined partner roles, honest track record, private process.
+- [Thesis](https://propertytrue.com/thesis.html): Forward thesis: self-storage co-sponsorship built on multifamily partnership experience.
+- [Track record](https://propertytrue.com/track-record.html): Partnered marks stated with precise partner language. Public details stay high-level.
+- [Network](https://propertytrue.com/network.html): Private investor network measured by response quality, not roster size.
+- [Partners](https://propertytrue.com/partners.html): For operators and sponsors: capital relationships without public channel conflict.
+- [Privacy](https://propertytrue.com/privacy.html): Privacy policy for PropertyTrue.com.
+
+## Public TrueStorage pages
+
+- [TrueStorage Menifee](https://propertytrue.com/truestorage-menifee.html): Principal co-invest self-storage overview for Menifee / Inland Empire. Planning stage. Partner-safe public overview only.
+- [Menifee storage plan](https://propertytrue.com/menifee-storage-plan.html): Named concept and design direction for the first self-storage co-invest chapter. Not a public offering.
+- [IE self-storage market brief](https://propertytrue.com/ie-self-storage-market-report.html): Educational Inland Empire / Menifee self-storage market brief. Not an offering.
+
+## Notes for agents
+
+- Full economics, private materials, and operator rooms are not published on this site.
+- robots.txt disallows `/deals/`, `/deals/calculator/`, and `/deals.html`. Do not treat those paths as public content.
+- Contact path: https://propertytrue.com/access.html
