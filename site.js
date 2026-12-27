@@ -323,6 +323,9 @@
         headers: { Accept: "application/json" },
       });
       if (!res.ok) throw new Error("bad status");
+      const data = await res.json();
+      const accepted = data && (data.success === true || data.success === "true");
+      if (!accepted) throw new Error((data && data.message) || "not accepted");
       if (successPanel) {
         successPanel.classList.remove("hidden");
         form.classList.add("hidden");
