@@ -4,7 +4,7 @@
 
 Property True (propertytrue.com) is Justin Nassie’s principal brand for private capital conversations, operator partnerships, and storage-forward co-sponsorship. The public site is informational only. It is not an offer or solicitation of securities. Private placements, if any, are made only through confidential documents to qualified investors.
 
-Investor and operator conversations start on the access page. There is no public marketplace, deal board, or invest button.
+Investor and operator conversations start on the access page.
 
 ## Start here
 
@@ -18,7 +18,7 @@ Investor and operator conversations start on the access page. There is no public
 - [Thesis](https://propertytrue.com/thesis.html): Forward thesis: self-storage co-sponsorship built on multifamily partnership experience.
 - [Track record](https://propertytrue.com/track-record.html): Partnered marks stated with precise partner language. Public details stay high-level.
 - [Network](https://propertytrue.com/network.html): Private investor network measured by response quality, not roster size.
-- [Partners](https://propertytrue.com/partners.html): For operators and sponsors: capital relationships without public channel conflict.
+- [Partners](https://propertytrue.com/partners.html): For operators and sponsors: capital relationships handled privately.
 - [Privacy](https://propertytrue.com/privacy.html): Privacy policy for PropertyTrue.com.
 
 ## Public TrueStorage pages
