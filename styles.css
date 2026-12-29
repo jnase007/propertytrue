@@ -4301,6 +4301,18 @@ main { z-index: 0 !important; }
   color: #c5cddc;
   font-weight: 600;
 }
+.footer-admin-link {
+  margin: 0.7rem 0 0;
+  font-size: 0.75rem;
+  line-height: 1.5;
+}
+.footer-admin-link a {
+  color: #8b95a7;
+  text-decoration: none;
+}
+.footer-admin-link a:hover {
+  color: #c5cddc;
+}
 .mobile-cat-title {
   margin-top: 0.85rem;
   font-size: 0.68rem;
