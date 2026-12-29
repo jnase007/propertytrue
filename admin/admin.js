@@ -282,18 +282,57 @@
       })
       .then(function (data) {
         if (data && data.ok) unlock();
+        else focusPinBox(0);
       })
-      .catch(function () {});
+      .catch(function () {
+        focusPinBox(0);
+      });
   }
 
-  $("adminGateForm").addEventListener("submit", function (event) {
-    event.preventDefault();
+  var pinBoxes = [0, 1, 2, 3].map(function (i) {
+    return $("adminPin" + i);
+  });
+  var pinSubmitting = false;
+
+  function pinValue() {
+    return pinBoxes
+      .map(function (box) {
+        return String(box.value || "").replace(/\D/g, "").slice(0, 1);
+      })
+      .join("");
+  }
+
+  function focusPinBox(index) {
+    var box = pinBoxes[Math.max(0, Math.min(3, index))];
+    if (box) box.focus();
+  }
+
+  function clearPinBoxes() {
+    pinBoxes.forEach(function (box) {
+      box.value = "";
+    });
+    focusPinBox(0);
+  }
+
+  function fillPinBoxes(digits) {
+    var chars = String(digits || "").replace(/\D/g, "").slice(0, 4).split("");
+    pinBoxes.forEach(function (box, i) {
+      box.value = chars[i] || "";
+    });
+    if (chars.length >= 4) submitPin();
+    else focusPinBox(chars.length);
+  }
+
+  function submitPin() {
+    var pin = pinValue();
+    if (pinSubmitting || pin.length < 4) return;
+    pinSubmitting = true;
     $("adminGateErr").textContent = "";
     fetch("/api/admin-auth", {
       method: "POST",
       credentials: "same-origin",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ pin: $("adminPin").value }),
+      body: JSON.stringify({ pin: pin }),
     })
       .then(function (res) {
         return res.json().then(function (data) {
@@ -301,17 +340,69 @@
         });
       })
       .then(function (result) {
+        pinSubmitting = false;
         if (result.ok) {
-          $("adminPin").value = "";
+          clearPinBoxes();
           unlock();
         } else {
           $("adminGateErr").textContent = result.error || "Wrong PIN.";
-          $("adminPin").value = "";
+          clearPinBoxes();
         }
       })
       .catch(function () {
+        pinSubmitting = false;
         $("adminGateErr").textContent = "Could not check PIN.";
+        clearPinBoxes();
       });
+  }
+
+  pinBoxes.forEach(function (box, index) {
+    box.addEventListener("input", function () {
+      var digits = String(box.value || "").replace(/\D/g, "");
+      if (digits.length > 1) {
+        fillPinBoxes(digits);
+        return;
+      }
+      box.value = digits.slice(0, 1);
+      if (box.value && index < 3) focusPinBox(index + 1);
+      if (pinValue().length === 4) submitPin();
+    });
+    box.addEventListener("keydown", function (event) {
+      if (event.key === "Backspace") {
+        if (box.value) {
+          box.value = "";
+          event.preventDefault();
+          return;
+        }
+        if (index > 0) {
+          event.preventDefault();
+          pinBoxes[index - 1].value = "";
+          focusPinBox(index - 1);
+        }
+      }
+      if (event.key === "ArrowLeft" && index > 0) {
+        event.preventDefault();
+        focusPinBox(index - 1);
+      }
+      if (event.key === "ArrowRight" && index < 3) {
+        event.preventDefault();
+        focusPinBox(index + 1);
+      }
+    });
+    box.addEventListener("paste", function (event) {
+      event.preventDefault();
+      var text = "";
+      if (event.clipboardData) text = event.clipboardData.getData("text");
+      fillPinBoxes(text);
+    });
+    box.addEventListener("focus", function () {
+      box.select();
+    });
+  });
+
+  $("adminGateForm").addEventListener("submit", function (event) {
+    event.preventDefault();
+    submitPin();
   });
 
   $("adminLogout").addEventListener("click", function () {
