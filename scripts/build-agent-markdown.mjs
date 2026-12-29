@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Generate lib/agent-markdown.ts from the public HTML pages in sitemap.xml.
- * Skips /deals paths. Run: npm run build:markdown
+ * Run: npm run build:markdown
  */
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -319,9 +319,6 @@ function tsString(value) {
 const pages = {};
 for (const pathname of sitemapPaths()) {
   if (
-    pathname === "/deals.html" ||
-    pathname === "/deals" ||
-    pathname.startsWith("/deals/") ||
     pathname === "/admin" ||
     pathname.startsWith("/admin/")
   ) {

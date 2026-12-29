@@ -1,5 +1,12 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    { "source": "/deals", "destination": "/", "permanent": true },
+    { "source": "/deals/", "destination": "/", "permanent": true },
+    { "source": "/deals.html", "destination": "/", "permanent": true },
+    { "source": "/deals/:path*", "destination": "/", "permanent": true },
+    { "source": "/deals/:path*/", "destination": "/", "permanent": true }
+  ],
   "headers": [
     {
       "source": "/",
