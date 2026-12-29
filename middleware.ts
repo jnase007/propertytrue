@@ -228,6 +228,9 @@ const LIVE_COMMUNITY_PATHS: Record<string, { site: string; folder: string }> = {
   "/costamesa/mesa-verde": { site: "mesaverde", folder: "mesaverde-path" },
   "/costamesa/eastside": { site: "eastside", folder: "eastside-path" },
   "/costamesa/westside": { site: "westside", folder: "westside-path" },
+  "/costamesa/south-coast-metro": { site: "southcoastmetro", folder: "southcoastmetro-path" },
+  "/costamesa/sobeca": { site: "sobeca", folder: "sobeca-path" },
+  "/costamesa/college-park": { site: "collegepark", folder: "collegepark-path" },
 };
 
 function communityPublicPath(pathname: string): { site: string; folder: string; publicPath: string } | null {
