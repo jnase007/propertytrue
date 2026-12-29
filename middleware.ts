@@ -224,10 +224,18 @@ function previewSiteFromPath(pathname: string): { site: string; publicPath: stri
   return { site: "re", publicPath: rest || "/" };
 }
 
-function mesaVerdePublicPath(pathname: string): string | null {
-  if (pathname === "/costamesa/mesa-verde") return "/";
-  if (pathname.startsWith("/costamesa/mesa-verde/")) {
-    return pathname.slice("/costamesa/mesa-verde".length) || "/";
+const LIVE_COMMUNITY_PATHS: Record<string, { site: string; folder: string }> = {
+  "/costamesa/mesa-verde": { site: "mesaverde", folder: "mesaverde-path" },
+  "/costamesa/eastside": { site: "eastside", folder: "eastside-path" },
+  "/costamesa/westside": { site: "westside", folder: "westside-path" },
+};
+
+function communityPublicPath(pathname: string): { site: string; folder: string; publicPath: string } | null {
+  for (const [prefix, target] of Object.entries(LIVE_COMMUNITY_PATHS)) {
+    if (pathname === prefix) return { ...target, publicPath: "/" };
+    if (pathname.startsWith(prefix + "/")) {
+      return { ...target, publicPath: pathname.slice(prefix.length) || "/" };
+    }
   }
   return null;
 }
@@ -262,9 +270,9 @@ export default function middleware(request: Request) {
         headers: { Vary: mergeVary("Accept-Encoding, Host") },
       });
     }
-    const mesaPath = mesaVerdePublicPath(pathname);
-    if (mesaPath) {
-      return serveSite(request, "mesaverde", mesaPath, "mesaverde-path");
+    const communityPath = communityPublicPath(pathname);
+    if (communityPath) {
+      return serveSite(request, communityPath.site, communityPath.publicPath, communityPath.folder);
     }
     if (pathname.startsWith("/costamesa/")) {
       return redirect(`${url.origin}/costamesa`, 302);

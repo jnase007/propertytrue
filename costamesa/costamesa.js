@@ -1,8 +1,10 @@
 (function () {
   const path = location.pathname;
   let previewPrefix = "";
-  if (path === "/costamesa/mesa-verde" || path.startsWith("/costamesa/mesa-verde/")) {
-    previewPrefix = "/costamesa/mesa-verde";
+  const livePaths = ["/costamesa/mesa-verde", "/costamesa/eastside", "/costamesa/westside"];
+  const livePath = livePaths.find((prefix) => path === prefix || path.startsWith(prefix + "/"));
+  if (livePath) {
+    previewPrefix = livePath;
   } else if (path === "/re" || path.startsWith("/re/")) {
     const rest = path === "/re" ? "" : path.slice(3);
     const first = rest.split("/").filter(Boolean)[0];

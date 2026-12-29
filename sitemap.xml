@@ -26,4 +26,10 @@
   <url><loc>https://propertytrue.com/costamesa/mesa-verde/outer-loop</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://propertytrue.com/costamesa/mesa-verde/state-streets</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://propertytrue.com/costamesa/mesa-verde/bird-streets</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://propertytrue.com/costamesa/eastside</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://propertytrue.com/costamesa/eastside/homes</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://propertytrue.com/costamesa/eastside/pockets</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://propertytrue.com/costamesa/westside</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://propertytrue.com/costamesa/westside/homes</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://propertytrue.com/costamesa/westside/pockets</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
 </urlset>
