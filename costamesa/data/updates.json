@@ -1,0 +1,102 @@
+{
+  "updated": "2026-12-29",
+  "note": "Add new items at the top. Every item needs a real source URL and a published or event date. Do not invent listings, prices, reviews, or events.",
+  "news": [
+    {
+      "date": "2026-12-29",
+      "title": "Planning Commission set for a near-total rebuild",
+      "summary": "Five of seven Planning Commission seats are open. Applications for city commissions are due Jan. 11, 2027, at costamesaca.gov/apply. The Daily Pilot reported the council is expected to fill Planning, Arts, and Parks commission vacancies in February.",
+      "source": "Daily Pilot / Los Angeles Times",
+      "url": "https://www.latimes.com/socal/daily-pilot/news/story/2026-12-29/citys-planning-commission-to-undergo-near-total-rebuild"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Ralph Taboada sworn in as District 1 council member",
+      "summary": "The City Clerk swore in appointed District 1 Council Member Ralph Taboada on Dec. 14, 2026. The city said he would be formally sworn in at the first council meeting of 2027 on Jan. 19.",
+      "source": "City of Costa Mesa News",
+      "url": "https://www.cityofcostamesanews.com/new-district-1-council-member-ralph-taboada-officially-sworn-in/"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Adam Loeser named Costa Mesa fire chief",
+      "summary": "The city named 25-year fire-service veteran Adam Loeser as Fire Chief, with a start date of Dec. 21, 2026. He had been Fullerton fire chief for eight years.",
+      "source": "City of Costa Mesa News",
+      "url": "https://www.cityofcostamesanews.com/costa-mesa-names-25-year-fire-service-veteran-adam-loeser-as-the-new-fire-chief/"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Mike Buley sworn in as mayor; new council seated",
+      "summary": "On Dec. 8, 2026, Mike Buley was sworn in as mayor, with Cara Stewart, Angely Andrade Vallarta, and Dr. Kelly Brown joining the council. The council selected Loren Gameros as mayor pro tem.",
+      "source": "City of Costa Mesa News",
+      "url": "https://www.cityofcostamesanews.com/voters-elect-buley-as-new-mayor-and-add-stewart-andrade-vallarta-and-brown-to-the-city-council/"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "City accepts $2.6 million for Emergency Communications Center remodel",
+      "summary": "Costa Mesa accepted $2.6 million to remodel the Emergency Communications Center, first built in 1983, which dispatches police, fire, and EMS for 911 calls.",
+      "source": "City of Costa Mesa News",
+      "url": "https://www.cityofcostamesanews.com/costa-mesa-receives-2-6-million-for-emergency-communications-upgrades/"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "State certifies Costa Mesa Housing Element",
+      "summary": "HCD certified the city’s Housing Element. The city said the plan identifies capacity for its RHNA of 11,760 units across income levels for the 2021–2029 planning period.",
+      "source": "City of Costa Mesa News",
+      "url": "https://www.cityofcostamesanews.com/state-certifies-costa-mesas-housing-element/"
+    },
+    {
+      "date": "2026-11-03",
+      "title": "TeWinkle Park lower lake restoration nearly finished",
+      "summary": "City news reported that restoration of the TeWinkle Park lower lake was nearing final stages, including the lake liner and concrete work. TeWinkle Park is at 970 Arlington Drive.",
+      "source": "City of Costa Mesa News",
+      "url": "https://www.cityofcostamesanews.com/"
+    }
+  ],
+  "events": [
+    {
+      "start": "2026-12-29",
+      "end": "2027-01-03",
+      "title": "The Book of Mormon",
+      "place": "Segerstrom Center for the Arts, Segerstrom Hall",
+      "summary": "Broadway engagement listed for Dec. 29, 2026 through Jan. 3, 2027.",
+      "source": "Broadway at Segerstrom Center for the Arts",
+      "url": "https://orangecounty.broadway.com/"
+    },
+    {
+      "start": "2026-11-27",
+      "end": "2027-01-03",
+      "title": "Winter Fest OC",
+      "place": "OC Fair & Event Center, Lot A, 88 Fair Drive",
+      "summary": "Winter festival with ice skating, tubing, rides, and holiday entertainment. Listed through Jan. 3, 2027. Hours vary by day; New Year’s Eve hours listed until 12:30 a.m. Parking listed at $15.",
+      "source": "OC Fair & Event Center",
+      "url": "https://ocfair.com/event/winter-fest-oc-2026/"
+    },
+    {
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "title": "OC Card Show",
+      "place": "OC Fair & Event Center, Costa Mesa Building",
+      "summary": "Sports cards, TCG, and collectibles. Saturday–Sunday, Jan. 2–3, 2027, 11 a.m.–5 p.m. Saturday early access listed at $15; Sunday general admission listed at $5. Kids 12 and under free.",
+      "source": "OC Fair & Event Center",
+      "url": "https://ocfair.com/event/oc-card-show-january-2027"
+    },
+    {
+      "start": "2027-01-14",
+      "end": "2027-01-14",
+      "title": "2027 Chamber Networking Power Lunch — January",
+      "place": "Costa Mesa Chamber of Commerce event calendar",
+      "summary": "Chamber networking lunch listed for Thursday, Jan. 14, 2027. Confirm time, venue, and fees on the Chamber calendar before attending.",
+      "source": "Costa Mesa Chamber of Commerce",
+      "url": "https://www.costamesachamber.com/events"
+    },
+    {
+      "start": "2027-01-26",
+      "end": "2027-01-31",
+      "title": "Jersey Boys",
+      "place": "Segerstrom Center for the Arts, Segerstrom Hall",
+      "summary": "Broadway engagement listed for Jan. 26–31, 2027.",
+      "source": "Broadway at Segerstrom Center for the Arts",
+      "url": "https://orangecounty.broadway.com/"
+    }
+  ]
+}

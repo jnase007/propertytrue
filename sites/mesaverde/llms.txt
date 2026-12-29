@@ -1,0 +1,43 @@
+# Mesa Verde — PropertyTrue
+
+> Local Costa Mesa neighborhood guide on mesaverde.propertytrue.com. Informational only. Not a brokerage listing service.
+
+Justin Nassie is a Costa Mesa resident. This site does not present him as a licensed agent and does not publish live MLS listings.
+
+## Pages
+
+- [Mesa Verde](https://mesaverde.propertytrue.com/)
+- [/homes](https://mesaverde.propertytrue.com/homes)
+- [/pockets](https://mesaverde.propertytrue.com/pockets)
+- [/inner-loop](https://mesaverde.propertytrue.com/inner-loop)
+- [/outer-loop](https://mesaverde.propertytrue.com/outer-loop)
+- [/state-streets](https://mesaverde.propertytrue.com/state-streets)
+- [/bird-streets](https://mesaverde.propertytrue.com/bird-streets)
+- [/guides](https://mesaverde.propertytrue.com/guides)
+- [/guides/moving-to-costa-mesa](https://mesaverde.propertytrue.com/guides/moving-to-costa-mesa)
+- [/guides/cost-of-living](https://mesaverde.propertytrue.com/guides/cost-of-living)
+- [/guides/newport-mesa-schools](https://mesaverde.propertytrue.com/guides/newport-mesa-schools)
+- [/guides/adu-sb9](https://mesaverde.propertytrue.com/guides/adu-sb9)
+- [/guides/short-term-rentals](https://mesaverde.propertytrue.com/guides/short-term-rentals)
+- [/guides/eastside-vs-westside](https://mesaverde.propertytrue.com/guides/eastside-vs-westside)
+- [/guides/costa-mesa-vs-nearby-cities](https://mesaverde.propertytrue.com/guides/costa-mesa-vs-nearby-cities)
+- [/guides/buying-a-home](https://mesaverde.propertytrue.com/guides/buying-a-home)
+- [/guides/selling-in-costa-mesa](https://mesaverde.propertytrue.com/guides/selling-in-costa-mesa)
+- [/guides/first-time-buyer-programs](https://mesaverde.propertytrue.com/guides/first-time-buyer-programs)
+- [/guides/things-to-do](https://mesaverde.propertytrue.com/guides/things-to-do)
+- [/guides/dining-guide](https://mesaverde.propertytrue.com/guides/dining-guide)
+- [/guides/parks-and-trails](https://mesaverde.propertytrue.com/guides/parks-and-trails)
+- [/guides/oc-fair-and-events](https://mesaverde.propertytrue.com/guides/oc-fair-and-events)
+- [/guides/commute-and-sna](https://mesaverde.propertytrue.com/guides/commute-and-sna)
+- [/guides/market-report](https://mesaverde.propertytrue.com/guides/market-report)
+- [/news](https://mesaverde.propertytrue.com/news)
+- [/tools/listing-alerts](https://mesaverde.propertytrue.com/tools/listing-alerts)
+- [/tools/home-value](https://mesaverde.propertytrue.com/tools/home-value)
+- [/tools/equity-report](https://mesaverde.propertytrue.com/tools/equity-report)
+- [/tools/off-market](https://mesaverde.propertytrue.com/tools/off-market)
+
+## Notes
+
+- Market figures are approximate late-2026 benchmarks.
+- Sample homes are labeled and are not real listings.
+- Sitemap: https://mesaverde.propertytrue.com/sitemap.xml

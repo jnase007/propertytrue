@@ -1,0 +1,37 @@
+# Costa Mesa — PropertyTrue
+
+> Local Costa Mesa neighborhood guide on re.propertytrue.com. Informational only. Not a brokerage listing service.
+
+Justin Nassie is a Costa Mesa resident. This site does not present him as a licensed agent and does not publish live MLS listings.
+
+## Pages
+
+- [Costa Mesa](https://re.propertytrue.com/)
+- [/guides](https://re.propertytrue.com/guides)
+- [/guides/moving-to-costa-mesa](https://re.propertytrue.com/guides/moving-to-costa-mesa)
+- [/guides/cost-of-living](https://re.propertytrue.com/guides/cost-of-living)
+- [/guides/newport-mesa-schools](https://re.propertytrue.com/guides/newport-mesa-schools)
+- [/guides/adu-sb9](https://re.propertytrue.com/guides/adu-sb9)
+- [/guides/short-term-rentals](https://re.propertytrue.com/guides/short-term-rentals)
+- [/guides/eastside-vs-westside](https://re.propertytrue.com/guides/eastside-vs-westside)
+- [/guides/costa-mesa-vs-nearby-cities](https://re.propertytrue.com/guides/costa-mesa-vs-nearby-cities)
+- [/guides/buying-a-home](https://re.propertytrue.com/guides/buying-a-home)
+- [/guides/selling-in-costa-mesa](https://re.propertytrue.com/guides/selling-in-costa-mesa)
+- [/guides/first-time-buyer-programs](https://re.propertytrue.com/guides/first-time-buyer-programs)
+- [/guides/things-to-do](https://re.propertytrue.com/guides/things-to-do)
+- [/guides/dining-guide](https://re.propertytrue.com/guides/dining-guide)
+- [/guides/parks-and-trails](https://re.propertytrue.com/guides/parks-and-trails)
+- [/guides/oc-fair-and-events](https://re.propertytrue.com/guides/oc-fair-and-events)
+- [/guides/commute-and-sna](https://re.propertytrue.com/guides/commute-and-sna)
+- [/guides/market-report](https://re.propertytrue.com/guides/market-report)
+- [/news](https://re.propertytrue.com/news)
+- [/tools/listing-alerts](https://re.propertytrue.com/tools/listing-alerts)
+- [/tools/home-value](https://re.propertytrue.com/tools/home-value)
+- [/tools/equity-report](https://re.propertytrue.com/tools/equity-report)
+- [/tools/off-market](https://re.propertytrue.com/tools/off-market)
+
+## Notes
+
+- Market figures are approximate late-2026 benchmarks.
+- Sample homes are labeled and are not real listings.
+- Sitemap: https://re.propertytrue.com/sitemap.xml

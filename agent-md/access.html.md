@@ -118,6 +118,10 @@ Private real estate capital for operators and investors. Direct relationships.
 
 **©  Property True.** General information only. Not an offer to sell securities. Private placements, if any, are made only through confidential documents to qualified investors. Real estate involves risk, including loss of principal. Not investment, legal, or tax advice.
 
+· [Privacy](https://propertytrue.com/privacy.html) · [Do Not Sell or Share My Personal Information](https://propertytrue.com/privacy.html#do-not-sell) · [Accessibility](https://propertytrue.com/accessibility.html)
+
+[Equal Housing Opportunity](https://propertytrue.com/privacy.html)
+
 Navigate
 
 Brand

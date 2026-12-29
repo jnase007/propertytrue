@@ -33,7 +33,10 @@ Public pages are listed at https://propertytrue.com/sitemap.xml. Public pages ar
 - [Track record](https://propertytrue.com/track-record.html): Partnered marks stated with precise partner language. Public details stay high-level.
 - [Network](https://propertytrue.com/network.html): Private investor network measured by response quality, not roster size.
 - [Partners](https://propertytrue.com/partners.html): For operators and sponsors: capital relationships handled privately.
-- [Privacy](https://propertytrue.com/privacy.html): Privacy policy for PropertyTrue.com.
+- [Privacy](https://propertytrue.com/privacy.html): Privacy policy for PropertyTrue.com, including California privacy rights.
+- [Accessibility](https://propertytrue.com/accessibility.html): Accessibility statement for PropertyTrue.com and the Costa Mesa community sites.
+- [Costa Mesa](https://propertytrue.com/costamesa): Costa Mesa overview, labeled late-2026 submarket prices, and neighborhood cards. Mesa Verde is live; the other five guides are coming soon.
+- [Mesa Verde](https://propertytrue.com/costamesa/mesa-verde): Living in Mesa Verde, Costa Mesa, including homes, schools, micro-pockets, and sourced buyer and seller questions. Canonical neighborhood host, once connected: https://mesaverde.propertytrue.com/.
 
 ## Public TrueStorage pages
 

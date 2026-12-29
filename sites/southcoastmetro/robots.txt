@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://southcoastmetro.propertytrue.com/sitemap.xml

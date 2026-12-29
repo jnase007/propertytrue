@@ -17,4 +17,13 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
+  <url><loc>https://propertytrue.com/accessibility.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://propertytrue.com/costamesa</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://propertytrue.com/costamesa/mesa-verde</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://propertytrue.com/costamesa/mesa-verde/homes</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://propertytrue.com/costamesa/mesa-verde/pockets</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://propertytrue.com/costamesa/mesa-verde/inner-loop</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://propertytrue.com/costamesa/mesa-verde/outer-loop</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://propertytrue.com/costamesa/mesa-verde/state-streets</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://propertytrue.com/costamesa/mesa-verde/bird-streets</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
 </urlset>
