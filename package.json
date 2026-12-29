@@ -1,0 +1,10 @@
+{
+  "name": "propertytrue",
+  "private": true,
+  "scripts": {
+    "build:markdown": "node scripts/build-agent-markdown.mjs"
+  },
+  "dependencies": {
+    "@vercel/functions": "^4.0.8"
+  }
+}
