@@ -146,7 +146,10 @@ new_main = r'''  <main>
       <div class="container split">
         <div class="reveal">
           <div class="portrait-frame">
-            <img src="/assets/justin-nassie.jpg" alt="Justin Nassie, Principal of Property True" />
+            <picture>
+              <source srcset="/assets/justin-nassie.webp?v=blazer-1" type="image/webp" />
+              <img src="/assets/justin-nassie.jpg?v=blazer-1" alt="Justin Nassie, Principal of Property True" width="1200" height="1500" />
+            </picture>
             <div class="body">
               <div class="kicker">Principal</div>
               <h3>Justin Nassie</h3>

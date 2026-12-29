@@ -1742,6 +1742,10 @@ a.media-card:hover img,
   box-shadow: var(--shadow-hover);
   background: var(--paper-soft);
 }
+.portrait-frame picture,
+.media-card picture {
+  display: block;
+}
 .portrait-frame img {
   width: 100%;
   height: 460px;
