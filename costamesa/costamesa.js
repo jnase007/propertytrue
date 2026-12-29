@@ -14,7 +14,9 @@
       const href = anchor.getAttribute("href") || "";
       if (
         href.startsWith("/re") ||
+        href === "/costamesa" ||
         href.startsWith("/costamesa/") ||
+        href.startsWith("/costamesa#") ||
         href.startsWith("/assets/") ||
         href.startsWith("/privacy") ||
         href.startsWith("/admin")
@@ -44,19 +46,57 @@
     });
   }
 
+  const hoods = document.querySelector(".cm-hoods");
   const hoodsBtn = document.querySelector(".cm-hoods-btn");
   const hoodsMenu = document.getElementById("cmHoodsMenu");
-  if (hoodsBtn && hoodsMenu) {
-    hoodsBtn.addEventListener("click", () => {
-      const open = hoodsMenu.hasAttribute("hidden");
+  if (hoods && hoodsBtn && hoodsMenu) {
+    let closeTimer = 0;
+    const setOpen = (open) => {
       hoodsMenu.toggleAttribute("hidden", !open);
       hoodsBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    };
+    const openMenu = () => {
+      window.clearTimeout(closeTimer);
+      setOpen(true);
+    };
+    const closeMenuSoon = () => {
+      window.clearTimeout(closeTimer);
+      closeTimer = window.setTimeout(() => setOpen(false), 180);
+    };
+    const hoverOk = window.matchMedia && window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+    let pinned = false;
+    hoodsBtn.addEventListener("click", (event) => {
+      event.stopPropagation();
+      if (hoodsMenu.hasAttribute("hidden")) {
+        pinned = true;
+        setOpen(true);
+        return;
+      }
+      if (!pinned) {
+        pinned = true;
+        return;
+      }
+      pinned = false;
+      setOpen(false);
+    });
+    if (hoverOk) {
+      hoods.addEventListener("mouseenter", openMenu);
+      hoods.addEventListener("mouseleave", () => {
+        if (!pinned) closeMenuSoon();
+      });
+    }
+    hoods.addEventListener("focusin", openMenu);
+    hoods.addEventListener("focusout", (event) => {
+      if (!hoods.contains(event.relatedTarget)) closeMenuSoon();
     });
     document.addEventListener("click", (event) => {
       if (!event.target.closest(".cm-hoods")) {
-        hoodsMenu.setAttribute("hidden", "");
-        hoodsBtn.setAttribute("aria-expanded", "false");
+        pinned = false;
+        setOpen(false);
       }
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") setOpen(false);
     });
   }
 
@@ -76,6 +116,49 @@
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape") setMenu(false);
     });
+  }
+
+  const here = document.querySelector("[data-here-section]");
+  if (here) {
+    const place = here.getAttribute("data-here-place") || here.textContent || "";
+    const sections = Array.from(document.querySelectorAll("main [data-section]"));
+    const tocLinks = Array.from(document.querySelectorAll(".cm-toc a[href^='#']"));
+    const setSection = (label, id) => {
+      const compact = window.matchMedia && window.matchMedia("(max-width: 759px)").matches;
+      here.textContent = label && label !== place ? (compact ? label : place + " · " + label) : place;
+      tocLinks.forEach((link) => {
+        const on = id && link.getAttribute("href") === "#" + id;
+        link.classList.toggle("is-active", Boolean(on));
+        if (on) link.setAttribute("aria-current", "true");
+        else link.removeAttribute("aria-current");
+      });
+    };
+    if (sections.length) {
+      let ticking = false;
+      const update = () => {
+        ticking = false;
+        const header = document.querySelector(".cm-header");
+        const bar = document.querySelector(".cm-here");
+        const marker = (header ? header.getBoundingClientRect().bottom : 84) + (bar ? bar.getBoundingClientRect().height : 44) + 12;
+        let current = null;
+        sections.forEach((node) => {
+          if (node.getBoundingClientRect().top - marker <= 0) current = node;
+        });
+        if (!current) {
+          setSection("", "");
+          return;
+        }
+        setSection(current.getAttribute("data-section") || "", current.id || "");
+      };
+      const onScroll = () => {
+        if (ticking) return;
+        ticking = true;
+        window.requestAnimationFrame(update);
+      };
+      update();
+      window.addEventListener("scroll", onScroll, { passive: true });
+      window.addEventListener("resize", onScroll);
+    }
   }
 
   const year = document.getElementById("year");

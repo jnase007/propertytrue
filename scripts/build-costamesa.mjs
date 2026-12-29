@@ -120,7 +120,7 @@ function record(site, path, html) {
 
 const NEIGHBORHOOD_MENU = [
   { id: "eastside", label: "Eastside", href: null },
-  { id: "mesaverde", label: "Mesa Verde", href: "https://propertytrue.com/costamesa/mesa-verde" },
+  { id: "mesaverde", label: "Mesa Verde", href: "/costamesa/mesa-verde" },
   { id: "westside", label: "Westside", href: null },
   { id: "southcoastmetro", label: "South Coast Metro", href: null },
   { id: "sobeca", label: "Central & SoBeCa", href: null },
@@ -131,15 +131,63 @@ function neighborhoodItems(site) {
   return NEIGHBORHOOD_MENU.map((item) => {
     const current = item.id === site.id;
     if (!item.href) {
-      return `<span class="cm-soon" aria-disabled="true">${esc(item.label)} <small>Coming soon</small></span>`;
+      return `<span class="cm-soon${current ? " is-active" : ""}"${current ? ' aria-current="page"' : ' aria-disabled="true"'}>${esc(item.label)} <small>Coming soon</small></span>`;
     }
     return `<a${current ? ' class="is-active" aria-current="page"' : ""} href="${item.href}">${esc(item.label)}</a>`;
   }).join("");
 }
 
+function contactCard() {
+  return `<aside class="cm-contact-card">
+          <picture>
+            <source srcset="/assets/justin-nassie.webp" type="image/webp" />
+            <img src="/assets/justin-nassie.jpg" alt="Justin Nassie" width="72" height="72" loading="lazy" />
+          </picture>
+          <div>
+            <strong>Justin Nassie</strong>
+            <span>PropertyTrue · Costa Mesa</span>
+            <a href="mailto:justin@brandastic.com">justin@brandastic.com</a>
+            <a href="tel:+19498928944">(949) 892-8944</a>
+          </div>
+        </aside>`;
+}
+
+function wayfinding(site) {
+  const here = site.id === "re" ? "Costa Mesa" : site.lockup || site.name;
+  const crumb = site.id === "re"
+    ? `<strong>Costa Mesa</strong>`
+    : `<a href="/costamesa">Costa Mesa</a><span aria-hidden="true">/</span><strong>${esc(here)}</strong>`;
+  return `<div class="cm-here" data-here aria-label="You are here">
+      <div class="cm-wrap cm-here-row">
+        <p class="cm-here-crumb">${crumb}</p>
+        <p class="cm-here-section" data-here-section data-here-place="${esc(here)}">${esc(here)}</p>
+      </div>
+    </div>`;
+}
+
+function compactAlert(scope) {
+  return `<form class="cm-form cm-form-compact" data-cm-form action="https://formsubmit.co/ajax/justin@brandastic.com" method="POST">
+    <input type="hidden" name="_subject" value="PropertyTrue ${esc(scope)} — listing alert" />
+    <input type="hidden" name="_template" value="table" />
+    <input type="hidden" name="_captcha" value="false" />
+    <input type="hidden" name="form_type" value="listing_alert" />
+    <input type="text" name="_honey" class="hidden" tabindex="-1" autocomplete="off" />
+    <h3>Get new listings</h3>
+    <div class="cm-form-grid two">
+      <div><label>Name *</label><input required name="name" autocomplete="name" /></div>
+      <div><label>Email *</label><input required type="email" name="email" autocomplete="email" /></div>
+    </div>
+    <input type="hidden" name="neighborhood" value="${esc(scope)}" />
+    <button class="cm-btn" type="submit">Send request</button>
+    <p class="cm-consent">By submitting, you agree to be contacted by phone, text, or email about real estate. Consent is not required to buy. Message and data rates may apply. Reply STOP to opt out. See the <a href="https://propertytrue.com/privacy.html">privacy policy</a>.</p>
+    <p class="cm-form-msg ok hidden" data-cm-success>Received. We will follow up by email.</p>
+    <p class="cm-form-msg err hidden" data-cm-error>Something went wrong. Email justin@brandastic.com.</p>
+  </form>`;
+}
+
 function neighborhoodMenu(site) {
   return `<div class="cm-hoods">
-          <button type="button" class="cm-hoods-btn" aria-expanded="false" aria-controls="cmHoodsMenu">Neighborhoods</button>
+          <button type="button" class="cm-hoods-btn" aria-expanded="false" aria-controls="cmHoodsMenu">Submarkets</button>
           <div id="cmHoodsMenu" class="cm-hoods-menu" hidden>${neighborhoodItems(site)}</div>
         </div>`;
 }
@@ -205,7 +253,7 @@ function chrome(site, { title, description, canonical, active, bodyClass, schema
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
-  <link rel="stylesheet" href="/costamesa/costamesa.css?v=cm-6" />
+  <link rel="stylesheet" href="/costamesa/costamesa.css?v=cm-13" />
 </head>
 <body class="${bodyClass || ""}" data-site="${site.id}">
   <a class="cm-skip" href="#main">Skip to content</a>
@@ -216,19 +264,20 @@ function chrome(site, { title, description, canonical, active, bodyClass, schema
         <span class="cm-brand-sub">Costa Mesa</span>
       </a>
       <nav class="cm-nav" aria-label="${esc(site.name)}">
-        ${site.id === "mesaverde" || site.id === "re" ? neighborhoodMenu(site) : ""}
+        ${neighborhoodMenu(site)}
         ${nav(site, active)}
         <a class="cm-btn" href="${site.id === "re" ? "/costamesa#alerts" : "/tools/listing-alerts"}">Listing alerts</a>
       </nav>
       <button id="cmMenuBtn" class="cm-menu-btn" aria-label="Open menu" aria-expanded="false"><span></span></button>
     </div>
   </header>
+  ${wayfinding(site)}
   <div id="cmDrawer" class="cm-drawer">
     <div class="cm-drawer-top">
       <a class="cm-brand" href="/costamesa"><span class="cm-wordmark">PROPERTY<span class="true">TRUE</span></span><span class="cm-brand-sub">Costa Mesa</span></a>
       <button id="cmDrawerClose" class="cm-drawer-close" aria-label="Close menu">×</button>
     </div>
-    ${site.id === "mesaverde" || site.id === "re" ? `<details class="cm-hoods-mobile"><summary>Neighborhoods</summary><div class="cm-hoods-menu">${neighborhoodItems(site)}</div></details>` : ""}
+    <details class="cm-hoods-mobile"><summary>Submarkets</summary><div class="cm-hoods-menu">${neighborhoodItems(site)}</div></details>
     ${nav(site, active)}
     <a href="${site.id === "re" ? "/costamesa#alerts" : "/tools/listing-alerts"}">Listing alerts</a>
   </div>
@@ -253,7 +302,7 @@ function chrome(site, { title, description, canonical, active, bodyClass, schema
         <div>
           <h2>Neighborhoods</h2>
           <ul>
-            <li><a href="https://propertytrue.com/costamesa/mesa-verde">Mesa Verde</a></li>
+            <li><a href="/costamesa/mesa-verde">Mesa Verde</a></li>
             <li>Eastside, coming soon</li>
             <li>Westside, coming soon</li>
             <li>South Coast Metro, coming soon</li>
@@ -269,6 +318,7 @@ function chrome(site, { title, description, canonical, active, bodyClass, schema
             <li><a href="mailto:justin@brandastic.com">justin@brandastic.com</a></li>
           </ul>
         </div>
+        ${contactCard()}
       </div>
       <div class="cm-footer-bottom">
         <div class="cm-footer-legal">
@@ -285,7 +335,11 @@ function chrome(site, { title, description, canonical, active, bodyClass, schema
       </div>
     </div>
   </footer>
-  <script src="/costamesa/costamesa.js?v=cm-6"></script>
+  <div class="cm-mobile-cta">
+    <a class="cm-cta-primary" href="/tools/home-value">Home value</a>
+    <a class="cm-cta-secondary" href="#alerts">Listing alerts</a>
+  </div>
+  <script src="/costamesa/costamesa.js?v=cm-13"></script>
 </body>
 </html>`;
 }
@@ -293,6 +347,7 @@ function chrome(site, { title, description, canonical, active, bodyClass, schema
 function hero(site, kicker, title, lead) {
   const day = `/costamesa/assets/heroes/${site.hero}-day`;
   const night = `/costamesa/assets/heroes/${site.hero}-night`;
+  const worthHref = site.id === "re" ? "/costamesa/mesa-verde/tools/home-value" : "#home-value";
   return `<section class="cm-hero-scroll" data-day-night-hero>
     <div class="cm-hero-sticky">
       <picture>
@@ -308,6 +363,10 @@ function hero(site, kicker, title, lead) {
         <div class="cm-kicker">${esc(kicker)}</div>
         <h1>${esc(title)}</h1>
         <p class="cm-lead">${lead}</p>
+        <div class="cm-hero-actions">
+          <a class="cm-btn cm-hero-primary" href="${worthHref}">See what your home is worth</a>
+          <a class="cm-btn cm-hero-secondary" href="#alerts">Get new listings</a>
+        </div>
         <p class="cm-hero-scroll-hint">Scroll to move from day to night</p>
       </div>
     </div>
@@ -322,7 +381,7 @@ function eventsHtml(limit) {
 }
 function marketTable() {
   const rows = MARKET_ROWS.map(([name, href, price, ppsf, housing]) => {
-    const label = name === "Mesa Verde" ? `<a href="https://propertytrue.com/costamesa/mesa-verde">${esc(name)}</a>` : esc(name);
+    const label = name === "Mesa Verde" ? `<a href="/costamesa/mesa-verde">${esc(name)}</a>` : esc(name);
     return `<tr><td>${label}</td><td>${esc(price)}</td><td>${esc(ppsf)}</td><td>${esc(housing)}</td></tr>`;
   }).join("");
   return `<div class="cm-table-wrap"><table><thead><tr><th>Submarket</th><th>Median list price, late 2026, approx.</th><th>Price/sq ft, late 2026, approx.</th><th>Primary housing</th></tr></thead><tbody>${rows}</tbody></table></div><p class="cm-fine">Source: Justin Nassie neighborhood research compiled Dec. 29, 2026. Approximate list-price benchmarks, not closed sales and not live MLS data.</p>`;
@@ -383,8 +442,8 @@ function tools(scope) {
 }
 
 function homesBlock(n) {
-  const cards = n.samples.map((s) => `<article class="cm-listing"><img src="${s.photo}" alt="Illustrative sample home photo for ${esc(n.name)}. Not a real listing." width="800" height="600" /><div class="cm-listing-body"><span class="cm-sample-label">Sample home - live MLS listings coming soon</span><h3>${esc(s.label)}</h3><p>Sample price range: ${esc(s.price)}</p><p>${esc(s.beds)} beds · ${esc(s.baths)} baths · ${esc(s.sqft)} sq ft</p><p class="cm-fine">Illustrative range from late-2026 benchmarks. Not a real listing, address, or MLS record.</p></div></article>`).join("");
-  return `<section class="cm-section" id="homes"><div class="cm-wrap"><div class="cm-kicker">Homes</div><h2>Homes in ${esc(n.name)}</h2><p class="cm-lead">Sample home - live MLS listings coming soon. These cards are examples only. They are not properties for sale, and they are not copied from any broker listing.</p><div class="cm-homes"><div><div class="cm-listing-grid">${cards}</div><div class="cm-idx-slot" data-idx-slot hidden></div></div>${tools(n.name).alerts}</div></div></section>`;
+  const cards = n.samples.map((s) => `<article class="cm-listing"><img src="${s.photo}" alt="Illustrative sample home photo for ${esc(n.name)}. Not a real listing." width="800" height="600" loading="lazy" /><div class="cm-listing-body"><span class="cm-sample-label">Sample home - live MLS listings coming soon</span><h3>${esc(s.label)}</h3><p>Sample price range: ${esc(s.price)}</p><p>${esc(s.beds)} beds · ${esc(s.baths)} baths · ${esc(s.sqft)} sq ft</p><p class="cm-fine">Illustrative range from late-2026 benchmarks. Not a real listing, address, or MLS record.</p></div></article>`).join("");
+  return `<section class="cm-section" id="alerts"><div class="cm-wrap"><div class="cm-kicker">Homes</div><h2>Homes in ${esc(n.name)}</h2><p class="cm-lead">Sample home - live MLS listings coming soon. These cards are examples only. They are not properties for sale, and they are not copied from any broker listing.</p><div class="cm-homes"><div><div class="cm-listing-grid">${cards}</div><div class="cm-idx-slot" data-idx-slot hidden></div></div>${tools(n.name).alerts}</div></div></section>`;
 }
 
 function writeSeo(site) {
@@ -435,9 +494,29 @@ for (const n of NEIGHBORHOODS) {
   const description = mesa ? MESA_VERDE_SEO.description : n.description;
   const h1 = mesa ? MESA_VERDE_SEO.h1 : n.h1;
   const kicker = mesa ? MESA_VERDE_SEO.kicker : n.kicker;
-  const toc = mesa
-    ? `<nav class="cm-toc" aria-label="On this page"><h2>On this page</h2><ol>${sections.map((s) => `<li><a href="#${s.id}">${esc(s.h)}</a></li>`).join("")}<li><a href="#qa">Mesa Verde questions</a></li></ol></nav>`
-    : "";
+  const sectionId = (section, index) => section.id || String(section.h || "section-" + index).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  const shortSection = (heading) => {
+    const text = String(heading || "");
+    if (/micro-pocket/i.test(text)) return "Micro-pockets";
+    if (/inner loop|street/i.test(text)) return "Street groups";
+    if (/question/i.test(text)) return "Q&A";
+    if (/price|market/i.test(text)) return "Prices";
+    if (/school/i.test(text)) return "Schools";
+    if (/park/i.test(text)) return "Parks";
+    if (/history/i.test(text)) return "History";
+    if (/housing/i.test(text)) return "Housing";
+    if (/home/i.test(text)) return "Homes";
+    if (/club/i.test(text)) return "Country clubs";
+    if (/shop|beach|getting around|daily/i.test(text)) return "Daily life";
+    if (/hoa|adu|tax|flood|fire|noise|rule/i.test(text)) return "Rules";
+    if (/suit|fit/i.test(text)) return "Fit";
+    if (/overview|living|boundar/i.test(text)) return "Overview";
+    return text.length > 28 ? text.slice(0, 26).trim() : text;
+  };
+  const toc = `<nav class="cm-toc" aria-label="On this page"><h2>On this page</h2><ol>${sections.map((s, i) => `<li><a href="#${sectionId(s, i)}">${esc(s.h)}</a></li>`).join("")}<li><a href="#pockets-list">Micro-pockets</a></li><li><a href="#home-value">Home value</a></li><li><a href="#qa">${esc(n.name)} questions</a></li></ol></nav>`;
+  const heroLead = mesa
+    ? "Northwest Costa Mesa ranch homes around Mesa Verde Country Club and Costa Mesa Country Club."
+    : n.cardBlurb || n.answer;
   record(site.id, "/", chrome(site, {
     title,
     description,
@@ -445,15 +524,16 @@ for (const n of NEIGHBORHOODS) {
     active: "/",
     bodyClass: `hood-${n.slug}`,
     schema: { "@context": "https://schema.org", "@graph": [{ "@type": "Article", headline: h1, description, dateModified: "2026-12-29", author: { "@type": "Person", name: "Justin Nassie" }, mainEntityOfPage: url }, { "@type": "Place", name: n.name, containedInPlace: { "@type": "City", name: "Costa Mesa" } }, crumbs([{ name: "Costa Mesa", url: "https://propertytrue.com/costamesa" }, { name: n.name, url }]), faqSchema(faqs, url)] },
-    main: `${hero(site, kicker, h1, n.answer)}
-    <section class="cm-section cm-section-soft"><div class="cm-wrap cm-stat-row"><div class="cm-stat"><div class="cm-stat-label">Median list price</div><div class="cm-stat-value">${esc(n.median)}</div><div class="cm-stat-note">${esc(n.medianNote)}</div></div><div class="cm-stat"><div class="cm-stat-label">Price per sq ft</div><div class="cm-stat-value">${esc(n.ppsf)}</div><div class="cm-stat-note">Late 2026, approx. Not a live MLS figure.</div></div><div class="cm-stat"><div class="cm-stat-label">Primary housing type</div><div class="cm-stat-value" style="font-size:1.15rem">${esc(n.housing)}</div><div class="cm-stat-note">Typical stock in this neighborhood, not a listing.</div></div></div></section>
-    ${homesBlock(n)}
-    <section class="cm-section cm-section-soft"><div class="cm-wrap cm-prose">${toc}${sections.map((s) => `<h2 id="${s.id || ""}">${esc(s.h)}</h2>${s.html}`).join("")}<h2>Micro-pockets</h2><div class="cm-related">${pockets.map((p) => `<a href="/${p.slug}">${esc(p.name)}</a>`).join("")}</div><h2>Sources</h2><ul class="cm-list">${n.sources.map((s) => `<li>${s}</li>`).join("")}</ul></div></section>
-    <section class="cm-section"><div class="cm-wrap"><h2>Local news</h2><div class="cm-news-list">${newsHtml(4)}</div></div></section>
-    <section class="cm-section cm-section-soft"><div class="cm-wrap"><h2>Events</h2><div class="cm-news-list">${eventsHtml(4)}</div></div></section>
-    <section class="cm-section" id="home-value"><div class="cm-wrap" style="max-width:760px"><div class="cm-kicker">Home value</div><h2>What is my ${esc(n.name)} home worth?</h2><p class="cm-lead">This request may produce an automated estimate. It is not an appraisal or a broker price opinion.</p>${tools(n.name).worth}</div></section>
-    <section class="cm-section cm-section-soft" id="qa"><div class="cm-wrap"><h2>${esc(n.name)} questions</h2>${faqHtml(faqs)}</div></section>
-    <section class="cm-section"><div class="cm-wrap"><h2>Other Costa Mesa neighborhoods</h2><p class="cm-lead">Mesa Verde is live now. The other neighborhood guides will open after review.</p><div class="cm-related">${siblingLinks(site.id)}<a href="/costamesa">Costa Mesa overview</a></div></div></section>`,
+    main: `${hero(site, kicker, h1, heroLead)}
+    <section class="cm-section cm-section-soft" id="snapshot" data-section="Market"><div class="cm-wrap cm-stat-row"><div class="cm-stat"><div class="cm-stat-label">Median list price</div><div class="cm-stat-value">${esc(n.median)}</div><div class="cm-stat-note">${esc(n.medianNote)}</div></div><div class="cm-stat"><div class="cm-stat-label">Price per sq ft</div><div class="cm-stat-value">${esc(n.ppsf)}</div><div class="cm-stat-note">Late 2026, approx. Not a live MLS figure.</div></div><div class="cm-stat"><div class="cm-stat-label">Primary housing type</div><div class="cm-stat-value" style="font-size:1.15rem">${esc(n.housing)}</div><div class="cm-stat-note">Typical stock in this neighborhood, not a listing.</div></div></div></section>
+    ${homesBlock(n).replace('id="alerts"', 'id="alerts" data-section="Homes"')}
+    <section class="cm-section cm-section-soft" id="guide" data-section="Guide"><div class="cm-wrap cm-guide-layout">${toc}<div class="cm-prose">${sections.map((s, i) => `<h2 id="${sectionId(s, i)}" data-section="${esc(shortSection(s.h))}">${esc(s.h)}</h2>${s.html}<p class="cm-top"><a href="#main">Back to top</a></p>`).join("")}<h2 id="pockets-list" data-section="Micro-pockets">Micro-pockets</h2><div class="cm-related">${pockets.map((p) => `<a href="/${p.slug}">${esc(p.name)}</a>`).join("")}</div><h2>Sources</h2><ul class="cm-list">${n.sources.map((s) => `<li>${s}</li>`).join("")}</ul></div></div></section>
+    <section class="cm-section" id="news" data-section="News"><div class="cm-wrap"><h2>Local news</h2><div class="cm-news-list">${newsHtml(4)}</div></div></section>
+    <section class="cm-section cm-section-soft" id="events" data-section="Events"><div class="cm-wrap"><h2>Events</h2><div class="cm-news-list">${eventsHtml(4)}</div></div></section>
+    <section class="cm-section" id="home-value" data-section="Home value"><div class="cm-wrap" style="max-width:760px"><div class="cm-kicker">Home value</div><h2>What is my ${esc(n.name)} home worth?</h2><p class="cm-lead">This request may produce an automated estimate. It is not an appraisal or a broker price opinion.</p>${tools(n.name).worth}</div></section>
+    <section class="cm-section cm-section-soft" id="qa" data-section="Q&amp;A"><div class="cm-wrap"><h2>${esc(n.name)} questions</h2>${faqHtml(faqs)}</div></section>
+    <section class="cm-section" id="alerts-bottom" data-section="Listing alerts"><div class="cm-wrap"><div class="cm-kicker">Listing alerts</div><h2>Get new listings</h2>${compactAlert(n.name)}</div></section>
+    <section class="cm-section cm-section-soft" id="other" data-section="Nearby"><div class="cm-wrap"><h2>Explore other submarkets</h2><p class="cm-lead">Mesa Verde is live now. The other neighborhood guides will open after review.</p><div class="cm-related">${siblingLinks(site.id)}<a href="/costamesa">Costa Mesa overview</a></div><p class="cm-top"><a href="#main">Back to top</a></p></div></section>`,
   }));
 
   record(site.id, "/homes", chrome(site, {
@@ -620,7 +700,7 @@ writeFile("sites/costamesa-path/index.html", `<!DOCTYPE html>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
-  <link rel="stylesheet" href="/costamesa/costamesa.css?v=cm-6" />
+  <link rel="stylesheet" href="/costamesa/costamesa.css?v=cm-13" />
 </head>
 <body data-site="re">
   <a class="cm-skip" href="#main">Skip to content</a>
@@ -633,31 +713,31 @@ writeFile("sites/costamesa-path/index.html", `<!DOCTYPE html>
       <nav class="cm-nav" aria-label="Costa Mesa">
         ${neighborhoodMenu({ id: "re" })}
         <a class="is-active" href="/costamesa">Overview</a>
-        <a href="/costamesa#submarkets">Submarkets</a>
         <a href="/costamesa#qa">Q&amp;A</a>
         <a class="cm-btn" href="/costamesa#alerts">Listing alerts</a>
       </nav>
       <button id="cmMenuBtn" class="cm-menu-btn" aria-label="Open menu" aria-expanded="false"><span></span></button>
     </div>
   </header>
+  ${wayfinding({ id: "re", name: "Costa Mesa", lockup: "Costa Mesa" })}
   <div id="cmDrawer" class="cm-drawer">
     <div class="cm-drawer-top">
       <a class="cm-brand" href="/costamesa"><span class="cm-wordmark">PROPERTY<span class="true">TRUE</span></span><span class="cm-brand-sub">Costa Mesa</span></a>
       <button id="cmDrawerClose" class="cm-drawer-close" aria-label="Close menu">×</button>
     </div>
-    <details class="cm-hoods-mobile"><summary>Neighborhoods</summary><div class="cm-hoods-menu">${neighborhoodItems({ id: "re" })}</div></details>
+    <details class="cm-hoods-mobile"><summary>Submarkets</summary><div class="cm-hoods-menu">${neighborhoodItems({ id: "re" })}</div></details>
     <a class="is-active" href="/costamesa">Overview</a>
-    <a href="/costamesa#submarkets">Submarkets</a>
     <a href="/costamesa#qa">Q&amp;A</a>
     <a href="/costamesa#alerts">Listing alerts</a>
   </div>
   <main id="main">
     ${hero(SITES.re, "Costa Mesa, California", "Costa Mesa neighborhoods", "A short city overview, labeled late-2026 submarket prices, and the six Costa Mesa areas. Mesa Verde is open now.")}
-    <section class="cm-section" id="overview"><div class="cm-wrap cm-prose"><div class="cm-kicker">City overview</div><h2>Costa Mesa at a glance</h2><p>Costa Mesa is an Orange County city between Newport Beach, Santa Ana, Irvine, and Huntington Beach. The city history page says it incorporated in 1953. This hub groups the city into six submarkets used in Justin Nassie’s late-2026 research: Eastside, Mesa Verde, Westside, South Coast Metro, Central and SoBeCa, and College Park and Mesa del Mar.</p><p>Mesa Verde is the neighborhood guide that is live. The other five cards are visible so the set is complete, and they stay unlinked until those guides ship. Market figures below are approximate list-price benchmarks, not live MLS data.</p><p>Source: <a href="https://www.costamesaca.gov/community/about/history">City of Costa Mesa history</a>. Price source: Justin Nassie neighborhood research, compiled Dec. 29, 2026.</p></div></section>
-    <section class="cm-section cm-section-soft"><div class="cm-wrap"><div class="cm-kicker">Market snapshot</div><h2>Costa Mesa submarkets, late 2026</h2>${marketTable()}</div></section>
-    <section class="cm-section" id="submarkets"><div class="cm-wrap"><div class="cm-kicker">Neighborhoods</div><h2>Costa Mesa submarkets</h2><div class="cm-hood-grid">${NEIGHBORHOODS.map(hubCard).join("")}</div></div></section>
-    <section class="cm-section cm-section-soft" id="qa"><div class="cm-wrap"><h2>Costa Mesa questions</h2>${faqHtml(hubFaqsLive)}</div></section>
-    <section class="cm-section" id="alerts"><div class="cm-wrap" style="max-width:760px"><div class="cm-kicker">Listing alerts</div><h2>New-listing alerts</h2><p class="cm-lead">Tell us the Costa Mesa area you want to watch. Live MLS search is not on this site yet.</p>${tools("Costa Mesa").alerts}</div></section>
+    <section class="cm-section" id="alerts" data-section="Listing alerts"><div class="cm-wrap" style="max-width:760px"><div class="cm-kicker">Listing alerts</div><h2>New-listing alerts</h2><p class="cm-lead">Tell us the Costa Mesa area you want to watch. Live MLS search is not on this site yet.</p>${tools("Costa Mesa").alerts}</div></section>
+    <section class="cm-section cm-section-soft" id="overview" data-section="Overview"><div class="cm-wrap cm-prose"><div class="cm-kicker">City overview</div><h2>Costa Mesa at a glance</h2><p>Costa Mesa is an Orange County city between Newport Beach, Santa Ana, Irvine, and Huntington Beach. The city history page says it incorporated in 1953. This hub groups the city into six submarkets used in Justin Nassie’s late-2026 research: Eastside, Mesa Verde, Westside, South Coast Metro, Central and SoBeCa, and College Park and Mesa del Mar.</p><p>Mesa Verde is the neighborhood guide that is live. The other five cards are visible so the set is complete, and they stay unlinked until those guides ship. Market figures below are approximate list-price benchmarks, not live MLS data.</p><p>Source: <a href="https://www.costamesaca.gov/community/about/history">City of Costa Mesa history</a>. Price source: Justin Nassie neighborhood research, compiled Dec. 29, 2026.</p></div></section>
+    <section class="cm-section cm-section-soft" id="market" data-section="Market"><div class="cm-wrap"><div class="cm-kicker">Market snapshot</div><h2>Costa Mesa submarkets, late 2026</h2>${marketTable()}</div></section>
+    <section class="cm-section" id="submarkets" data-section="Submarkets"><div class="cm-wrap"><div class="cm-kicker">Neighborhoods</div><h2>Costa Mesa submarkets</h2><div class="cm-hood-grid">${NEIGHBORHOODS.map(hubCard).join("")}</div></div></section>
+    <section class="cm-section cm-section-soft" id="qa" data-section="Q&amp;A"><div class="cm-wrap"><h2>Costa Mesa questions</h2>${faqHtml(hubFaqsLive)}</div></section>
+    <section class="cm-section" id="alerts-bottom" data-section="Listing alerts"><div class="cm-wrap"><div class="cm-kicker">Listing alerts</div><h2>Get new listings</h2>${compactAlert("Costa Mesa")}</div></section>
   </main>
   <footer class="cm-footer">
     <div class="cm-wrap">
@@ -685,6 +765,7 @@ writeFile("sites/costamesa-path/index.html", `<!DOCTYPE html>
             <li><a href="mailto:justin@brandastic.com">justin@brandastic.com</a></li>
           </ul>
         </div>
+        ${contactCard()}
       </div>
       <div class="cm-footer-bottom">
         <div class="cm-footer-legal">
@@ -701,7 +782,11 @@ writeFile("sites/costamesa-path/index.html", `<!DOCTYPE html>
       </div>
     </div>
   </footer>
-  <script src="/costamesa/costamesa.js?v=cm-6"></script>
+  <div class="cm-mobile-cta">
+    <a class="cm-cta-primary" href="/costamesa/mesa-verde/tools/home-value">Home value</a>
+    <a class="cm-cta-secondary" href="#alerts">Listing alerts</a>
+  </div>
+  <script src="/costamesa/costamesa.js?v=cm-13"></script>
 </body>
 </html>
 `);
