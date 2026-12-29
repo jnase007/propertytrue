@@ -75,14 +75,15 @@ function isAssetPath(pathname: string): boolean {
   );
 }
 
-function markdownResponse(body: string, status: number, method: string): Response {
+function markdownResponse(body: string, status: number): Response {
   const headers = new Headers({
     "Content-Type": MARKDOWN_TYPE,
     Vary: "Accept, Accept-Encoding",
     "Cache-Control": "public, max-age=0, must-revalidate",
     "X-Content-Type-Options": "nosniff",
   });
-  return new Response(method === "HEAD" ? null : body, { status, headers });
+  // Always include the body so HEAD responses keep Content-Type; the platform strips the body.
+  return new Response(body, { status, headers });
 }
 
 function continueHtml(): Response {
@@ -110,7 +111,7 @@ export default function middleware(request: Request) {
   const wantsMd = wantsMarkdown(request.headers.get("accept"));
 
   if (wantsMd && PUBLIC_MARKDOWN_PATHS.has(markdownPath)) {
-    return markdownResponse(MARKDOWN_PAGES[markdownPath], 200, method);
+    return markdownResponse(MARKDOWN_PAGES[markdownPath], 200);
   }
 
   if (PUBLIC_MARKDOWN_PATHS.has(markdownPath) || OTHER_VALID_PATHS.has(pathname) || OTHER_VALID_PATHS.has(markdownPath)) {
@@ -118,7 +119,7 @@ export default function middleware(request: Request) {
   }
 
   if (wantsMd) {
-    return markdownResponse(MARKDOWN_404, 404, method);
+    return markdownResponse(MARKDOWN_404, 404);
   }
 
   return continueHtml();
