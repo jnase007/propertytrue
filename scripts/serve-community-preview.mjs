@@ -38,9 +38,16 @@ function mapPath(pathname) {
   if (pathname === "/costamesa" || pathname === "/costamesa/") {
     return "/sites/costamesa-path/index.html";
   }
-  if (pathname === "/costamesa/mesa-verde" || pathname.startsWith("/costamesa/mesa-verde/")) {
-    const inner = pathname.slice("/costamesa/mesa-verde".length) || "/";
-    return inner === "/" ? "/sites/mesaverde-path/index.html" : `/sites/mesaverde-path${inner}`;
+  const livePaths = {
+    "/costamesa/mesa-verde": "mesaverde-path",
+    "/costamesa/eastside": "eastside-path",
+    "/costamesa/westside": "westside-path",
+  };
+  for (const [prefix, folder] of Object.entries(livePaths)) {
+    if (pathname === prefix || pathname.startsWith(prefix + "/")) {
+      const inner = pathname.slice(prefix.length) || "/";
+      return inner === "/" ? `/sites/${folder}/index.html` : `/sites/${folder}${inner}`;
+    }
   }
   if (pathname === "/re" || pathname.startsWith("/re/")) {
     const rest = pathname === "/re" ? "/" : pathname.slice(3) || "/";
