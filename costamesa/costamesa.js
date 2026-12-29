@@ -44,6 +44,22 @@
     });
   }
 
+  const hoodsBtn = document.querySelector(".cm-hoods-btn");
+  const hoodsMenu = document.getElementById("cmHoodsMenu");
+  if (hoodsBtn && hoodsMenu) {
+    hoodsBtn.addEventListener("click", () => {
+      const open = hoodsMenu.hasAttribute("hidden");
+      hoodsMenu.toggleAttribute("hidden", !open);
+      hoodsBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    document.addEventListener("click", (event) => {
+      if (!event.target.closest(".cm-hoods")) {
+        hoodsMenu.setAttribute("hidden", "");
+        hoodsBtn.setAttribute("aria-expanded", "false");
+      }
+    });
+  }
+
   const menuBtn = document.getElementById("cmMenuBtn");
   const drawer = document.getElementById("cmDrawer");
   const closeBtn = document.getElementById("cmDrawerClose");
