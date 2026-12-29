@@ -42,6 +42,9 @@ function mapPath(pathname) {
     "/costamesa/mesa-verde": "mesaverde-path",
     "/costamesa/eastside": "eastside-path",
     "/costamesa/westside": "westside-path",
+    "/costamesa/south-coast-metro": "southcoastmetro-path",
+    "/costamesa/sobeca": "sobeca-path",
+    "/costamesa/college-park": "collegepark-path",
   };
   for (const [prefix, folder] of Object.entries(livePaths)) {
     if (pathname === prefix || pathname.startsWith(prefix + "/")) {

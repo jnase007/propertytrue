@@ -1,7 +1,7 @@
 (function () {
   const path = location.pathname;
   let previewPrefix = "";
-  const livePaths = ["/costamesa/mesa-verde", "/costamesa/eastside", "/costamesa/westside"];
+  const livePaths = ["/costamesa/mesa-verde", "/costamesa/eastside", "/costamesa/westside", "/costamesa/south-coast-metro", "/costamesa/sobeca", "/costamesa/college-park"];
   const livePath = livePaths.find((prefix) => path === prefix || path.startsWith(prefix + "/"));
   if (livePath) {
     previewPrefix = livePath;
