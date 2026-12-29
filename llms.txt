@@ -44,7 +44,6 @@ Public pages are listed at https://propertytrue.com/sitemap.xml. Public pages ar
 ## Notes for agents
 
 - Full economics, private materials, and operator rooms are not published on this site.
-- robots.txt disallows `/deals/`, `/deals/calculator/`, and `/deals.html`. Do not treat those paths as public content.
 - Contact path: https://propertytrue.com/access.html
 - Sitemap: https://propertytrue.com/sitemap.xml
 - Markdown: request a public page with `Accept: text/markdown`.

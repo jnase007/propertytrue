@@ -242,8 +242,6 @@ Private real estate capital for operators and investors. Direct relationships.
 
 #### Operator
 
-[Deal Room](https://propertytrue.com/deals/)
-
 [Contact](https://propertytrue.com/access.html)
 
 [Privacy](https://propertytrue.com/privacy.html)
@@ -289,8 +287,6 @@ TrueHold
 [Returns Calculator](https://propertytrue.com/truehold-returns-calculator.html)
 
 Operator
-
-[Deal Room](https://propertytrue.com/deals/)
 
 [Contact Us](https://propertytrue.com/access.html)
 
