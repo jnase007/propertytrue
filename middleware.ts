@@ -1,7 +1,6 @@
-import { next } from "@vercel/functions";
+import { next, rewrite } from "@vercel/functions";
 import {
   MARKDOWN_404,
-  MARKDOWN_PAGES,
   OTHER_VALID_PATHS,
   PUBLIC_MARKDOWN_PATHS,
 } from "./lib/agent-markdown";
@@ -69,21 +68,30 @@ function isPrivatePath(pathname: string): boolean {
 
 function isAssetPath(pathname: string): boolean {
   if (pathname.startsWith("/assets/")) return true;
+  if (pathname.startsWith("/agent-md/")) return true;
   if (pathname.startsWith("/_vercel/")) return true;
-  return /\.(?:css|js|mjs|map|jpg|jpeg|png|gif|svg|webp|ico|mp4|webm|woff2?|ttf|eot|txt|xml|json|pdf)$/i.test(
+  return /\.(?:css|js|mjs|map|jpg|jpeg|png|gif|svg|webp|ico|mp4|webm|woff2?|ttf|eot|txt|xml|json|pdf|md)$/i.test(
     pathname,
   );
 }
 
-function markdownResponse(body: string, status: number): Response {
-  const headers = new Headers({
+function markdownFileFor(pathname: string): string {
+  return pathname === "/" ? "/agent-md/index.md" : `/agent-md${pathname}.md`;
+}
+
+function markdownHeaders(): HeadersInit {
+  return {
     "Content-Type": MARKDOWN_TYPE,
     Vary: "Accept, Accept-Encoding",
     "Cache-Control": "public, max-age=0, must-revalidate",
     "X-Content-Type-Options": "nosniff",
-  });
-  // Always include the body so HEAD responses keep Content-Type; the platform strips the body.
-  return new Response(body, { status, headers });
+  };
+}
+
+function markdownNotFound(): Response {
+  const headers = new Headers(markdownHeaders());
+  headers.set("Content-Length", String(new TextEncoder().encode(MARKDOWN_404).length));
+  return new Response(MARKDOWN_404, { status: 404, headers });
 }
 
 function continueHtml(): Response {
@@ -111,7 +119,9 @@ export default function middleware(request: Request) {
   const wantsMd = wantsMarkdown(request.headers.get("accept"));
 
   if (wantsMd && PUBLIC_MARKDOWN_PATHS.has(markdownPath)) {
-    return markdownResponse(MARKDOWN_PAGES[markdownPath], 200);
+    return rewrite(new URL(markdownFileFor(markdownPath), request.url), {
+      headers: markdownHeaders(),
+    });
   }
 
   if (PUBLIC_MARKDOWN_PATHS.has(markdownPath) || OTHER_VALID_PATHS.has(pathname) || OTHER_VALID_PATHS.has(markdownPath)) {
@@ -119,7 +129,7 @@ export default function middleware(request: Request) {
   }
 
   if (wantsMd) {
-    return markdownResponse(MARKDOWN_404, 404);
+    return markdownNotFound();
   }
 
   return continueHtml();

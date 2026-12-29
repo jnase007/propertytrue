@@ -366,4 +366,12 @@ export const MARKDOWN_404 = ${tsString(markdown404)};
 
 mkdirSync(join(ROOT, "lib"), { recursive: true });
 writeFileSync(join(ROOT, "lib/agent-markdown.ts"), output);
-console.log(`Wrote lib/agent-markdown.ts for ${Object.keys(pages).length} public pages.`);
+
+const agentMdDir = join(ROOT, "agent-md");
+mkdirSync(agentMdDir, { recursive: true });
+for (const [pathname, markdown] of Object.entries(pages)) {
+  const fileName = pathname === "/" ? "index.md" : `${pathname.replace(/^\//, "")}.md`;
+  writeFileSync(join(agentMdDir, fileName), markdown);
+}
+writeFileSync(join(agentMdDir, "404.md"), markdown404);
+console.log(`Wrote lib/agent-markdown.ts and agent-md/*.md for ${Object.keys(pages).length} public pages.`);
