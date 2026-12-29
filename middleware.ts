@@ -4,8 +4,49 @@ import {
   OTHER_VALID_PATHS,
   PUBLIC_MARKDOWN_PATHS,
 } from "./lib/agent-markdown";
+import {
+  RE_MARKDOWN_404,
+  RE_PUBLIC_MARKDOWN_PATHS,
+} from "./lib/re-markdown";
 
 const MARKDOWN_TYPE = "text/markdown; charset=utf-8";
+const RE_ORIGIN = "https://re.propertytrue.com";
+
+const COMMUNITY_HOSTS: Record<string, string> = {
+  "re.propertytrue.com": "re",
+  "re.localhost": "re",
+  "eastside.propertytrue.com": "eastside",
+  "eastside.localhost": "eastside",
+  "mesaverde.propertytrue.com": "mesaverde",
+  "mesaverde.localhost": "mesaverde",
+  "westside.propertytrue.com": "westside",
+  "westside.localhost": "westside",
+  "southcoastmetro.propertytrue.com": "southcoastmetro",
+  "southcoastmetro.localhost": "southcoastmetro",
+  "sobeca.propertytrue.com": "sobeca",
+  "sobeca.localhost": "sobeca",
+  "collegepark.propertytrue.com": "collegepark",
+  "collegepark.localhost": "collegepark",
+};
+
+const PREVIEW_SITES = new Set([
+  "re",
+  "eastside",
+  "mesaverde",
+  "westside",
+  "southcoastmetro",
+  "sobeca",
+  "collegepark",
+]);
+
+const NEIGHBORHOOD_REDIRECTS: Record<string, string> = {
+  eastside: "https://eastside.propertytrue.com/",
+  "mesa-verde": "https://mesaverde.propertytrue.com/",
+  westside: "https://westside.propertytrue.com/",
+  "south-coast-metro": "https://southcoastmetro.propertytrue.com/",
+  "central-sobeca": "https://sobeca.propertytrue.com/",
+  "college-park-mesa-del-mar": "https://collegepark.propertytrue.com/",
+};
 
 type AcceptEntry = { type: string; q: number };
 
@@ -62,17 +103,28 @@ function normalizePath(pathname: string): string {
   return pathname;
 }
 
+function requestHost(request: Request, url: URL): string {
+  const forwarded = request.headers.get("x-forwarded-host");
+  const host = (forwarded || request.headers.get("host") || url.host || "")
+    .split(",")[0]
+    .trim()
+    .toLowerCase();
+  return host.replace(/:\d+$/, "");
+}
+
+function isPreviewHost(host: string): boolean {
+  return host.endsWith(".vercel.app") || host === "localhost" || host === "127.0.0.1";
+}
+
 function isPrivatePath(pathname: string): boolean {
-  return (
-    pathname === "/admin" ||
-    pathname.startsWith("/admin/") ||
-    pathname.startsWith("/api/")
-  );
+  return pathname === "/admin" || pathname.startsWith("/admin/") || pathname.startsWith("/api/");
 }
 
 function isAssetPath(pathname: string): boolean {
   if (pathname.startsWith("/assets/")) return true;
+  if (pathname.startsWith("/costamesa/")) return true;
   if (pathname.startsWith("/agent-md/")) return true;
+  if (pathname.startsWith("/re-md/")) return true;
   if (pathname.startsWith("/_vercel/")) return true;
   return /\.(?:css|js|mjs|map|jpg|jpeg|png|gif|svg|webp|ico|mp4|webm|woff2?|ttf|eot|txt|xml|json|pdf|md)$/i.test(
     pathname,
@@ -92,18 +144,96 @@ function markdownHeaders(): HeadersInit {
   };
 }
 
-function markdownNotFound(): Response {
+function markdownNotFound(body = MARKDOWN_404): Response {
   const headers = new Headers(markdownHeaders());
-  headers.set("Content-Length", String(new TextEncoder().encode(MARKDOWN_404).length));
-  return new Response(MARKDOWN_404, { status: 404, headers });
+  headers.set("Content-Length", String(new TextEncoder().encode(body).length));
+  return new Response(body, { status: 404, headers });
 }
 
 function continueHtml(): Response {
   return next({
+    headers: { Vary: mergeVary("Accept-Encoding") },
+  });
+}
+
+function redirect(location: string, status = 301): Response {
+  return new Response(null, {
+    status,
     headers: {
-      Vary: mergeVary("Accept-Encoding"),
+      Location: location,
+      "Cache-Control": "public, max-age=0, must-revalidate",
     },
   });
+}
+
+function siteFilePath(site: string, publicPath: string): string {
+  if (publicPath === "/") return `/sites/${site}/index.html`;
+  if (publicPath === "/sitemap.xml") return `/sites/${site}/sitemap.xml`;
+  if (publicPath === "/robots.txt") return `/sites/${site}/robots.txt`;
+  if (publicPath === "/llms.txt") return `/sites/${site}/llms.txt`;
+  return `/sites/${site}${publicPath}`;
+}
+
+function markdownKey(site: string, publicPath: string): string {
+  return `${site}:${publicPath}`;
+}
+
+function serveSite(request: Request, site: string, publicPath: string): Response {
+  const wantsMd = wantsMarkdown(request.headers.get("accept"));
+
+  if (publicPath === "/sitemap.xml" || publicPath === "/robots.txt" || publicPath === "/llms.txt") {
+    return rewrite(new URL(siteFilePath(site, publicPath), request.url));
+  }
+
+  if (isAssetPath(publicPath) || isPrivatePath(publicPath)) {
+    return next();
+  }
+
+  const key = markdownKey(site, publicPath === "/index.html" ? "/" : publicPath);
+  if (wantsMd && RE_PUBLIC_MARKDOWN_PATHS.has(key)) {
+    const mdPath = publicPath === "/" ? `/re-md/${site}/index.md` : `/re-md/${site}${publicPath}.md`;
+    return rewrite(new URL(mdPath, request.url), { headers: markdownHeaders() });
+  }
+
+  if (wantsMd) {
+    return markdownNotFound(RE_MARKDOWN_404);
+  }
+
+  return rewrite(new URL(siteFilePath(site, publicPath === "/index.html" ? "/" : publicPath), request.url), {
+    headers: { Vary: mergeVary("Accept-Encoding, Host") },
+  });
+}
+
+function previewSiteFromPath(pathname: string): { site: string; publicPath: string } | null {
+  if (pathname === "/re") return { site: "re", publicPath: "/" };
+  if (!pathname.startsWith("/re/")) return null;
+  const rest = pathname.slice(3);
+  const first = rest.split("/").filter(Boolean)[0];
+  if (first && PREVIEW_SITES.has(first) && first !== "re") {
+    const publicPath = rest.slice(first.length + 1) || "/";
+    return { site: first, publicPath: publicPath.startsWith("/") ? publicPath : `/${publicPath}` };
+  }
+  return { site: "re", publicPath: rest || "/" };
+}
+
+function costamesaTarget(pathname: string, preview: boolean, origin: string): string {
+  const rest = pathname === "/costamesa" ? "" : pathname.slice("/costamesa".length);
+  const slug = rest.split("/").filter(Boolean)[0] || "";
+  if (preview) {
+    if (!slug) return `${origin}/re/`;
+    if (NEIGHBORHOOD_REDIRECTS[slug]) {
+      const site = NEIGHBORHOOD_REDIRECTS[slug].replace("https://", "").split(".")[0];
+      const deeper = rest.split("/").filter(Boolean).slice(1).join("/");
+      return `${origin}/re/${site}/${deeper}`.replace(/\/$/, "") || `${origin}/re/${site}/`;
+    }
+    return `${origin}/re${rest}`;
+  }
+  if (!slug) return `${RE_ORIGIN}/`;
+  if (NEIGHBORHOOD_REDIRECTS[slug]) {
+    const deeper = rest.split("/").filter(Boolean).slice(1).join("/");
+    return deeper ? `${NEIGHBORHOOD_REDIRECTS[slug]}${deeper}` : NEIGHBORHOOD_REDIRECTS[slug];
+  }
+  return `${RE_ORIGIN}${rest}`;
 }
 
 export default function middleware(request: Request) {
@@ -113,9 +243,35 @@ export default function middleware(request: Request) {
   }
 
   const url = new URL(request.url);
+  const host = requestHost(request, url);
   const pathname = normalizePath(url.pathname);
+  const siteParam = url.searchParams.get("site");
 
-  if (isAssetPath(pathname) || isPrivatePath(pathname)) {
+  if (pathname === "/costamesa" || pathname.startsWith("/costamesa/")) {
+    const preview = isPreviewHost(host);
+    return redirect(costamesaTarget(pathname, preview, url.origin) + url.search, preview ? 302 : 301);
+  }
+
+  const hostSite = COMMUNITY_HOSTS[host];
+  if (hostSite) {
+    if (pathname === "/re" || pathname.startsWith("/re/")) {
+      const stripped = pathname === "/re" ? "/" : pathname.slice(3) || "/";
+      return redirect(`https://${host}${stripped}${url.search}`);
+    }
+    return serveSite(request, hostSite, pathname);
+  }
+
+  if (isPreviewHost(host) && siteParam && PREVIEW_SITES.has(siteParam)) {
+    const dest = siteParam === "re" ? "/re/" : `/re/${siteParam}/`;
+    return redirect(`${url.origin}${dest}`, 302);
+  }
+
+  const preview = isPreviewHost(host) ? previewSiteFromPath(pathname) : null;
+  if (preview) {
+    return serveSite(request, preview.site, preview.publicPath);
+  }
+
+  if (pathname.startsWith("/sites/") || isAssetPath(pathname) || isPrivatePath(pathname)) {
     return next();
   }
 
@@ -128,7 +284,11 @@ export default function middleware(request: Request) {
     });
   }
 
-  if (PUBLIC_MARKDOWN_PATHS.has(markdownPath) || OTHER_VALID_PATHS.has(pathname) || OTHER_VALID_PATHS.has(markdownPath)) {
+  if (
+    PUBLIC_MARKDOWN_PATHS.has(markdownPath) ||
+    OTHER_VALID_PATHS.has(pathname) ||
+    OTHER_VALID_PATHS.has(markdownPath)
+  ) {
     return continueHtml();
   }
 
@@ -140,9 +300,5 @@ export default function middleware(request: Request) {
 }
 
 export const config = {
-  matcher: [
-    "/",
-    "/index.html",
-    "/((?!assets/|_vercel/|favicon\\.ico|robots\\.txt|sitemap\\.xml|llms\\.txt).*)",
-  ],
+  matcher: ["/", "/index.html", "/robots.txt", "/sitemap.xml", "/llms.txt", "/((?!assets/|_vercel/|favicon\\.ico).*)"],
 };

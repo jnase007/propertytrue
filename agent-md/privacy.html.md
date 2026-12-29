@@ -18,23 +18,27 @@ Legal
 
 # Privacy Policy
 
-Last updated: July 14, 2026
+Last updated: December 29, 2026
 
 ### Who we are
 
-Property True (“we,” “us”) operates propertytrue.com as a private real estate capital brand presence. This policy explains how we handle information submitted through this website.
+Property True (“we,” “us”) operates propertytrue.com and the Costa Mesa community sites, including mesaverde.propertytrue.com. This policy explains how we handle information submitted through these websites.
 
 ### Information we collect
 
-If you use the access / conversation request form, we may collect: name, email, phone (optional), role, interest, check-size band, and any note you provide. Server logs may include IP address, browser type, and pages requested.
+If you use a form, we may collect the details you type: name, email, phone if you provide it, neighborhood, price range, beds, street address for a home-value or equity request, and any note. Community forms may also record the form type. Server logs may include IP address, browser type, and pages requested.
 
 ### How we use information
 
-We use submitted information to respond to inquiries, evaluate mutual fit for private conversations, maintain relationship records, and improve the site. We do not sell personal information.
+We use submitted information to respond to inquiries, send requested listing alerts or follow-up, maintain relationship records, and improve the site. If you submit a form, you agree we may contact you by phone, text, or email about real estate. Consent is not required to buy. Message and data rates may apply. Reply STOP to opt out of texts.
+
+### Cookies and analytics
+
+The sites may use cookies or similar storage needed to run the site, such as a preview setting. We do not currently run a separate advertising analytics product on the community pages. Hosting logs may still record technical visit data.
 
 ### Sharing
 
-We may share information with service providers who process form delivery or hosting, or when required by law.
+We may share information with service providers who process form delivery or hosting, or when required by law. Form delivery currently uses FormSubmit to send the message to justin@brandastic.com.
 
 ### Retention
 
@@ -44,13 +48,21 @@ Inquiry records are retained as long as useful for relationship and compliance p
 
 We use reasonable administrative and technical safeguards. No internet transmission is fully secure.
 
+### California privacy rights
+
+If you are a California resident, the CCPA and CPRA give you the right to know what personal information we collect, to request access or deletion, to correct inaccurate information, and to opt out of sale or sharing. We do not sell personal information. To make a request, email justin@brandastic.com or use the contact path on this site. We will not discriminate against you for making a privacy request.
+
+### Do Not Sell or Share My Personal Information
+
+We do not sell personal information. We also do not share personal information for cross-context behavioral advertising. If that changes, this page will say so. To ask a question or make a related request, email justin@brandastic.com.
+
 ### Your choices
 
-To request access, correction, or deletion of information you submitted, contact us using the access form path or reply to any email you receive from us.
+To request access, correction, or deletion of information you submitted, email justin@brandastic.com or reply to any email you receive from us.
 
 ### Not an offer
 
-This website is informational only and does not constitute an offer or solicitation of securities.
+The investor website is informational only and does not constitute an offer or solicitation of securities. Community pages are neighborhood information, not a brokerage listing service.
 
 ### Changes
 
@@ -103,6 +115,10 @@ Private real estate capital for operators and investors. Direct relationships.
 [Privacy](https://propertytrue.com/privacy.html)
 
 **©  Property True.** General information only. Not an offer to sell securities. Private placements, if any, are made only through confidential documents to qualified investors. Real estate involves risk, including loss of principal. Not investment, legal, or tax advice.
+
+· [Privacy](https://propertytrue.com/privacy.html) · [Do Not Sell or Share My Personal Information](https://propertytrue.com/privacy.html#do-not-sell) · [Accessibility](https://propertytrue.com/accessibility.html)
+
+[Equal Housing Opportunity](https://propertytrue.com/privacy.html)
 
 Navigate
 

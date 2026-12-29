@@ -2,7 +2,8 @@
   "name": "propertytrue",
   "private": true,
   "scripts": {
-    "build:markdown": "node scripts/build-agent-markdown.mjs"
+    "build:markdown": "node scripts/build-agent-markdown.mjs",
+    "build:costamesa": "node scripts/build-costamesa.mjs"
   },
   "dependencies": {
     "@vercel/functions": "^4.0.8"

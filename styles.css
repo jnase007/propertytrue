@@ -4293,6 +4293,26 @@ main { z-index: 0 !important; }
   margin-top: 2.2rem;
   padding-top: 1.35rem;
   border-top: 1px solid rgba(170, 190, 220, 0.10);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1.2rem;
+}
+.footer-eho {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex: 0 0 auto;
+  color: #c5cddc;
+  font-size: 0.72rem;
+  letter-spacing: 0.03em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.footer-eho img { width: 32px; height: 32px; }
+@media (max-width: 720px) {
+  .footer-bottom { flex-direction: column; align-items: flex-start; }
+  .footer-eho { align-self: flex-end; }
 }
 .site-footer .legal-copy {
   color: #8b95a7;
