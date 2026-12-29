@@ -1,7 +1,9 @@
 (function () {
   const path = location.pathname;
   let previewPrefix = "";
-  if (path === "/re" || path.startsWith("/re/")) {
+  if (path === "/costamesa/mesa-verde" || path.startsWith("/costamesa/mesa-verde/")) {
+    previewPrefix = "/costamesa/mesa-verde";
+  } else if (path === "/re" || path.startsWith("/re/")) {
     const rest = path === "/re" ? "" : path.slice(3);
     const first = rest.split("/").filter(Boolean)[0];
     const sites = ["eastside", "mesaverde", "westside", "southcoastmetro", "sobeca", "collegepark"];

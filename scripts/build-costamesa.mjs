@@ -86,7 +86,7 @@ const SITE_BY_NEIGHBORHOOD = Object.fromEntries(
 
 const MARKET_ROWS = [
   ["Eastside", "https://eastside.propertytrue.com/", "~$2,350,000", "~$1,282", "Custom & renovated single-family"],
-  ["Mesa Verde", "https://mesaverde.propertytrue.com/", "~$1,999,900", "~$951", "Mid-century ranch single-family"],
+  ["Mesa Verde", "https://propertytrue.com/costamesa/mesa-verde", "~$1,999,900", "~$951", "Mid-century ranch single-family"],
   ["North Costa Mesa", "https://southcoastmetro.propertytrue.com/", "~$1,695,000", "~$705", "Condos, townhomes & tract homes"],
   ["Mesa del Mar", "https://collegepark.propertytrue.com/", "~$1,600,000", "~$881", "Single-family tract homes"],
   ["Westside", "https://westside.propertytrue.com/", "~$1,339,000", "~$762", "Mixed infill, townhomes & cottages"],
@@ -138,7 +138,7 @@ function nav(site, active) {
           ["/guides", "Guides"],
           ["/news", "News"],
           ["/tools/home-value", "Home value"],
-          ["https://re.propertytrue.com/", "Costa Mesa hub"],
+          ["https://propertytrue.com/costamesa", "Costa Mesa"],
         ];
   return items
     .map(([href, label]) => `<a${active === href ? ' class="is-active"' : ""} href="${href}">${label}</a>`)
@@ -148,7 +148,11 @@ function nav(site, active) {
 function siblingLinks(currentId) {
   return Object.values(SITES)
     .filter((site) => site.id !== "re" && site.id !== currentId)
-    .map((site) => `<a href="${site.origin}/">${esc(site.name)}</a>`)
+    .map((site) =>
+      site.id === "mesaverde"
+        ? `<a href="https://propertytrue.com/costamesa/mesa-verde">${esc(site.name)}</a>`
+        : `<span>${esc(site.name)} guide coming soon</span>`,
+    )
     .join("");
 }
 
@@ -173,7 +177,7 @@ function chrome(site, { title, description, canonical, active, bodyClass, schema
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
-  <link rel="stylesheet" href="/costamesa/costamesa.css?v=cm-3" />
+  <link rel="stylesheet" href="/costamesa/costamesa.css?v=cm-5" />
 </head>
 <body class="${bodyClass || ""}" data-site="${site.id}">
   <a class="cm-skip" href="#main">Skip to content</a>
@@ -219,13 +223,13 @@ function chrome(site, { title, description, canonical, active, bodyClass, schema
         <div>
           <h2>Costa Mesa</h2>
           <ul>
-            <li><a href="https://re.propertytrue.com/">City hub</a></li>
-            <li><a href="https://eastside.propertytrue.com/">Eastside</a></li>
-            <li><a href="https://mesaverde.propertytrue.com/">Mesa Verde</a></li>
-            <li><a href="https://westside.propertytrue.com/">Westside</a></li>
-            <li><a href="https://southcoastmetro.propertytrue.com/">South Coast Metro</a></li>
-            <li><a href="https://sobeca.propertytrue.com/">SoBeCa</a></li>
-            <li><a href="https://collegepark.propertytrue.com/">College Park</a></li>
+            <li><a href="https://propertytrue.com/costamesa">Costa Mesa</a></li>
+            <li><a href="https://propertytrue.com/costamesa/mesa-verde">Mesa Verde</a></li>
+            <li>Eastside, coming soon</li>
+            <li>Westside, coming soon</li>
+            <li>South Coast Metro, coming soon</li>
+            <li>SoBeCa, coming soon</li>
+            <li>College Park, coming soon</li>
           </ul>
         </div>
         <div>
@@ -252,7 +256,7 @@ function chrome(site, { title, description, canonical, active, bodyClass, schema
       </div>
     </div>
   </footer>
-  <script src="/costamesa/costamesa.js?v=cm-3"></script>
+  <script src="/costamesa/costamesa.js?v=cm-5"></script>
 </body>
 </html>`;
 }
@@ -288,7 +292,10 @@ function eventsHtml(limit) {
   return updates.events.slice(0, limit).map((item) => `<article class="cm-news-item"><span class="cm-event-when">${esc(item.start)}${item.end && item.end !== item.start ? " – " + esc(item.end) : ""}</span><h3>${esc(item.title)}</h3><p>${esc(item.summary)}</p><p>${esc(item.place)}</p><p class="cm-source">Source: <a href="${esc(item.url)}">${esc(item.source)}</a></p></article>`).join("");
 }
 function marketTable() {
-  const rows = MARKET_ROWS.map(([name, href, price, ppsf, housing]) => `<tr><td><a href="${href}">${esc(name)}</a></td><td>${esc(price)}</td><td>${esc(ppsf)}</td><td>${esc(housing)}</td></tr>`).join("");
+  const rows = MARKET_ROWS.map(([name, href, price, ppsf, housing]) => {
+    const label = name === "Mesa Verde" ? `<a href="${href}">${esc(name)}</a>` : esc(name);
+    return `<tr><td>${label}</td><td>${esc(price)}</td><td>${esc(ppsf)}</td><td>${esc(housing)}</td></tr>`;
+  }).join("");
   return `<div class="cm-table-wrap"><table><thead><tr><th>Submarket</th><th>Median list price, late 2026, approx.</th><th>Price/sq ft, late 2026, approx.</th><th>Primary housing</th></tr></thead><tbody>${rows}</tbody></table></div><p class="cm-fine">Source: Justin Nassie neighborhood research compiled Dec. 29, 2026. Approximate list-price benchmarks, not closed sales and not live MLS data.</p>`;
 }
 function faqHtml(faqs) {
@@ -398,16 +405,16 @@ for (const n of NEIGHBORHOODS) {
     canonical: url,
     active: "/",
     bodyClass: `hood-${n.slug}`,
-    schema: { "@context": "https://schema.org", "@graph": [{ "@type": "Article", headline: n.h1, description: n.description, dateModified: "2026-12-29", author: { "@type": "Person", name: "Justin Nassie" }, mainEntityOfPage: url }, { "@type": "Place", name: n.name, containedInPlace: { "@type": "City", name: "Costa Mesa" } }, crumbs([{ name: "Costa Mesa", url: "https://re.propertytrue.com/" }, { name: n.name, url }]), faqSchema(n.faqs, url)] },
+    schema: { "@context": "https://schema.org", "@graph": [{ "@type": "Article", headline: n.h1, description: n.description, dateModified: "2026-12-29", author: { "@type": "Person", name: "Justin Nassie" }, mainEntityOfPage: url }, { "@type": "Place", name: n.name, containedInPlace: { "@type": "City", name: "Costa Mesa" } }, crumbs([{ name: "Costa Mesa", url: "https://propertytrue.com/costamesa" }, { name: n.name, url }]), faqSchema(n.faqs, url)] },
     main: `${hero(site, n.kicker, n.h1, n.answer)}
-    <section class="cm-section cm-section-soft"><div class="cm-wrap cm-stat-row"><div class="cm-stat"><div class="cm-stat-label">Median list price, late 2026, approx.</div><div class="cm-stat-value">${esc(n.median)}</div><div class="cm-stat-note">${esc(n.medianNote)}</div></div><div class="cm-stat"><div class="cm-stat-label">Price/sq ft, late 2026, approx.</div><div class="cm-stat-value">${esc(n.ppsf)}</div><div class="cm-stat-note">Price per square foot, late 2026, approx. Not a live MLS figure.</div></div><div class="cm-stat"><div class="cm-stat-label">Primary housing type</div><div class="cm-stat-value" style="font-size:1.15rem">${esc(n.housing)}</div></div></div></section>
+    <section class="cm-section cm-section-soft"><div class="cm-wrap cm-stat-row"><div class="cm-stat"><div class="cm-stat-label">Median list price</div><div class="cm-stat-value">${esc(n.median)}</div><div class="cm-stat-note">${esc(n.medianNote)}</div></div><div class="cm-stat"><div class="cm-stat-label">Price per sq ft</div><div class="cm-stat-value">${esc(n.ppsf)}</div><div class="cm-stat-note">Late 2026, approx. Not a live MLS figure.</div></div><div class="cm-stat"><div class="cm-stat-label">Primary housing type</div><div class="cm-stat-value" style="font-size:1.15rem">${esc(n.housing)}</div><div class="cm-stat-note">Typical stock in this neighborhood, not a listing.</div></div></div></section>
     ${homesBlock(n)}
     <section class="cm-section cm-section-soft"><div class="cm-wrap cm-prose">${n.sections.map((s) => `<h2>${esc(s.h)}</h2>${s.html}`).join("")}<h2>Micro-pockets</h2><div class="cm-related">${pockets.map((p) => `<a href="/${p.slug}">${esc(p.name)}</a>`).join("")}</div><h2>Sources</h2><ul class="cm-list">${n.sources.map((s) => `<li>${s}</li>`).join("")}</ul></div></section>
     <section class="cm-section"><div class="cm-wrap"><h2>Local news</h2><div class="cm-news-list">${newsHtml(4)}</div></div></section>
     <section class="cm-section cm-section-soft"><div class="cm-wrap"><h2>Events</h2><div class="cm-news-list">${eventsHtml(4)}</div></div></section>
     <section class="cm-section" id="home-value"><div class="cm-wrap" style="max-width:760px"><div class="cm-kicker">Home value</div><h2>What is my ${esc(n.name)} home worth?</h2><p class="cm-lead">This request may produce an automated estimate. It is not an appraisal or a broker price opinion.</p>${tools(n.name).worth}</div></section>
     <section class="cm-section cm-section-soft"><div class="cm-wrap"><h2>${esc(n.name)} questions</h2>${faqHtml(n.faqs)}</div></section>
-    <section class="cm-section cm-section-soft"><div class="cm-wrap"><h2>Other neighborhood sites</h2><div class="cm-related">${siblingLinks(site.id)}<a href="https://re.propertytrue.com/">Costa Mesa hub</a></div></div></section>`,
+    <section class="cm-section cm-section-soft"><div class="cm-wrap"><h2>Other Costa Mesa neighborhoods</h2><p class="cm-lead">Mesa Verde is live now. The other neighborhood guides will open after review.</p><div class="cm-related">${siblingLinks(site.id)}<a href="https://propertytrue.com/costamesa">Costa Mesa</a></div></div></section>`,
   }));
 
   record(site.id, "/homes", chrome(site, {
@@ -445,7 +452,7 @@ for (const n of NEIGHBORHOODS) {
       <h2>Schools, parks, and daily errands</h2><p>Use the parent ${esc(pocket.neighborhood)} guide for campus names, park addresses, and dining districts. Newport-Mesa USD assigns schools by home address. Nearby city parks are listed in the City of Costa Mesa park directory. Dining clusters named on this site include East 17th Street, SoBeCa with The LAB and The CAMP, and South Coast Plaza. None of those districts is a substitute for walking the specific block.</p>
       <h2>Commute notes</h2><p>Costa Mesa commuting centers on SR-55, I-405, and SR-73. John Wayne Airport is the closest commercial airport. OCTA Routes 43 and 55 serve Harbor Boulevard and the Santa Ana-to-Newport Beach corridor through Costa Mesa. Drive time from ${esc(pocket.name)} depends on the exact address and the hour.</p>
       <h2>Before you rely on a pocket name</h2><p>${esc(pocket.name)} is a local name used for orientation. It is not a city council district and not a school attendance boundary. Two houses that share the pocket name can still differ in lot size, HOA status, flood or coastal-zone status, and school assignment. Walk the street, read the parcel record, and confirm school assignment with Newport-Mesa USD. The sample homes on the parent neighborhood site are labeled samples, not listings in ${esc(pocket.name)}.</p>
-      <h2>More reading</h2><p><a href="/">Back to ${esc(n.name)}</a> · <a href="https://re.propertytrue.com/guides/adu-sb9">ADU and SB 9 guide</a> · <a href="https://re.propertytrue.com/guides/newport-mesa-schools">Schools guide</a> · <a href="/tools/home-value">Home value request</a></p>`;
+      <h2>More reading</h2><p><a href="/">Back to ${esc(n.name)}</a> · <a href="/guides/adu-sb9">ADU and SB 9 guide</a> · <a href="/guides/newport-mesa-schools">Schools guide</a> · <a href="/tools/home-value">Home value request</a></p>`;
     record(site.id, `/${pocket.slug}`, chrome(site, {
       title: `${pocket.name} | ${n.name}`,
       description: pocket.summary,
@@ -467,7 +474,7 @@ function guidePage(site, guide, pathPrefix) {
     canonical: url,
     active: "/guides",
     schema: { "@context": "https://schema.org", "@graph": [{ "@type": "Article", headline: guide.title, description: guide.description, dateModified: "2026-12-29", mainEntityOfPage: url }, crumbs([{ name: site.name, url: `${site.origin}/` }, { name: guide.title, url }]), faqSchema(faqs, url)] },
-    main: `<section class="cm-hero"><div class="cm-wrap"><nav class="cm-crumb"><a href="/">${esc(site.name)}</a><span>/</span><span>${esc(guide.title)}</span></nav><h1>${esc(guide.title)}</h1><p class="cm-lead">${esc(guide.answer)}</p></div></section><section class="cm-section"><div class="cm-wrap cm-prose">${guide.slug === "market-report" ? marketTable() : ""}${guide.sections.map(([h, p]) => `<h2>${esc(h)}</h2><p>${esc(p)}</p>`).join("")}<h2>How this guide fits the neighborhood sites</h2><p>The Costa Mesa hub on re.propertytrue.com links to six neighborhood sites: Eastside, Mesa Verde, Westside, South Coast Metro, SoBeCa, and College Park. Each neighborhood site repeats the local tools and news, scoped to that neighborhood. Use this guide for the citywide rule or comparison, then open the neighborhood site for streets, housing, and the labeled late-2026 benchmark.</p><h2>What this guide will not do</h2><p>It will not invent a statistic, publish a live listing, or describe neighborhoods by who lives there. If a number is not in a cited source, it is left out. Sample home cards elsewhere on these sites are labeled Sample home - live MLS listings coming soon.</p><h2>Where to go next</h2><p>Open the Costa Mesa hub for the late-2026 comparison table, then open the neighborhood site that matches the housing type you are researching. Use the home-value, monthly equity report, and off-market forms if you want a follow-up. Those forms go to the same PropertyTrue inbox as the investor site. They are requests, not appraisals, listing agreements, or brokerage services. Justin Nassie is a Costa Mesa resident and is not presented on these sites as a licensed agent.</p><p>Sources include City of Costa Mesa pages, Newport-Mesa USD, CalHFA, HCD, OC Parks, OCTA, and Justin Nassie’s Dec. 29, 2026 neighborhood research, as cited on the hub and neighborhood sites.</p></div></section><section class="cm-section cm-section-soft"><div class="cm-wrap"><h2>Questions</h2>${faqHtml(faqs)}</div></section>`,
+    main: `<section class="cm-hero"><div class="cm-wrap"><nav class="cm-crumb"><a href="/">${esc(site.name)}</a><span>/</span><span>${esc(guide.title)}</span></nav><h1>${esc(guide.title)}</h1><p class="cm-lead">${esc(guide.answer)}</p></div></section><section class="cm-section"><div class="cm-wrap cm-prose">${guide.slug === "market-report" ? marketTable() : ""}${guide.sections.map(([h, p]) => `<h2>${esc(h)}</h2><p>${esc(p)}</p>`).join("")}<h2>How this guide fits the neighborhood sites</h2><p>The Costa Mesa page at propertytrue.com/costamesa links to the live Mesa Verde guide. Eastside, Westside, South Coast Metro, SoBeCa, and College Park guides are coming after review. Use this guide for the citywide rule or comparison, then open Mesa Verde for streets, housing, and the labeled late-2026 benchmark.</p><h2>What this guide will not do</h2><p>It will not invent a statistic, publish a live listing, or describe neighborhoods by who lives there. If a number is not in a cited source, it is left out. Sample home cards elsewhere on these sites are labeled Sample home - live MLS listings coming soon.</p><h2>Where to go next</h2><p>Open the Costa Mesa hub for the late-2026 comparison table, then open the neighborhood site that matches the housing type you are researching. Use the home-value, monthly equity report, and off-market forms if you want a follow-up. Those forms go to the same PropertyTrue inbox as the investor site. They are requests, not appraisals, listing agreements, or brokerage services. Justin Nassie is a Costa Mesa resident and is not presented on these sites as a licensed agent.</p><p>Sources include City of Costa Mesa pages, Newport-Mesa USD, CalHFA, HCD, OC Parks, OCTA, and Justin Nassie’s Dec. 29, 2026 neighborhood research, as cited on the hub and neighborhood sites.</p></div></section><section class="cm-section cm-section-soft"><div class="cm-wrap"><h2>Questions</h2>${faqHtml(faqs)}</div></section>`,
   }));
 }
 
@@ -522,6 +529,138 @@ for (const site of Object.values(SITES)) {
     writeFile(mdFile, md);
   }
 }
+
+function prefixMesaVerdeHtml(html) {
+  return html.replace(/\b(href|src)="\/(?!\/|costamesa\/|assets\/|privacy\.html|accessibility\.html|admin|favicon\.ico)/g, '$1="/costamesa/mesa-verde/');
+}
+
+function writeMesaVerdePathCopies() {
+  const paths = pagesBySite.mesaverde || [];
+  for (const path of paths) {
+    const src = path === "/" ? join(ROOT, "sites/mesaverde/index.html") : join(ROOT, `sites/mesaverde${path}/index.html`);
+    const dest = path === "/" ? "sites/mesaverde-path/index.html" : `sites/mesaverde-path${path}/index.html`;
+    writeFile(dest, prefixMesaVerdeHtml(readFileSync(src, "utf8")));
+  }
+}
+
+writeMesaVerdePathCopies();
+
+writeFile("sites/costamesa-path/index.html", `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Costa Mesa Neighborhood Guides | PropertyTrue</title>
+  <meta name="description" content="Costa Mesa neighborhood guides from PropertyTrue. Mesa Verde is live. Other neighborhood guides are coming after review." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://propertytrue.com/costamesa" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="stylesheet" href="/costamesa/costamesa.css?v=cm-5" />
+</head>
+<body data-site="costamesa">
+  <a class="cm-skip" href="#main">Skip to content</a>
+  <header class="cm-header">
+    <div class="cm-wrap cm-header-row">
+      <a class="cm-brand" href="/costamesa" aria-label="Costa Mesa by PropertyTrue">
+        <span class="cm-wordmark">PROPERTY<span class="true">TRUE</span></span>
+        <span class="cm-brand-sub">Costa Mesa</span>
+      </a>
+      <nav class="cm-nav" aria-label="Costa Mesa">
+        <a class="is-active" href="/costamesa">Costa Mesa</a>
+        <a href="/costamesa/mesa-verde">Mesa Verde</a>
+        <a href="https://propertytrue.com/">Investor site</a>
+      </nav>
+      <button id="cmMenuBtn" class="cm-menu-btn" aria-label="Open menu" aria-expanded="false"><span></span></button>
+    </div>
+  </header>
+  <div id="cmDrawer" class="cm-drawer">
+    <div class="cm-drawer-top">
+      <a class="cm-brand" href="/costamesa"><span class="cm-wordmark">PROPERTY<span class="true">TRUE</span></span><span class="cm-brand-sub">Costa Mesa</span></a>
+      <button id="cmDrawerClose" class="cm-drawer-close" aria-label="Close menu">×</button>
+    </div>
+    <a class="is-active" href="/costamesa">Costa Mesa</a>
+    <a href="/costamesa/mesa-verde">Mesa Verde</a>
+    <a href="https://propertytrue.com/">Investor site</a>
+  </div>
+  <main id="main">
+    <section class="cm-hero-scroll" data-day-night-hero>
+      <div class="cm-hero-sticky">
+        <picture>
+          <source srcset="/costamesa/assets/heroes/hub-day.webp" type="image/webp" />
+          <img class="cm-hero-layer cm-hero-day" src="/costamesa/assets/heroes/hub-day.jpg" alt="" width="1600" height="900" />
+        </picture>
+        <picture>
+          <source srcset="/costamesa/assets/heroes/hub-night.webp" type="image/webp" />
+          <img class="cm-hero-layer cm-hero-night" src="/costamesa/assets/heroes/hub-night.jpg" alt="" width="1600" height="900" />
+        </picture>
+        <div class="cm-hero-shade"></div>
+        <div class="cm-wrap cm-hero-copy">
+          <div class="cm-kicker">Costa Mesa, California</div>
+          <h1>Neighborhood guides</h1>
+          <p class="cm-lead">Mesa Verde is open now. The other Costa Mesa neighborhood guides will follow after review. Market figures are labeled approximate late-2026 benchmarks.</p>
+          <p class="cm-hero-scroll-hint">Scroll to move from day to night</p>
+        </div>
+      </div>
+    </section>
+    <section class="cm-section">
+      <div class="cm-wrap">
+        <div class="cm-kicker">Live now</div>
+        <h2>Mesa Verde</h2>
+        <p class="cm-lead">Northwest Costa Mesa, mid-century ranch homes, Inner Loop, Outer Loop, State Streets, and Bird Streets.</p>
+        <p style="margin-top:1.2rem"><a class="cm-btn" href="/costamesa/mesa-verde">Open the Mesa Verde guide</a></p>
+      </div>
+    </section>
+    <section class="cm-section cm-section-soft">
+      <div class="cm-wrap">
+        <h2>Coming after review</h2>
+        <div class="cm-related">
+          <span>Eastside</span>
+          <span>Westside</span>
+          <span>South Coast Metro</span>
+          <span>SoBeCa</span>
+          <span>College Park</span>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="cm-footer">
+    <div class="cm-wrap">
+      <div class="cm-footer-grid">
+        <div>
+          <div class="cm-wordmark" style="color:#fff">PROPERTY<span class="true">TRUE</span></div>
+          <p>Costa Mesa neighborhood guides from PropertyTrue. Notes by Justin Nassie, a Costa Mesa resident. Informational only. Not a brokerage listing service.</p>
+        </div>
+        <div>
+          <h2>Guides</h2>
+          <ul>
+            <li><a href="/costamesa/mesa-verde">Mesa Verde</a></li>
+            <li><a href="https://propertytrue.com/">Investor site</a></li>
+            <li><a href="https://propertytrue.com/privacy.html">Privacy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="cm-footer-bottom">
+        <div class="cm-footer-legal">
+          <p>Market figures come from public sources and are dated on each page. They are deemed reliable but not guaranteed. Verify independently.</p>
+          <p>Not intended to solicit properties currently listed with another broker.</p>
+          <p><a href="https://propertytrue.com/privacy.html">Privacy</a> · <a href="https://propertytrue.com/privacy.html#do-not-sell">Do Not Sell or Share My Personal Information</a> · <a href="https://propertytrue.com/accessibility.html">Accessibility</a></p>
+          <p>© <span id="year"></span> PropertyTrue. Informational only.</p>
+          <!-- TODO: once licensed, add "Justin Nassie, DRE #XXXXXXX, [Broker name] DRE #XXXXXXX" and MLS/IDX attribution. Do not publish a DRE number or broker name before then. -->
+        </div>
+        <div class="cm-eho">
+          <img class="cm-eho-logo" src="/costamesa/assets/equal-housing-opportunity.svg" alt="" width="36" height="36" />
+          <span>Equal Housing Opportunity</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="/costamesa/costamesa.js?v=cm-5"></script>
+</body>
+</html>
+`);
 
 const entries = Object.entries(markdownPages).map(([key, md]) => `  ${JSON.stringify(key)}: ${JSON.stringify(md)},`).join("\n");
 writeFile("lib/re-markdown.ts", `/* Generated by scripts/build-costamesa.mjs. Do not edit by hand. */\nexport const RE_MARKDOWN_PAGES: Record<string, string> = {\n${entries}\n};\nexport const RE_PUBLIC_MARKDOWN_PATHS = new Set(Object.keys(RE_MARKDOWN_PAGES));\nexport const RE_MARKDOWN_404 = ${JSON.stringify("# Page not found\n\nThe requested Costa Mesa page does not exist.\n\n- [Costa Mesa hub](https://re.propertytrue.com/)\n")};\n`);

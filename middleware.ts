@@ -10,7 +10,6 @@ import {
 } from "./lib/re-markdown";
 
 const MARKDOWN_TYPE = "text/markdown; charset=utf-8";
-const RE_ORIGIN = "https://re.propertytrue.com";
 
 const COMMUNITY_HOSTS: Record<string, string> = {
   "re.propertytrue.com": "re",
@@ -38,15 +37,6 @@ const PREVIEW_SITES = new Set([
   "sobeca",
   "collegepark",
 ]);
-
-const NEIGHBORHOOD_REDIRECTS: Record<string, string> = {
-  eastside: "https://eastside.propertytrue.com/",
-  "mesa-verde": "https://mesaverde.propertytrue.com/",
-  westside: "https://westside.propertytrue.com/",
-  "south-coast-metro": "https://southcoastmetro.propertytrue.com/",
-  "central-sobeca": "https://sobeca.propertytrue.com/",
-  "college-park-mesa-del-mar": "https://collegepark.propertytrue.com/",
-};
 
 type AcceptEntry = { type: string; q: number };
 
@@ -116,13 +106,26 @@ function isPreviewHost(host: string): boolean {
   return host.endsWith(".vercel.app") || host === "localhost" || host === "127.0.0.1";
 }
 
+function isMainSiteHost(host: string): boolean {
+  return host === "propertytrue.com" || host === "www.propertytrue.com" || isPreviewHost(host);
+}
+
 function isPrivatePath(pathname: string): boolean {
   return pathname === "/admin" || pathname.startsWith("/admin/") || pathname.startsWith("/api/");
 }
 
+function isCostamesaStatic(pathname: string): boolean {
+  return (
+    pathname.startsWith("/costamesa/assets/") ||
+    pathname === "/costamesa/costamesa.css" ||
+    pathname === "/costamesa/costamesa.js" ||
+    pathname === "/costamesa/README.md"
+  );
+}
+
 function isAssetPath(pathname: string): boolean {
   if (pathname.startsWith("/assets/")) return true;
-  if (pathname.startsWith("/costamesa/")) return true;
+  if (isCostamesaStatic(pathname)) return true;
   if (pathname.startsWith("/agent-md/")) return true;
   if (pathname.startsWith("/re-md/")) return true;
   if (pathname.startsWith("/_vercel/")) return true;
@@ -178,7 +181,7 @@ function markdownKey(site: string, publicPath: string): string {
   return `${site}:${publicPath}`;
 }
 
-function serveSite(request: Request, site: string, publicPath: string): Response {
+function serveSite(request: Request, site: string, publicPath: string, fileSite = site): Response {
   const wantsMd = wantsMarkdown(request.headers.get("accept"));
 
   if (publicPath === "/sitemap.xml" || publicPath === "/robots.txt" || publicPath === "/llms.txt") {
@@ -199,7 +202,12 @@ function serveSite(request: Request, site: string, publicPath: string): Response
     return markdownNotFound(RE_MARKDOWN_404);
   }
 
-  return rewrite(new URL(siteFilePath(site, publicPath === "/index.html" ? "/" : publicPath), request.url), {
+  const htmlPath = publicPath === "/index.html" ? "/" : publicPath;
+  const filePath =
+    htmlPath === "/"
+      ? `/sites/${fileSite}/index.html`
+      : `/sites/${fileSite}${htmlPath}/index.html`;
+  return rewrite(new URL(filePath, request.url), {
     headers: { Vary: mergeVary("Accept-Encoding, Host") },
   });
 }
@@ -216,24 +224,12 @@ function previewSiteFromPath(pathname: string): { site: string; publicPath: stri
   return { site: "re", publicPath: rest || "/" };
 }
 
-function costamesaTarget(pathname: string, preview: boolean, origin: string): string {
-  const rest = pathname === "/costamesa" ? "" : pathname.slice("/costamesa".length);
-  const slug = rest.split("/").filter(Boolean)[0] || "";
-  if (preview) {
-    if (!slug) return `${origin}/re/`;
-    if (NEIGHBORHOOD_REDIRECTS[slug]) {
-      const site = NEIGHBORHOOD_REDIRECTS[slug].replace("https://", "").split(".")[0];
-      const deeper = rest.split("/").filter(Boolean).slice(1).join("/");
-      return `${origin}/re/${site}/${deeper}`.replace(/\/$/, "") || `${origin}/re/${site}/`;
-    }
-    return `${origin}/re${rest}`;
+function mesaVerdePublicPath(pathname: string): string | null {
+  if (pathname === "/costamesa/mesa-verde") return "/";
+  if (pathname.startsWith("/costamesa/mesa-verde/")) {
+    return pathname.slice("/costamesa/mesa-verde".length) || "/";
   }
-  if (!slug) return `${RE_ORIGIN}/`;
-  if (NEIGHBORHOOD_REDIRECTS[slug]) {
-    const deeper = rest.split("/").filter(Boolean).slice(1).join("/");
-    return deeper ? `${NEIGHBORHOOD_REDIRECTS[slug]}${deeper}` : NEIGHBORHOOD_REDIRECTS[slug];
-  }
-  return `${RE_ORIGIN}${rest}`;
+  return null;
 }
 
 export default function middleware(request: Request) {
@@ -247,9 +243,8 @@ export default function middleware(request: Request) {
   const pathname = normalizePath(url.pathname);
   const siteParam = url.searchParams.get("site");
 
-  if (pathname === "/costamesa" || pathname.startsWith("/costamesa/")) {
-    const preview = isPreviewHost(host);
-    return redirect(costamesaTarget(pathname, preview, url.origin) + url.search, preview ? 302 : 301);
+  if (isCostamesaStatic(pathname)) {
+    return next();
   }
 
   const hostSite = COMMUNITY_HOSTS[host];
@@ -259,6 +254,21 @@ export default function middleware(request: Request) {
       return redirect(`https://${host}${stripped}${url.search}`);
     }
     return serveSite(request, hostSite, pathname);
+  }
+
+  if (isMainSiteHost(host)) {
+    if (pathname === "/costamesa") {
+      return rewrite(new URL("/sites/costamesa-path/index.html", request.url), {
+        headers: { Vary: mergeVary("Accept-Encoding, Host") },
+      });
+    }
+    const mesaPath = mesaVerdePublicPath(pathname);
+    if (mesaPath) {
+      return serveSite(request, "mesaverde", mesaPath, "mesaverde-path");
+    }
+    if (pathname.startsWith("/costamesa/")) {
+      return redirect(`${url.origin}/costamesa`, 302);
+    }
   }
 
   if (isPreviewHost(host) && siteParam && PREVIEW_SITES.has(siteParam)) {

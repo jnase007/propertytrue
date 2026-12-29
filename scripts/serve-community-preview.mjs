@@ -14,16 +14,7 @@ const TYPES = {
   ".xml": "application/xml",
   ".txt": "text/plain; charset=utf-8",
   ".svg": "image/svg+xml",
-};
-
-const HOSTS = {
-  "re.localhost": "re",
-  "eastside.localhost": "eastside",
-  "mesaverde.localhost": "mesaverde",
-  "westside.localhost": "westside",
-  "southcoastmetro.localhost": "southcoastmetro",
-  "sobeca.localhost": "sobeca",
-  "collegepark.localhost": "collegepark",
+  ".ico": "image/x-icon",
 };
 
 function resolveFile(urlPath) {
@@ -36,14 +27,20 @@ function resolveFile(urlPath) {
   return null;
 }
 
-function mapPath(host, pathname) {
-  const site = HOSTS[host.split(":")[0]];
-  if (site) {
-    if (pathname === "/sitemap.xml" || pathname === "/robots.txt" || pathname === "/llms.txt") {
-      return `/sites/${site}${pathname}`;
-    }
-    if (pathname.startsWith("/costamesa/") || pathname.startsWith("/assets/")) return pathname;
-    return pathname === "/" ? `/sites/${site}/index.html` : `/sites/${site}${pathname}`;
+function mapPath(pathname) {
+  if (
+    pathname.startsWith("/costamesa/assets/") ||
+    pathname === "/costamesa/costamesa.css" ||
+    pathname === "/costamesa/costamesa.js"
+  ) {
+    return pathname;
+  }
+  if (pathname === "/costamesa" || pathname === "/costamesa/") {
+    return "/sites/costamesa-path/index.html";
+  }
+  if (pathname === "/costamesa/mesa-verde" || pathname.startsWith("/costamesa/mesa-verde/")) {
+    const inner = pathname.slice("/costamesa/mesa-verde".length) || "/";
+    return inner === "/" ? "/sites/mesaverde-path/index.html" : `/sites/mesaverde-path${inner}`;
   }
   if (pathname === "/re" || pathname.startsWith("/re/")) {
     const rest = pathname === "/re" ? "/" : pathname.slice(3) || "/";
@@ -61,12 +58,7 @@ function mapPath(host, pathname) {
 createServer((req, res) => {
   const host = req.headers.host || "localhost";
   const url = new URL(req.url || "/", `http://${host}`);
-  if (url.pathname === "/costamesa" || url.pathname.startsWith("/costamesa/")) {
-    res.writeHead(302, { Location: "/re/" });
-    res.end();
-    return;
-  }
-  const mapped = mapPath(host, url.pathname);
+  const mapped = mapPath(url.pathname);
   const file = resolveFile(mapped);
   if (!file) {
     res.writeHead(404, { "content-type": "text/plain" });
@@ -76,5 +68,5 @@ createServer((req, res) => {
   res.writeHead(200, { "content-type": TYPES[extname(file)] || "application/octet-stream" });
   res.end(readFileSync(file));
 }).listen(PORT, () => {
-  console.log(`Community preview on http://127.0.0.1:${PORT}/re/`);
+  console.log(`Community preview on http://127.0.0.1:${PORT}/costamesa/mesa-verde`);
 });

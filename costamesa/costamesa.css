@@ -187,11 +187,16 @@ button, input, select, textarea { font: inherit; }
   overflow: hidden;
   background: #0b1c33;
 }
+.cm-hero-sticky picture {
+  position: absolute;
+  inset: 0;
+}
 .cm-hero-layer {
   position: absolute;
   inset: -6%;
   width: 112%;
   height: 112%;
+  max-width: none;
   object-fit: cover;
   will-change: transform, opacity;
 }
@@ -204,7 +209,7 @@ button, input, select, textarea { font: inherit; }
   position: absolute;
   inset: 0;
   z-index: 3;
-  background: linear-gradient(180deg, rgba(4, 24, 59, 0.08), rgba(4, 24, 59, 0.48));
+  background: linear-gradient(180deg, rgba(4, 24, 59, 0.18), rgba(4, 24, 59, 0.62));
   pointer-events: none;
 }
 .cm-hero-copy {
@@ -214,10 +219,11 @@ button, input, select, textarea { font: inherit; }
   right: 0;
   bottom: 10vh;
   color: #fff;
+  text-shadow: 0 1px 18px rgba(4, 24, 59, 0.45);
 }
-.cm-hero-copy h1,
-.cm-hero-copy .cm-lead { color: #fff; }
-.cm-hero-copy .cm-kicker { color: #fff; }
+.cm-hero-scroll .cm-hero-copy h1,
+.cm-hero-scroll .cm-hero-copy .cm-lead,
+.cm-hero-scroll .cm-hero-copy .cm-kicker { color: #fff; }
 .cm-hero-scroll-hint {
   margin-top: 1.2rem;
   font-size: 0.72rem;
