@@ -172,6 +172,7 @@ function renderInline(node, pageUrl) {
   const inner = (node.children || []).map((child) => renderInline(child, pageUrl)).join("");
   if (node.tag === "a") {
     const href = absUrl(node.attrs.href, pageUrl);
+    if (/\/admin(?:\/|$)/.test(href)) return "";
     const label = inner.trim() || (node.attrs["aria-label"] || "").trim() || href;
     return href ? `[${label}](${href})` : label;
   }
@@ -228,6 +229,7 @@ function renderBlocks(node, pageUrl, ctx) {
   }
   if (node.tag === "a") {
     const href = absUrl(node.attrs.href, pageUrl);
+    if (/\/admin(?:\/|$)/.test(href)) return;
     const hasBlocks = (node.children || []).some(
       (child) => child.type === "element" && (BLOCK_TAGS.has(child.tag) || child.tag === "h3" || child.tag === "p" || child.tag === "div"),
     );
@@ -316,7 +318,13 @@ function tsString(value) {
 
 const pages = {};
 for (const pathname of sitemapPaths()) {
-  if (pathname === "/deals.html" || pathname === "/deals" || pathname.startsWith("/deals/")) {
+  if (
+    pathname === "/deals.html" ||
+    pathname === "/deals" ||
+    pathname.startsWith("/deals/") ||
+    pathname === "/admin" ||
+    pathname.startsWith("/admin/")
+  ) {
     continue;
   }
   const file = fileForPath(pathname);

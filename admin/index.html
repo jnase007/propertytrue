@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin — Property True</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="googlebot" content="noindex, nofollow" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" href="/assets/favicon.svg?v=logo-vector-1" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Manrope:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css?v=logo-scale-1" />
+  <link rel="stylesheet" href="/admin/admin.css?v=admin-2" />
+</head>
+<body class="admin-body">
+  <div id="adminGate" class="admin-gate">
+    <form id="adminGateForm" class="admin-gate-card">
+      <div class="kicker">Private</div>
+      <h1>Admin</h1>
+      <p>PIN-protected operator area. This page is not a public offering.</p>
+      <label for="adminPin">PIN</label>
+      <input id="adminPin" name="pin" type="password" inputmode="numeric" maxlength="8" autocomplete="off" aria-label="Admin PIN" />
+      <button class="btn btn-gold" type="submit">Enter</button>
+      <p id="adminGateErr" class="admin-error" role="alert"></p>
+    </form>
+  </div>
+
+  <div id="adminApp" class="admin-app" hidden>
+    <header class="admin-top">
+      <div class="admin-top-inner">
+        <a class="admin-brand" href="/" aria-label="Property True">
+          <img src="/assets/PropertyTrue-Logo-Light.svg?v=logo-vector-1" alt="Property True" width="180" height="20" />
+          <span>Admin</span>
+        </a>
+        <div class="admin-top-links">
+          <a href="https://docs.google.com/document/d/1JuuoDEKGMFbLTaRa3T9cqKXnGOKnlCVMb3ZCikdkF4g/edit" target="_blank" rel="noopener">Launch Plan</a>
+          <a href="/">Site</a>
+          <button type="button" id="adminLogout">Sign out</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="admin-wrap">
+      <div class="admin-hero">
+        <div class="kicker">Operator</div>
+        <h1>Private admin</h1>
+        <p>Buy box, pipeline, example deal, investor counts, broker coverage, raise tracker, and listing review. Figures below are labeled with what they count.</p>
+      </div>
+
+      <div class="admin-tabs" role="tablist" aria-label="Admin sections">
+        <button type="button" class="admin-tab is-active" data-tab="buybox" role="tab">Buy Box</button>
+        <button type="button" class="admin-tab" data-tab="pipeline" role="tab">Deal Pipeline</button>
+        <button type="button" class="admin-tab" data-tab="active" role="tab">Active Deal</button>
+        <button type="button" class="admin-tab" data-tab="review" role="tab">Review a Deal</button>
+        <button type="button" class="admin-tab" data-tab="investors" role="tab">Investors</button>
+        <button type="button" class="admin-tab" data-tab="brokers" role="tab">Brokers</button>
+        <button type="button" class="admin-tab" data-tab="raise" role="tab">Raise Tracker</button>
+      </div>
+
+      <section id="panel-buybox" class="admin-panel" role="tabpanel">
+        <h2>Buy Box</h2>
+        <p class="admin-lead">Acquisition screen for the current multifamily chapter. Each line is a criterion, not a live listing count.</p>
+        <div class="admin-grid">
+          <article class="admin-card"><h3>Markets</h3><p>Inland Empire / Riverside / San Bernardino</p></article>
+          <article class="admin-card"><h3>Unit count</h3><p>5–20 units per property</p></article>
+          <article class="admin-card"><h3>Year built</h3><p>1970s–1990s vintage</p></article>
+          <article class="admin-card"><h3>Rent gap</h3><p>In-place rents 20–30% below market rent</p></article>
+          <article class="admin-card"><h3>Purchase price</h3><p>$1.5M–$4M asking or contract price</p></article>
+          <article class="admin-card"><h3>Cash flow</h3><p>Cash flow from day one</p></article>
+        </div>
+        <article class="admin-card" style="margin-top:0.9rem;">
+          <h3>GP income target</h3>
+          <p>About $150,000 per year of GP sponsor income.</p>
+        </article>
+      </section>
+
+      <section id="panel-pipeline" class="admin-panel" role="tabpanel" hidden>
+        <h2>Deal Pipeline</h2>
+        <p class="admin-lead">Stage board for sourced listings through owned assets. The Ward St example sits in Underwriting. Reviewed deals saved in this browser can be pushed here.</p>
+        <div id="pipelineBoard" class="admin-board"></div>
+      </section>
+
+      <section id="panel-active" class="admin-panel" role="tabpanel" hidden>
+        <h2>Active Deal</h2>
+        <div class="admin-banner"><strong>Example deal.</strong> 26674 Ward St is sample underwriting for the admin area, not a live offering.</div>
+        <div class="admin-grid-3">
+          <div class="admin-metric"><span>Property address</span><strong>26674 Ward St, Highland CA</strong></div>
+          <div class="admin-metric"><span>Unit count</span><strong>20 units</strong></div>
+          <div class="admin-metric"><span>Purchase price</span><strong>$3,450,000</strong></div>
+          <div class="admin-metric"><span>Going-in cap rate</span><strong>6.55% cap rate</strong></div>
+          <div class="admin-metric"><span>Listing broker</span><strong>CBRE · Eric Chen</strong></div>
+          <div class="admin-metric"><span>Loan amount</span><strong>$2,242,500 loan</strong></div>
+          <div class="admin-metric"><span>Loan interest rate</span><strong>6.45% rate</strong></div>
+          <div class="admin-metric"><span>Total equity</span><strong>$1,669,138 equity</strong></div>
+          <div class="admin-metric"><span>LP equity</span><strong>$1,502,224 LP equity</strong></div>
+          <div class="admin-metric"><span>GP equity / co-invest</span><strong>$166,914 GP equity</strong></div>
+          <div class="admin-metric"><span>Year 1 NOI</span><strong>$228,741 NOI</strong></div>
+          <div class="admin-metric"><span>Year 1 DSCR</span><strong>1.35x DSCR</strong></div>
+          <div class="admin-metric"><span>Year 1 cash flow</span><strong>$59,535 cash flow</strong></div>
+          <div class="admin-metric"><span>LP IRR</span><strong>14.56% LP IRR</strong></div>
+          <div class="admin-metric"><span>LP equity multiple</span><strong>1.88x equity multiple</strong></div>
+          <div class="admin-metric"><span>GP sponsor economics, 5 years</span><strong>$143,985 over 5 years</strong></div>
+          <div class="admin-metric"><span>GP sponsor economics, Year 1</span><strong>$76,972 in Year 1</strong></div>
+        </div>
+        <article class="admin-card" style="margin-top:0.9rem;">
+          <h3>Sponsor fees and waterfall</h3>
+          <p>2% acquisition fee of purchase price · 2% of EGI asset management fee · 8% preferred return · 80/20 LP/GP split after pref · 10% GP co-invest of total equity.</p>
+        </article>
+        <p style="margin-top:1rem;"><a class="btn btn-gold" href="https://docs.google.com/spreadsheets/d/17YhJXI-i93zFy_zg_JC838OFfMu9jruR96xp11bCPtw/edit" target="_blank" rel="noopener">Open pro forma sheet</a></p>
+      </section>
+
+      <section id="panel-review" class="admin-panel" role="tabpanel" hidden>
+        <h2>Review a Deal</h2>
+        <p class="admin-lead">Enter a listing and score it against the buy box. NOI, cap rate, DSCR, cash flow, LP IRR, equity multiple, and GP fees use the Ward St sponsor assumptions: 2% acquisition fee, 2% of EGI asset management, 8% pref, 80/20 split, 10% GP co-invest. Vacancy is 5% of current rent. Closing costs are 2% of price. The loan amortizes over 30 years. Hold period is 5 years with 3% annual growth, exit at the going-in cap rate, and 2% sale costs. Do not include the asset management fee in expenses; it is added automatically.</p>
+        <form id="reviewForm" class="admin-form">
+          <div class="full">
+            <label for="reviewAddress">Address</label>
+            <input id="reviewAddress" name="address" required placeholder="Street, city, CA" />
+          </div>
+          <div class="full">
+            <label for="reviewUrl">Listing URL</label>
+            <input id="reviewUrl" name="listingUrl" type="url" placeholder="https://" />
+          </div>
+          <div>
+            <label for="reviewPrice">Purchase price ($)</label>
+            <input id="reviewPrice" name="price" type="number" min="0" step="1" required />
+          </div>
+          <div>
+            <label for="reviewUnits">Unit count</label>
+            <input id="reviewUnits" name="units" type="number" min="1" step="1" required />
+          </div>
+          <div>
+            <label for="reviewYear">Year built</label>
+            <input id="reviewYear" name="yearBuilt" type="number" min="1800" max="2026" step="1" required />
+          </div>
+          <div>
+            <label for="reviewCurrentRent">Current monthly rent, all units ($)</label>
+            <input id="reviewCurrentRent" name="currentRentMonthly" type="number" min="0" step="1" required />
+          </div>
+          <div>
+            <label for="reviewMarketRent">Market monthly rent, all units ($)</label>
+            <input id="reviewMarketRent" name="marketRentMonthly" type="number" min="0" step="1" required />
+          </div>
+          <div>
+            <label for="reviewExpenseMode">Expense entry</label>
+            <select id="reviewExpenseMode" name="expenseMode">
+              <option value="dollars">Annual operating expenses ($), excluding taxes and asset management</option>
+              <option value="ratio">Expense ratio (% of EGI), excluding taxes and asset management</option>
+            </select>
+          </div>
+          <div>
+            <label for="reviewExpenses">Annual operating expenses ($)</label>
+            <input id="reviewExpenses" name="expensesAnnual" type="number" min="0" step="1" />
+          </div>
+          <div>
+            <label for="reviewExpenseRatio">Expense ratio (% of EGI)</label>
+            <input id="reviewExpenseRatio" name="expenseRatioPct" type="number" min="0" step="0.1" />
+          </div>
+          <div>
+            <label for="reviewTaxes">Annual property taxes ($)</label>
+            <input id="reviewTaxes" name="taxesAnnual" type="number" min="0" step="1" required />
+          </div>
+          <div>
+            <label for="reviewRate">Loan interest rate (%)</label>
+            <input id="reviewRate" name="loanRate" type="number" min="0" step="0.01" required />
+          </div>
+          <div>
+            <label for="reviewLtv">Loan-to-value (%)</label>
+            <input id="reviewLtv" name="ltvPct" type="number" min="0" max="100" step="0.1" required />
+          </div>
+          <div class="full admin-actions">
+            <button class="btn btn-gold" type="submit">Review listing</button>
+            <button class="btn btn-outline" type="button" id="reviewSave" disabled>Save review</button>
+            <button class="btn btn-outline" type="button" id="reviewPush" disabled>Push to Deal Pipeline</button>
+          </div>
+        </form>
+        <div id="reviewResults" hidden></div>
+        <div class="admin-saved">
+          <h3>Saved reviews in this browser</h3>
+          <div id="savedReviews"></div>
+        </div>
+      </section>
+
+      <section id="panel-investors" class="admin-panel" role="tabpanel" hidden>
+        <h2>Investors</h2>
+        <p class="admin-lead">Counts only. The subscribed list lives outside this site. No names, emails, or other personal data are stored in the code.</p>
+        <div class="admin-grid-3">
+          <div class="admin-metric"><span>Subscribed list contacts</span><strong>18,111 contacts</strong></div>
+          <div class="admin-metric"><span>Engaged contacts who opened</span><strong>2,960 opened</strong></div>
+          <div class="admin-metric"><span>Contacts who clicked</span><strong>309 clicked</strong></div>
+        </div>
+      </section>
+
+      <section id="panel-brokers" class="admin-panel" role="tabpanel" hidden>
+        <h2>Brokers</h2>
+        <p class="admin-lead">Coverage counts by market. Broker contact details stay in the Google Sheet, not in this site’s code.</p>
+        <div class="admin-grid">
+          <div class="admin-metric"><span>Orange County brokers</span><strong>26 brokers</strong></div>
+          <div class="admin-metric"><span>Riverside / Inland Empire brokers</span><strong>11 brokers</strong></div>
+          <div class="admin-metric"><span>Temecula brokers</span><strong>1 broker</strong></div>
+          <div class="admin-metric"><span>Los Angeles brokers</span><strong>2 brokers</strong></div>
+        </div>
+        <p style="margin-top:1rem;"><a class="btn btn-gold" href="https://docs.google.com/spreadsheets/d/1zzAbiBsGkWpeT2lCxdZrXdS79NFZa75fXwHxPdVU8j8/edit" target="_blank" rel="noopener">Open broker Google Sheet</a></p>
+      </section>
+
+      <section id="panel-raise" class="admin-panel" role="tabpanel" hidden>
+        <h2>Raise Tracker</h2>
+        <p class="admin-lead">LP equity raise for the example Ward St deal. Committed capital is currently zero.</p>
+        <div class="admin-grid">
+          <div class="admin-metric"><span>Target LP raise for the example deal</span><strong>$1,502,224 LP equity</strong></div>
+          <div class="admin-metric"><span>Committed LP capital</span><strong>$0 committed</strong></div>
+        </div>
+        <article class="admin-card" style="margin-top:0.9rem;">
+          <h3>Raise progress toward the $1,502,224 LP target</h3>
+          <div class="admin-progress" role="progressbar" aria-valuemin="0" aria-valuemax="1502224" aria-valuenow="0" aria-label="LP raise progress, $0 committed of $1,502,224 target">
+            <span style="width:0%"></span>
+          </div>
+          <p>0% of the $1,502,224 LP raise target. $0 committed. $1,502,224 remaining.</p>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script src="/admin/review-model.js?v=admin-2"></script>
+  <script src="/admin/admin.js?v=admin-2"></script>
+</body>
+</html>

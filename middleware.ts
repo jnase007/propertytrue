@@ -63,7 +63,14 @@ function normalizePath(pathname: string): string {
 }
 
 function isPrivatePath(pathname: string): boolean {
-  return pathname === "/deals" || pathname === "/deals.html" || pathname.startsWith("/deals/");
+  return (
+    pathname === "/deals" ||
+    pathname === "/deals.html" ||
+    pathname.startsWith("/deals/") ||
+    pathname === "/admin" ||
+    pathname.startsWith("/admin/") ||
+    pathname.startsWith("/api/")
+  );
 }
 
 function isAssetPath(pathname: string): boolean {
