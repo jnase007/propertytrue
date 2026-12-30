@@ -1,53 +1,1560 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "crons": [
-    { "path": "/api/costamesa-equity-cron", "schedule": "0 15 1 * *" }
+    {
+      "path": "/api/costamesa-equity-cron",
+      "schedule": "0 15 1 * *"
+    }
   ],
   "rewrites": [
-    { "source": "/thank-you", "destination": "/thank-you.html" }
+    {
+      "source": "/thank-you",
+      "destination": "/thank-you.html"
+    }
   ],
   "redirects": [
-    { "source": "/deals", "destination": "/", "permanent": true },
-    { "source": "/deals/", "destination": "/", "permanent": true },
-    { "source": "/deals.html", "destination": "/", "permanent": true },
-    { "source": "/deals/:path*", "destination": "/", "permanent": true },
-    { "source": "/deals/:path*/", "destination": "/", "permanent": true }
+    {
+      "source": "/deals",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/deals/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/deals.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/deals/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/deals/:path*/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/seal-beach",
+      "destination": "/sealbeach",
+      "statusCode": 301
+    },
+    {
+      "source": "/seal-beach/",
+      "destination": "/sealbeach",
+      "statusCode": 301
+    },
+    {
+      "source": "/seal-beach/:path*",
+      "destination": "/sealbeach/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/seal-beach/:path(.*)/",
+      "destination": "/sealbeach/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/seal_beach",
+      "destination": "/sealbeach",
+      "statusCode": 301
+    },
+    {
+      "source": "/seal_beach/",
+      "destination": "/sealbeach",
+      "statusCode": 301
+    },
+    {
+      "source": "/seal_beach/:path*",
+      "destination": "/sealbeach/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/seal_beach/:path(.*)/",
+      "destination": "/sealbeach/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/seal beach",
+      "destination": "/sealbeach",
+      "statusCode": 301
+    },
+    {
+      "source": "/seal beach/",
+      "destination": "/sealbeach",
+      "statusCode": 301
+    },
+    {
+      "source": "/seal beach/:path*",
+      "destination": "/sealbeach/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/seal beach/:path(.*)/",
+      "destination": "/sealbeach/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/huntington-beach",
+      "destination": "/huntingtonbeach",
+      "statusCode": 301
+    },
+    {
+      "source": "/huntington-beach/",
+      "destination": "/huntingtonbeach",
+      "statusCode": 301
+    },
+    {
+      "source": "/huntington-beach/:path*",
+      "destination": "/huntingtonbeach/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/huntington-beach/:path(.*)/",
+      "destination": "/huntingtonbeach/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/huntington_beach",
+      "destination": "/huntingtonbeach",
+      "statusCode": 301
+    },
+    {
+      "source": "/huntington_beach/",
+      "destination": "/huntingtonbeach",
+      "statusCode": 301
+    },
+    {
+      "source": "/huntington_beach/:path*",
+      "destination": "/huntingtonbeach/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/huntington_beach/:path(.*)/",
+      "destination": "/huntingtonbeach/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/huntington beach",
+      "destination": "/huntingtonbeach",
+      "statusCode": 301
+    },
+    {
+      "source": "/huntington beach/",
+      "destination": "/huntingtonbeach",
+      "statusCode": 301
+    },
+    {
+      "source": "/huntington beach/:path*",
+      "destination": "/huntingtonbeach/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/huntington beach/:path(.*)/",
+      "destination": "/huntingtonbeach/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/costa-mesa",
+      "destination": "/costamesa",
+      "statusCode": 301
+    },
+    {
+      "source": "/costa-mesa/",
+      "destination": "/costamesa",
+      "statusCode": 301
+    },
+    {
+      "source": "/costa-mesa/:path*",
+      "destination": "/costamesa/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/costa-mesa/:path(.*)/",
+      "destination": "/costamesa/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/costa_mesa",
+      "destination": "/costamesa",
+      "statusCode": 301
+    },
+    {
+      "source": "/costa_mesa/",
+      "destination": "/costamesa",
+      "statusCode": 301
+    },
+    {
+      "source": "/costa_mesa/:path*",
+      "destination": "/costamesa/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/costa_mesa/:path(.*)/",
+      "destination": "/costamesa/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/costa mesa",
+      "destination": "/costamesa",
+      "statusCode": 301
+    },
+    {
+      "source": "/costa mesa/",
+      "destination": "/costamesa",
+      "statusCode": 301
+    },
+    {
+      "source": "/costa mesa/:path*",
+      "destination": "/costamesa/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/costa mesa/:path(.*)/",
+      "destination": "/costamesa/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/newport-beach",
+      "destination": "/newportbeach",
+      "statusCode": 301
+    },
+    {
+      "source": "/newport-beach/",
+      "destination": "/newportbeach",
+      "statusCode": 301
+    },
+    {
+      "source": "/newport-beach/:path*",
+      "destination": "/newportbeach/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/newport-beach/:path(.*)/",
+      "destination": "/newportbeach/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/newport_beach",
+      "destination": "/newportbeach",
+      "statusCode": 301
+    },
+    {
+      "source": "/newport_beach/",
+      "destination": "/newportbeach",
+      "statusCode": 301
+    },
+    {
+      "source": "/newport_beach/:path*",
+      "destination": "/newportbeach/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/newport_beach/:path(.*)/",
+      "destination": "/newportbeach/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/newport beach",
+      "destination": "/newportbeach",
+      "statusCode": 301
+    },
+    {
+      "source": "/newport beach/",
+      "destination": "/newportbeach",
+      "statusCode": 301
+    },
+    {
+      "source": "/newport beach/:path*",
+      "destination": "/newportbeach/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/newport beach/:path(.*)/",
+      "destination": "/newportbeach/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/corona-del-mar",
+      "destination": "/coronadelmar",
+      "statusCode": 301
+    },
+    {
+      "source": "/corona-del-mar/",
+      "destination": "/coronadelmar",
+      "statusCode": 301
+    },
+    {
+      "source": "/corona-del-mar/:path*",
+      "destination": "/coronadelmar/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/corona-del-mar/:path(.*)/",
+      "destination": "/coronadelmar/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/corona_del_mar",
+      "destination": "/coronadelmar",
+      "statusCode": 301
+    },
+    {
+      "source": "/corona_del_mar/",
+      "destination": "/coronadelmar",
+      "statusCode": 301
+    },
+    {
+      "source": "/corona_del_mar/:path*",
+      "destination": "/coronadelmar/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/corona_del_mar/:path(.*)/",
+      "destination": "/coronadelmar/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/corona del mar",
+      "destination": "/coronadelmar",
+      "statusCode": 301
+    },
+    {
+      "source": "/corona del mar/",
+      "destination": "/coronadelmar",
+      "statusCode": 301
+    },
+    {
+      "source": "/corona del mar/:path*",
+      "destination": "/coronadelmar/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/corona del mar/:path(.*)/",
+      "destination": "/coronadelmar/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/laguna-beach",
+      "destination": "/lagunabeach",
+      "statusCode": 301
+    },
+    {
+      "source": "/laguna-beach/",
+      "destination": "/lagunabeach",
+      "statusCode": 301
+    },
+    {
+      "source": "/laguna-beach/:path*",
+      "destination": "/lagunabeach/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/laguna-beach/:path(.*)/",
+      "destination": "/lagunabeach/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/laguna_beach",
+      "destination": "/lagunabeach",
+      "statusCode": 301
+    },
+    {
+      "source": "/laguna_beach/",
+      "destination": "/lagunabeach",
+      "statusCode": 301
+    },
+    {
+      "source": "/laguna_beach/:path*",
+      "destination": "/lagunabeach/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/laguna_beach/:path(.*)/",
+      "destination": "/lagunabeach/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/laguna beach",
+      "destination": "/lagunabeach",
+      "statusCode": 301
+    },
+    {
+      "source": "/laguna beach/",
+      "destination": "/lagunabeach",
+      "statusCode": 301
+    },
+    {
+      "source": "/laguna beach/:path*",
+      "destination": "/lagunabeach/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/laguna beach/:path(.*)/",
+      "destination": "/lagunabeach/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/dana-point",
+      "destination": "/danapoint",
+      "statusCode": 301
+    },
+    {
+      "source": "/dana-point/",
+      "destination": "/danapoint",
+      "statusCode": 301
+    },
+    {
+      "source": "/dana-point/:path*",
+      "destination": "/danapoint/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/dana-point/:path(.*)/",
+      "destination": "/danapoint/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/dana_point",
+      "destination": "/danapoint",
+      "statusCode": 301
+    },
+    {
+      "source": "/dana_point/",
+      "destination": "/danapoint",
+      "statusCode": 301
+    },
+    {
+      "source": "/dana_point/:path*",
+      "destination": "/danapoint/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/dana_point/:path(.*)/",
+      "destination": "/danapoint/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/dana point",
+      "destination": "/danapoint",
+      "statusCode": 301
+    },
+    {
+      "source": "/dana point/",
+      "destination": "/danapoint",
+      "statusCode": 301
+    },
+    {
+      "source": "/dana point/:path*",
+      "destination": "/danapoint/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/dana point/:path(.*)/",
+      "destination": "/danapoint/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/san-clemente",
+      "destination": "/sanclemente",
+      "statusCode": 301
+    },
+    {
+      "source": "/san-clemente/",
+      "destination": "/sanclemente",
+      "statusCode": 301
+    },
+    {
+      "source": "/san-clemente/:path*",
+      "destination": "/sanclemente/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/san-clemente/:path(.*)/",
+      "destination": "/sanclemente/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/san_clemente",
+      "destination": "/sanclemente",
+      "statusCode": 301
+    },
+    {
+      "source": "/san_clemente/",
+      "destination": "/sanclemente",
+      "statusCode": 301
+    },
+    {
+      "source": "/san_clemente/:path*",
+      "destination": "/sanclemente/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/san_clemente/:path(.*)/",
+      "destination": "/sanclemente/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/san clemente",
+      "destination": "/sanclemente",
+      "statusCode": 301
+    },
+    {
+      "source": "/san clemente/",
+      "destination": "/sanclemente",
+      "statusCode": 301
+    },
+    {
+      "source": "/san clemente/:path*",
+      "destination": "/sanclemente/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/san clemente/:path(.*)/",
+      "destination": "/sanclemente/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/laguna-niguel",
+      "destination": "/lagunaniguel",
+      "statusCode": 301
+    },
+    {
+      "source": "/laguna-niguel/",
+      "destination": "/lagunaniguel",
+      "statusCode": 301
+    },
+    {
+      "source": "/laguna-niguel/:path*",
+      "destination": "/lagunaniguel/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/laguna-niguel/:path(.*)/",
+      "destination": "/lagunaniguel/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/laguna_niguel",
+      "destination": "/lagunaniguel",
+      "statusCode": 301
+    },
+    {
+      "source": "/laguna_niguel/",
+      "destination": "/lagunaniguel",
+      "statusCode": 301
+    },
+    {
+      "source": "/laguna_niguel/:path*",
+      "destination": "/lagunaniguel/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/laguna_niguel/:path(.*)/",
+      "destination": "/lagunaniguel/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/laguna niguel",
+      "destination": "/lagunaniguel",
+      "statusCode": 301
+    },
+    {
+      "source": "/laguna niguel/",
+      "destination": "/lagunaniguel",
+      "statusCode": 301
+    },
+    {
+      "source": "/laguna niguel/:path*",
+      "destination": "/lagunaniguel/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/laguna niguel/:path(.*)/",
+      "destination": "/lagunaniguel/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/laguna-hills",
+      "destination": "/lagunahills",
+      "statusCode": 301
+    },
+    {
+      "source": "/laguna-hills/",
+      "destination": "/lagunahills",
+      "statusCode": 301
+    },
+    {
+      "source": "/laguna-hills/:path*",
+      "destination": "/lagunahills/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/laguna-hills/:path(.*)/",
+      "destination": "/lagunahills/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/laguna_hills",
+      "destination": "/lagunahills",
+      "statusCode": 301
+    },
+    {
+      "source": "/laguna_hills/",
+      "destination": "/lagunahills",
+      "statusCode": 301
+    },
+    {
+      "source": "/laguna_hills/:path*",
+      "destination": "/lagunahills/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/laguna_hills/:path(.*)/",
+      "destination": "/lagunahills/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/laguna hills",
+      "destination": "/lagunahills",
+      "statusCode": 301
+    },
+    {
+      "source": "/laguna hills/",
+      "destination": "/lagunahills",
+      "statusCode": 301
+    },
+    {
+      "source": "/laguna hills/:path*",
+      "destination": "/lagunahills/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/laguna hills/:path(.*)/",
+      "destination": "/lagunahills/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/aliso-viejo",
+      "destination": "/alisoviejo",
+      "statusCode": 301
+    },
+    {
+      "source": "/aliso-viejo/",
+      "destination": "/alisoviejo",
+      "statusCode": 301
+    },
+    {
+      "source": "/aliso-viejo/:path*",
+      "destination": "/alisoviejo/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/aliso-viejo/:path(.*)/",
+      "destination": "/alisoviejo/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/aliso_viejo",
+      "destination": "/alisoviejo",
+      "statusCode": 301
+    },
+    {
+      "source": "/aliso_viejo/",
+      "destination": "/alisoviejo",
+      "statusCode": 301
+    },
+    {
+      "source": "/aliso_viejo/:path*",
+      "destination": "/alisoviejo/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/aliso_viejo/:path(.*)/",
+      "destination": "/alisoviejo/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/aliso viejo",
+      "destination": "/alisoviejo",
+      "statusCode": 301
+    },
+    {
+      "source": "/aliso viejo/",
+      "destination": "/alisoviejo",
+      "statusCode": 301
+    },
+    {
+      "source": "/aliso viejo/:path*",
+      "destination": "/alisoviejo/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/aliso viejo/:path(.*)/",
+      "destination": "/alisoviejo/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/lake-forest",
+      "destination": "/lakeforest",
+      "statusCode": 301
+    },
+    {
+      "source": "/lake-forest/",
+      "destination": "/lakeforest",
+      "statusCode": 301
+    },
+    {
+      "source": "/lake-forest/:path*",
+      "destination": "/lakeforest/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/lake-forest/:path(.*)/",
+      "destination": "/lakeforest/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/lake_forest",
+      "destination": "/lakeforest",
+      "statusCode": 301
+    },
+    {
+      "source": "/lake_forest/",
+      "destination": "/lakeforest",
+      "statusCode": 301
+    },
+    {
+      "source": "/lake_forest/:path*",
+      "destination": "/lakeforest/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/lake_forest/:path(.*)/",
+      "destination": "/lakeforest/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/lake forest",
+      "destination": "/lakeforest",
+      "statusCode": 301
+    },
+    {
+      "source": "/lake forest/",
+      "destination": "/lakeforest",
+      "statusCode": 301
+    },
+    {
+      "source": "/lake forest/:path*",
+      "destination": "/lakeforest/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/lake forest/:path(.*)/",
+      "destination": "/lakeforest/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/mission-viejo",
+      "destination": "/missionviejo",
+      "statusCode": 301
+    },
+    {
+      "source": "/mission-viejo/",
+      "destination": "/missionviejo",
+      "statusCode": 301
+    },
+    {
+      "source": "/mission-viejo/:path*",
+      "destination": "/missionviejo/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/mission-viejo/:path(.*)/",
+      "destination": "/missionviejo/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/mission_viejo",
+      "destination": "/missionviejo",
+      "statusCode": 301
+    },
+    {
+      "source": "/mission_viejo/",
+      "destination": "/missionviejo",
+      "statusCode": 301
+    },
+    {
+      "source": "/mission_viejo/:path*",
+      "destination": "/missionviejo/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/mission_viejo/:path(.*)/",
+      "destination": "/missionviejo/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/mission viejo",
+      "destination": "/missionviejo",
+      "statusCode": 301
+    },
+    {
+      "source": "/mission viejo/",
+      "destination": "/missionviejo",
+      "statusCode": 301
+    },
+    {
+      "source": "/mission viejo/:path*",
+      "destination": "/missionviejo/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/mission viejo/:path(.*)/",
+      "destination": "/missionviejo/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/rancho-santa-margarita",
+      "destination": "/ranchosantamargarita",
+      "statusCode": 301
+    },
+    {
+      "source": "/rancho-santa-margarita/",
+      "destination": "/ranchosantamargarita",
+      "statusCode": 301
+    },
+    {
+      "source": "/rancho-santa-margarita/:path*",
+      "destination": "/ranchosantamargarita/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/rancho-santa-margarita/:path(.*)/",
+      "destination": "/ranchosantamargarita/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/rancho_santa_margarita",
+      "destination": "/ranchosantamargarita",
+      "statusCode": 301
+    },
+    {
+      "source": "/rancho_santa_margarita/",
+      "destination": "/ranchosantamargarita",
+      "statusCode": 301
+    },
+    {
+      "source": "/rancho_santa_margarita/:path*",
+      "destination": "/ranchosantamargarita/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/rancho_santa_margarita/:path(.*)/",
+      "destination": "/ranchosantamargarita/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/rancho santa margarita",
+      "destination": "/ranchosantamargarita",
+      "statusCode": 301
+    },
+    {
+      "source": "/rancho santa margarita/",
+      "destination": "/ranchosantamargarita",
+      "statusCode": 301
+    },
+    {
+      "source": "/rancho santa margarita/:path*",
+      "destination": "/ranchosantamargarita/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/rancho santa margarita/:path(.*)/",
+      "destination": "/ranchosantamargarita/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/san-juan-capistrano",
+      "destination": "/sanjuancapistrano",
+      "statusCode": 301
+    },
+    {
+      "source": "/san-juan-capistrano/",
+      "destination": "/sanjuancapistrano",
+      "statusCode": 301
+    },
+    {
+      "source": "/san-juan-capistrano/:path*",
+      "destination": "/sanjuancapistrano/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/san-juan-capistrano/:path(.*)/",
+      "destination": "/sanjuancapistrano/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/san_juan_capistrano",
+      "destination": "/sanjuancapistrano",
+      "statusCode": 301
+    },
+    {
+      "source": "/san_juan_capistrano/",
+      "destination": "/sanjuancapistrano",
+      "statusCode": 301
+    },
+    {
+      "source": "/san_juan_capistrano/:path*",
+      "destination": "/sanjuancapistrano/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/san_juan_capistrano/:path(.*)/",
+      "destination": "/sanjuancapistrano/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/san juan capistrano",
+      "destination": "/sanjuancapistrano",
+      "statusCode": 301
+    },
+    {
+      "source": "/san juan capistrano/",
+      "destination": "/sanjuancapistrano",
+      "statusCode": 301
+    },
+    {
+      "source": "/san juan capistrano/:path*",
+      "destination": "/sanjuancapistrano/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/san juan capistrano/:path(.*)/",
+      "destination": "/sanjuancapistrano/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/santa-ana",
+      "destination": "/santaana",
+      "statusCode": 301
+    },
+    {
+      "source": "/santa-ana/",
+      "destination": "/santaana",
+      "statusCode": 301
+    },
+    {
+      "source": "/santa-ana/:path*",
+      "destination": "/santaana/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/santa-ana/:path(.*)/",
+      "destination": "/santaana/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/santa_ana",
+      "destination": "/santaana",
+      "statusCode": 301
+    },
+    {
+      "source": "/santa_ana/",
+      "destination": "/santaana",
+      "statusCode": 301
+    },
+    {
+      "source": "/santa_ana/:path*",
+      "destination": "/santaana/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/santa_ana/:path(.*)/",
+      "destination": "/santaana/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/santa ana",
+      "destination": "/santaana",
+      "statusCode": 301
+    },
+    {
+      "source": "/santa ana/",
+      "destination": "/santaana",
+      "statusCode": 301
+    },
+    {
+      "source": "/santa ana/:path*",
+      "destination": "/santaana/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/santa ana/:path(.*)/",
+      "destination": "/santaana/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/fountain-valley",
+      "destination": "/fountainvalley",
+      "statusCode": 301
+    },
+    {
+      "source": "/fountain-valley/",
+      "destination": "/fountainvalley",
+      "statusCode": 301
+    },
+    {
+      "source": "/fountain-valley/:path*",
+      "destination": "/fountainvalley/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/fountain-valley/:path(.*)/",
+      "destination": "/fountainvalley/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/fountain_valley",
+      "destination": "/fountainvalley",
+      "statusCode": 301
+    },
+    {
+      "source": "/fountain_valley/",
+      "destination": "/fountainvalley",
+      "statusCode": 301
+    },
+    {
+      "source": "/fountain_valley/:path*",
+      "destination": "/fountainvalley/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/fountain_valley/:path(.*)/",
+      "destination": "/fountainvalley/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/fountain valley",
+      "destination": "/fountainvalley",
+      "statusCode": 301
+    },
+    {
+      "source": "/fountain valley/",
+      "destination": "/fountainvalley",
+      "statusCode": 301
+    },
+    {
+      "source": "/fountain valley/:path*",
+      "destination": "/fountainvalley/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/fountain valley/:path(.*)/",
+      "destination": "/fountainvalley/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/garden-grove",
+      "destination": "/gardengrove",
+      "statusCode": 301
+    },
+    {
+      "source": "/garden-grove/",
+      "destination": "/gardengrove",
+      "statusCode": 301
+    },
+    {
+      "source": "/garden-grove/:path*",
+      "destination": "/gardengrove/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/garden-grove/:path(.*)/",
+      "destination": "/gardengrove/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/garden_grove",
+      "destination": "/gardengrove",
+      "statusCode": 301
+    },
+    {
+      "source": "/garden_grove/",
+      "destination": "/gardengrove",
+      "statusCode": 301
+    },
+    {
+      "source": "/garden_grove/:path*",
+      "destination": "/gardengrove/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/garden_grove/:path(.*)/",
+      "destination": "/gardengrove/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/garden grove",
+      "destination": "/gardengrove",
+      "statusCode": 301
+    },
+    {
+      "source": "/garden grove/",
+      "destination": "/gardengrove",
+      "statusCode": 301
+    },
+    {
+      "source": "/garden grove/:path*",
+      "destination": "/gardengrove/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/garden grove/:path(.*)/",
+      "destination": "/gardengrove/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-park",
+      "destination": "/villapark",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-park/",
+      "destination": "/villapark",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-park/:path*",
+      "destination": "/villapark/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-park/:path(.*)/",
+      "destination": "/villapark/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa_park",
+      "destination": "/villapark",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa_park/",
+      "destination": "/villapark",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa_park/:path*",
+      "destination": "/villapark/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa_park/:path(.*)/",
+      "destination": "/villapark/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa park",
+      "destination": "/villapark",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa park/",
+      "destination": "/villapark",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa park/:path*",
+      "destination": "/villapark/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa park/:path(.*)/",
+      "destination": "/villapark/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/yorba-linda",
+      "destination": "/yorbalinda",
+      "statusCode": 301
+    },
+    {
+      "source": "/yorba-linda/",
+      "destination": "/yorbalinda",
+      "statusCode": 301
+    },
+    {
+      "source": "/yorba-linda/:path*",
+      "destination": "/yorbalinda/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/yorba-linda/:path(.*)/",
+      "destination": "/yorbalinda/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/yorba_linda",
+      "destination": "/yorbalinda",
+      "statusCode": 301
+    },
+    {
+      "source": "/yorba_linda/",
+      "destination": "/yorbalinda",
+      "statusCode": 301
+    },
+    {
+      "source": "/yorba_linda/:path*",
+      "destination": "/yorbalinda/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/yorba_linda/:path(.*)/",
+      "destination": "/yorbalinda/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/yorba linda",
+      "destination": "/yorbalinda",
+      "statusCode": 301
+    },
+    {
+      "source": "/yorba linda/",
+      "destination": "/yorbalinda",
+      "statusCode": 301
+    },
+    {
+      "source": "/yorba linda/:path*",
+      "destination": "/yorbalinda/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/yorba linda/:path(.*)/",
+      "destination": "/yorbalinda/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/la-habra",
+      "destination": "/lahabra",
+      "statusCode": 301
+    },
+    {
+      "source": "/la-habra/",
+      "destination": "/lahabra",
+      "statusCode": 301
+    },
+    {
+      "source": "/la-habra/:path*",
+      "destination": "/lahabra/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/la-habra/:path(.*)/",
+      "destination": "/lahabra/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/la_habra",
+      "destination": "/lahabra",
+      "statusCode": 301
+    },
+    {
+      "source": "/la_habra/",
+      "destination": "/lahabra",
+      "statusCode": 301
+    },
+    {
+      "source": "/la_habra/:path*",
+      "destination": "/lahabra/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/la_habra/:path(.*)/",
+      "destination": "/lahabra/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/la habra",
+      "destination": "/lahabra",
+      "statusCode": 301
+    },
+    {
+      "source": "/la habra/",
+      "destination": "/lahabra",
+      "statusCode": 301
+    },
+    {
+      "source": "/la habra/:path*",
+      "destination": "/lahabra/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/la habra/:path(.*)/",
+      "destination": "/lahabra/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/buena-park",
+      "destination": "/buenapark",
+      "statusCode": 301
+    },
+    {
+      "source": "/buena-park/",
+      "destination": "/buenapark",
+      "statusCode": 301
+    },
+    {
+      "source": "/buena-park/:path*",
+      "destination": "/buenapark/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/buena-park/:path(.*)/",
+      "destination": "/buenapark/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/buena_park",
+      "destination": "/buenapark",
+      "statusCode": 301
+    },
+    {
+      "source": "/buena_park/",
+      "destination": "/buenapark",
+      "statusCode": 301
+    },
+    {
+      "source": "/buena_park/:path*",
+      "destination": "/buenapark/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/buena_park/:path(.*)/",
+      "destination": "/buenapark/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/buena park",
+      "destination": "/buenapark",
+      "statusCode": 301
+    },
+    {
+      "source": "/buena park/",
+      "destination": "/buenapark",
+      "statusCode": 301
+    },
+    {
+      "source": "/buena park/:path*",
+      "destination": "/buenapark/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/buena park/:path(.*)/",
+      "destination": "/buenapark/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/la-palma",
+      "destination": "/lapalma",
+      "statusCode": 301
+    },
+    {
+      "source": "/la-palma/",
+      "destination": "/lapalma",
+      "statusCode": 301
+    },
+    {
+      "source": "/la-palma/:path*",
+      "destination": "/lapalma/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/la-palma/:path(.*)/",
+      "destination": "/lapalma/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/la_palma",
+      "destination": "/lapalma",
+      "statusCode": 301
+    },
+    {
+      "source": "/la_palma/",
+      "destination": "/lapalma",
+      "statusCode": 301
+    },
+    {
+      "source": "/la_palma/:path*",
+      "destination": "/lapalma/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/la_palma/:path(.*)/",
+      "destination": "/lapalma/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/la palma",
+      "destination": "/lapalma",
+      "statusCode": 301
+    },
+    {
+      "source": "/la palma/",
+      "destination": "/lapalma",
+      "statusCode": 301
+    },
+    {
+      "source": "/la palma/:path*",
+      "destination": "/lapalma/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/la palma/:path(.*)/",
+      "destination": "/lapalma/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/los-alamitos",
+      "destination": "/losalamitos",
+      "statusCode": 301
+    },
+    {
+      "source": "/los-alamitos/",
+      "destination": "/losalamitos",
+      "statusCode": 301
+    },
+    {
+      "source": "/los-alamitos/:path*",
+      "destination": "/losalamitos/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/los-alamitos/:path(.*)/",
+      "destination": "/losalamitos/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/los_alamitos",
+      "destination": "/losalamitos",
+      "statusCode": 301
+    },
+    {
+      "source": "/los_alamitos/",
+      "destination": "/losalamitos",
+      "statusCode": 301
+    },
+    {
+      "source": "/los_alamitos/:path*",
+      "destination": "/losalamitos/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/los_alamitos/:path(.*)/",
+      "destination": "/losalamitos/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/los alamitos",
+      "destination": "/losalamitos",
+      "statusCode": 301
+    },
+    {
+      "source": "/los alamitos/",
+      "destination": "/losalamitos",
+      "statusCode": 301
+    },
+    {
+      "source": "/los alamitos/:path*",
+      "destination": "/losalamitos/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/los alamitos/:path(.*)/",
+      "destination": "/losalamitos/:path",
+      "statusCode": 301
+    }
   ],
   "headers": [
     {
       "source": "/",
-      "headers": [{ "key": "Vary", "value": "Accept" }]
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
     },
     {
       "source": "/(.*).html",
-      "headers": [{ "key": "Vary", "value": "Accept" }]
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
     },
     {
       "source": "/agent-md/(.*)",
       "headers": [
-        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
-        { "key": "Vary", "value": "Accept" }
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
       ]
     },
     {
       "source": "/thank-you",
-      "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }]
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
     },
     {
       "source": "/thank-you.html",
-      "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }]
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
     },
     {
       "source": "/admin",
-      "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }]
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
     },
     {
       "source": "/admin/(.*)",
-      "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }]
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
     },
     {
       "source": "/api/admin-auth",
-      "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }]
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
     }
   ]
 }
