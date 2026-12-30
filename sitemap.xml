@@ -98,4 +98,8 @@
   <url><loc>https://propertytrue.com/newportbeach/westcliff/tools/home-value</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://propertytrue.com/newportbeach/westcliff/tools/equity-report</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://propertytrue.com/newportbeach/westcliff/tools/off-market</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://propertytrue.com/lagunaniguel</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://propertytrue.com/lagunaniguel/tools/home-value</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://propertytrue.com/lagunaniguel/tools/equity-report</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://propertytrue.com/lagunaniguel/tools/off-market</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
 </urlset>
