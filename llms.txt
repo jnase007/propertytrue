@@ -91,6 +91,11 @@ Public pages are listed at https://propertytrue.com/sitemap.xml. Public pages ar
 - [Anaheim Hills](https://propertytrue.com/anaheim/anaheim-hills): Anaheim Hills guide with a labeled sale-price median and lead tools.
 - [The Colony](https://propertytrue.com/anaheim/the-colony): The Colony guide with a labeled sale-price median and lead tools.
 - [Anaheim](https://propertytrue.com/anaheim): Anaheim overview, labeled area sale prices, and Anaheim lead tools.
+- [East Lake Village](https://propertytrue.com/yorbalinda/east-lake-village): East Lake Village guide with a labeled sale-price median and lead tools.
+- [Travis Ranch](https://propertytrue.com/yorbalinda/travis-ranch): Travis Ranch guide with a labeled sale-price median and lead tools.
+- [Vista del Verde](https://propertytrue.com/yorbalinda/vista-del-verde): Vista del Verde guide with a labeled sale-price median and lead tools.
+- [Bryant Ranch](https://propertytrue.com/yorbalinda/bryant-ranch): Bryant Ranch guide with a labeled sale-price median and lead tools.
+- [Yorba Linda](https://propertytrue.com/yorbalinda): Yorba Linda overview, labeled area sale prices, and Yorba Linda lead tools.
 - [Laguna Niguel](https://propertytrue.com/lagunaniguel): Laguna Niguel overview, labeled area sale prices, and Laguna Niguel lead tools.
 - [Costa Mesa](https://propertytrue.com/costamesa): Costa Mesa overview, labeled late-2026 submarket prices, and all six neighborhood guides.
 - [Newport Coast](https://propertytrue.com/newportbeach/newport-coast): Newport Coast guide with a labeled sale-price median and Newport Coast lead tools.
