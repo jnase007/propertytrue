@@ -46,6 +46,9 @@ function mapPath(pathname) {
   ) {
     return pathname;
   }
+  if (pathname === "/markets" || pathname === "/markets/") {
+    return "/markets.html";
+  }
   if (pathname === "/costamesa" || pathname === "/costamesa/") {
     return "/sites/costamesa-path/index.html";
   }

@@ -4311,6 +4311,81 @@ main { z-index: 0 !important; }
   color: #fff;
   background: #2159d3;
 }
+.footer-col a.footer-see-all,
+.mobile-menu a.footer-see-all {
+  color: #fff;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+}
+.footer-col a:focus-visible,
+.mobile-menu a:focus-visible,
+.market-card:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+.markets-index { padding: 1rem 0 4rem; }
+.market-region { margin: 2.4rem 0 0; }
+.market-region h2 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  font-weight: 500;
+  margin: 0 0 1rem;
+  color: var(--ink);
+}
+.market-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+.market-card {
+  display: block;
+  background: #fff;
+  border: 1px solid rgba(15, 17, 20, 0.16);
+  padding: 1.1rem 1.15rem 1.2rem;
+  color: var(--ink);
+  min-height: 100%;
+}
+.market-card h3 {
+  margin: 0 0 0.35rem;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.55rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+.market-price {
+  margin: 0;
+  font-weight: 700;
+  color: #0f1114;
+  font-size: 1.05rem;
+}
+.market-note {
+  margin: 0.4rem 0 0;
+  color: #3a3f47;
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+.market-card:hover,
+.market-card:focus-visible {
+  background: #2159d3;
+  border-color: #2159d3;
+  color: #fff;
+}
+.market-card:hover h3,
+.market-card:focus-visible h3,
+.market-card:hover .market-price,
+.market-card:focus-visible .market-price,
+.market-card:hover .market-note,
+.market-card:focus-visible .market-note {
+  color: #fff;
+}
+.market-card:focus-visible { outline-color: #0f1114; }
+@media (max-width: 920px) {
+  .market-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .market-grid { grid-template-columns: 1fr; }
+}
 .footer-bottom {
   margin-top: 2.2rem;
   padding-top: 1.35rem;
