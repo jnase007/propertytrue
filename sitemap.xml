@@ -122,4 +122,8 @@
   <url><loc>https://propertytrue.com/lagunaniguel/crown-valley-highlands/tools/home-value</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://propertytrue.com/lagunaniguel/crown-valley-highlands/tools/equity-report</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://propertytrue.com/lagunaniguel/crown-valley-highlands/tools/off-market</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://propertytrue.com/lagunaniguel/rancho-niguel</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://propertytrue.com/lagunaniguel/rancho-niguel/tools/home-value</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://propertytrue.com/lagunaniguel/rancho-niguel/tools/equity-report</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://propertytrue.com/lagunaniguel/rancho-niguel/tools/off-market</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
 </urlset>

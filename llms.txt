@@ -40,6 +40,7 @@ Public pages are listed at https://propertytrue.com/sitemap.xml. Public pages ar
 - [Kite Hill](https://propertytrue.com/lagunaniguel/kite-hill): Kite Hill guide with a labeled sale-price median and Kite Hill lead tools.
 - [Niguel Summit](https://propertytrue.com/lagunaniguel/niguel-summit): Niguel Summit guide with a labeled sale-price median and Niguel Summit lead tools.
 - [Crown Valley Highlands](https://propertytrue.com/lagunaniguel/crown-valley-highlands): Crown Valley Highlands guide with a labeled sale-price median and Crown Valley Highlands lead tools.
+- [Rancho Niguel](https://propertytrue.com/lagunaniguel/rancho-niguel): Rancho Niguel guide with a labeled sale-price median and Rancho Niguel lead tools.
 - [Laguna Niguel](https://propertytrue.com/lagunaniguel): Laguna Niguel overview, labeled area sale prices, and Laguna Niguel lead tools.
 - [Costa Mesa](https://propertytrue.com/costamesa): Costa Mesa overview, labeled late-2026 submarket prices, and all six neighborhood guides.
 - [Newport Coast](https://propertytrue.com/newportbeach/newport-coast): Newport Coast guide with a labeled sale-price median and Newport Coast lead tools.
