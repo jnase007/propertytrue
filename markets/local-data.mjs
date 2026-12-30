@@ -14,6 +14,7 @@ import { FOUNTAIN_VALLEY_AREAS, FOUNTAIN_VALLEY_CITY } from "./fountain-valley.m
 import { LAGUNA_HILLS_AREAS, LAGUNA_HILLS_CITY } from "./laguna-hills.mjs";
 import { ALISO_VIEJO_AREAS, ALISO_VIEJO_CITY } from "./aliso-viejo.mjs";
 import { RANCHO_SANTA_MARGARITA_AREAS, RANCHO_SANTA_MARGARITA_CITY } from "./rancho-santa-margarita.mjs";
+import { SAN_JUAN_CAPISTRANO_AREAS, SAN_JUAN_CAPISTRANO_CITY } from "./san-juan-capistrano.mjs";
 
 const ACS = "U.S. Census Bureau, ACS 2020–2024 5-year estimates, table B25064, median gross rent. Checked Dec. 30, 2026.";
 const FEMA = "https://msc.fema.gov/portal/search";
@@ -460,6 +461,34 @@ export const CITIES = {
     lat: 33.6409,
     lon: -117.6031,
   },
+  sanjuancapistrano: {
+    name: "San Juan Capistrano",
+    base: "/sanjuancapistrano",
+    rent: "$2,438",
+    rentNote: "San Juan Capistrano city median gross rent, U.S. Census Bureau ACS 2020–2024 5-year estimates, table B25064. Margin of error ±$197. Checked Dec. 30, 2026.",
+    schools: "Capistrano Unified School District assigns San Juan Capistrano schools by home address. Use the district locator. A neighborhood name does not assign a school.",
+    schoolLinks: [
+      ["Capistrano Unified school locator", "https://www.capousd.org/Schools/School-Locator/"],
+    ],
+    hoa: "HOA status varies by tract. Confirm dues and rules for the parcel.",
+    mello: "No neighborhood Mello-Roos range is published here. Check the parcel tax bill.",
+    flood: "Flood zone is a parcel fact. Check the address on the FEMA flood map.",
+    fire: "Fire-hazard zone is a parcel fact. Check the CAL FIRE map for the address.",
+    insurance: "Insurance cost depends on the parcel and the policy. This page does not publish a premium.",
+    adu: "Confirm current San Juan Capistrano ADU standards with the city before designing a unit. Municipal Code section 9-3.501 says no ADU or JADU may be rented for a term shorter than 30 calendar days.",
+    sb9: "Lot-split eligibility depends on the parcel and current city and state rules.",
+    str: "The City of San Juan Capistrano classifies short-term rentals and vacation rentals as boarding. The city FAQ says short-term and long-term boarding is permitted only in the Multi-Family Residential (RM) and Very High Density (VHD) residential zones, and that all other zones, including single-family residential zones, prohibit this use. Municipal Code Table 3-1 lists short-term boarding as permitted in RM and VHD and not permitted in the other residential districts shown. Confirm the current rules and any HOA rules for the address before renting.",
+    rulesLinks: [
+      ["San Juan Capistrano FAQ, short-term rentals", "https://sanjuancapistrano.gov/m/faq"],
+      ["San Juan Capistrano residential uses, section 9-3.301", "https://ecode360.com/44274322"],
+      ["San Juan Capistrano accessory uses, section 9-3.501", "https://ecode360.com/44274700"],
+    ],
+    commute: "This page does not publish one drive time. Open directions for the address.",
+    pipeline: "No neighborhood-wide development count is published here. Check the San Juan Capistrano planning docket.",
+    priceNote: "San Juan Capistrano figures are the labeled medians already published on each page. Not live MLS data.",
+    lat: 33.5017,
+    lon: -117.6626,
+  },
 };
 
 const NOTES = {
@@ -680,6 +709,7 @@ export function allPages() {
     ...marketPages("lagunahills", LAGUNA_HILLS_AREAS, "lagunahills-path", CITIES.lagunahills),
     ...marketPages("alisoviejo", ALISO_VIEJO_AREAS, "alisoviejo-path", CITIES.alisoviejo),
     ...marketPages("ranchosantamargarita", RANCHO_SANTA_MARGARITA_AREAS, "ranchosantamargarita-path", CITIES.ranchosantamargarita),
+    ...marketPages("sanjuancapistrano", SAN_JUAN_CAPISTRANO_AREAS, "sanjuancapistrano-path", CITIES.sanjuancapistrano),
   ];
 }
 
@@ -704,6 +734,7 @@ export function cityMedian(cityKey) {
     lagunahills: LAGUNA_HILLS_CITY,
     alisoviejo: ALISO_VIEJO_CITY,
     ranchosantamargarita: RANCHO_SANTA_MARGARITA_CITY,
+    sanjuancapistrano: SAN_JUAN_CAPISTRANO_CITY,
   };
   return map[cityKey] || null;
 }
