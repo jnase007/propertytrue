@@ -9,6 +9,7 @@ import { MISSION_VIEJO_AREAS, MISSION_VIEJO_CITY } from "./mission-viejo.mjs";
 import { DANA_POINT_AREAS, DANA_POINT_CITY } from "./dana-point.mjs";
 import { SAN_CLEMENTE_AREAS, SAN_CLEMENTE_CITY } from "./san-clemente.mjs";
 import { LAKE_FOREST_AREAS, LAKE_FOREST_CITY } from "./lake-forest.mjs";
+import { TUSTIN_AREAS, TUSTIN_CITY } from "./tustin.mjs";
 
 const ACS = "U.S. Census Bureau, ACS 2020–2024 5-year estimates, table B25064, median gross rent. Checked Dec. 30, 2026.";
 const FEMA = "https://msc.fema.gov/portal/search";
@@ -318,6 +319,32 @@ export const CITIES = {
     lat: 33.6469,
     lon: -117.6892,
   },
+  tustin: {
+    name: "Tustin",
+    base: "/tustin",
+    rent: "$2,449",
+    rentNote: "Tustin city median gross rent, U.S. Census Bureau ACS 2020–2024 5-year estimates, table B25064. Margin of error ±$57. Checked Dec. 30, 2026.",
+    schools: "Tustin Unified School District assigns most city schools by home address. The City of Tustin notes that Irvine Unified and Santa Ana Unified also serve some city residents. Use the district locator. A neighborhood name does not assign a school.",
+    schoolLinks: [
+      ["Tustin Unified district map", "https://www.tustin.k12.ca.us/about-us/district-map"],
+    ],
+    hoa: "HOA status varies by tract. Confirm dues and rules for the parcel.",
+    mello: "No neighborhood Mello-Roos range is published here. Check the parcel tax bill.",
+    flood: "Flood zone is a parcel fact. Check the address on the FEMA flood map.",
+    fire: "Fire-hazard zone is a parcel fact. Check the CAL FIRE map for the address.",
+    insurance: "Insurance cost depends on the parcel and the policy. This page does not publish a premium.",
+    adu: "Confirm current Tustin ADU standards with the city before designing a unit. This page does not restate a size cap that was not rechecked on the city site for this update.",
+    sb9: "Lot-split eligibility depends on the parcel and current city and state rules.",
+    str: "Tustin prohibits short-term rentals. City code section 9281 bars rentals of fewer than 30 consecutive days in residential zoning districts and bars advertising those rentals. Confirm the current rules and any HOA rules with the city before renting.",
+    rulesLinks: [
+      ["Tustin short-term rentals, city code section 9281", "https://library.municode.com/ca/tustin/codes/code_of_ordinances?nodeId=ART9LAUS_CH2ZO_PT7GERE_9281SHRMRE"],
+    ],
+    commute: "This page does not publish one drive time. Open directions for the address.",
+    pipeline: "No neighborhood-wide development count is published here. Check the Tustin planning docket.",
+    priceNote: "Tustin figures are the labeled medians already published on each page. Not live MLS data.",
+    lat: 33.7458,
+    lon: -117.8262,
+  },
 };
 
 const NOTES = {
@@ -533,6 +560,7 @@ export function allPages() {
     ...marketPages("danapoint", DANA_POINT_AREAS, "danapoint-path", CITIES.danapoint),
     ...marketPages("sanclemente", SAN_CLEMENTE_AREAS, "sanclemente-path", CITIES.sanclemente),
     ...marketPages("lakeforest", LAKE_FOREST_AREAS, "lakeforest-path", CITIES.lakeforest),
+    ...marketPages("tustin", TUSTIN_AREAS, "tustin-path", CITIES.tustin),
   ];
 }
 
@@ -552,6 +580,7 @@ export function cityMedian(cityKey) {
     danapoint: DANA_POINT_CITY,
     sanclemente: SAN_CLEMENTE_CITY,
     lakeforest: LAKE_FOREST_CITY,
+    tustin: TUSTIN_CITY,
   };
   return map[cityKey] || null;
 }
