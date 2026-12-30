@@ -28,7 +28,7 @@ function money(value) {
   return `$${Number(value).toLocaleString("en-US")}`;
 }
 
-const LIVE_LAGUNA_BEACH = new Set(["north-laguna", "south-laguna", "top-of-the-world", "temple-hills", "emerald-bay"]);
+const LIVE_LAGUNA_BEACH = new Set(["north-laguna", "south-laguna", "top-of-the-world", "temple-hills", "emerald-bay", "three-arch-bay"]);
 
 function areaHref(slug) {
   return LIVE_LAGUNA_BEACH.has(slug) ? `/lagunabeach/${slug}` : null;
@@ -214,7 +214,7 @@ const hubFaqs = [
   { q: "Is Justin Nassie presented as a licensed agent?", a: "No. This site does not present him as a licensed agent or Realtor and does not publish a DRE number." },
   { q: "How do I get a home-value estimate?", a: "Use the instant home value tool. It is an automated estimate, not an appraisal." },
   { q: "Where is Laguna Beach?", a: "Laguna Beach is an Orange County coastal city of beaches, canyons, and hillside neighborhoods, mostly in ZIP code 92651." },
-  { q: "Are the area guides open?", a: "Not yet. This hub lists the six areas and marks each guide coming soon until that guide ships." },
+  { q: "Are the area guides open?", a: "Yes. North Laguna, South Laguna, Top of the World, Temple Hills, Emerald Bay, and Three Arch Bay are open." },
 ];
 
 function marketTable() {
@@ -422,7 +422,7 @@ toolPage("off-market", "Off-market buyer request", offMarketForm());
 
 write(
   "agent-md/lagunabeach.md",
-  `# Laguna Beach\n\nPropertyTrue Laguna Beach hub. Six areas: North Laguna, South Laguna, Top of the World, Temple Hills, Emerald Bay, and Three Arch Bay. Redfin median sale price for Laguna Beach, all home types, three months ending November 2026: ${money(LAGUNA_BEACH_CITY.median)}. Area guides are not open yet.\n`,
+  `# Laguna Beach\n\nPropertyTrue Laguna Beach hub. Six areas: North Laguna, South Laguna, Top of the World, Temple Hills, Emerald Bay, and Three Arch Bay. Redfin median sale price for Laguna Beach, all home types, three months ending November 2026: ${money(LAGUNA_BEACH_CITY.median)}. All six area guides are open.\n`,
 );
 
 function areaFaqs(area) {
