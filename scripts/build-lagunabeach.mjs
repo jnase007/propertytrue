@@ -157,7 +157,7 @@ function chrome({ title, description, canonical, active, main, schema, base = "/
         <p class="footer-intro-links">
           <a href="/access.html">Contact</a>
           <a href="/privacy.html">Privacy</a>
-          <a href="/markets">See all 34 markets</a>
+          <a href="/markets">See all 34 Orange County markets</a>
         </p>
         <p class="footer-contact">
           <img src="/assets/justin-nassie.jpg" alt="" width="28" height="28" />
@@ -196,8 +196,8 @@ function chrome({ title, description, canonical, active, main, schema, base = "/
           <p class="footer-audience-label" id="footer-homeowners-label">For Homeowners</p>
           <div class="footer-audience-cols">
             <details class="footer-col">
-              <summary>Local Markets</summary>
-              <a href="/markets">See all 34 markets</a>
+              <summary>Orange County Markets</summary>
+              <a href="/markets">See all 34 Orange County markets</a>
             </details>
             <details class="footer-col">
               <summary>Homeowner Tools</summary>

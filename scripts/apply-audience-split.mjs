@@ -21,7 +21,7 @@ const NAV = `<nav class="nav-desktop">
         <div class="nav-group">
           <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="navHomeowners">For Homeowners</button>
           <div id="navHomeowners" class="nav-group-menu">
-            <a href="/markets">Local Markets</a>
+            <a href="/markets">Orange County Markets</a>
             <a href="/costamesa/mesa-verde/tools/home-value">Home Value Estimate</a>
             <a href="/costamesa/mesa-verde/tools/equity-report">Monthly Equity Report</a>
             <a href="/costamesa/mesa-verde/tools/off-market">Off-Market Buyers</a>
@@ -49,7 +49,7 @@ const MOBILE = `<div id="mobileMenu" class="mobile-menu">
         <div class="nav-group">
           <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="mobileHomeowners">For Homeowners</button>
           <div id="mobileHomeowners" class="nav-group-menu">
-            <a href="/markets">Local Markets</a>
+            <a href="/markets">Orange County Markets</a>
             <a href="/costamesa/mesa-verde/tools/home-value">Home Value Estimate</a>
             <a href="/costamesa/mesa-verde/tools/equity-report">Monthly Equity Report</a>
             <a href="/costamesa/mesa-verde/tools/off-market">Off-Market Buyers</a>
@@ -62,7 +62,7 @@ const MOBILE = `<div id="mobileMenu" class="mobile-menu">
         <div class="nav-group">
           <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="mobileHomeowners">For Homeowners</button>
           <div id="mobileHomeowners" class="nav-group-menu">
-            <a href="/markets">Local Markets</a>
+            <a href="/markets">Orange County Markets</a>
             <a href="/costamesa/mesa-verde/tools/home-value">Home Value Estimate</a>
             <a href="/costamesa/mesa-verde/tools/equity-report">Monthly Equity Report</a>
             <a href="/costamesa/mesa-verde/tools/off-market">Off-Market Buyers</a>
@@ -118,7 +118,7 @@ for (const file of walk(ROOT)) {
         <p class="footer-intro-links">
           <a href="/access.html">Contact</a>
           <a href="/privacy.html">Privacy</a>
-          <a href="/markets">See all 34 markets</a>
+          <a href="/markets">See all 34 Orange County markets</a>
         </p>
         <p class="footer-contact">
           <img src="/assets/justin-nassie.jpg" alt="" width="28" height="28" />
@@ -157,8 +157,8 @@ for (const file of walk(ROOT)) {
           <p class="footer-audience-label" id="footer-homeowners-label">For Homeowners</p>
           <div class="footer-audience-cols">
             <details class="footer-col">
-              <summary>Local Markets</summary>
-              <a href="/markets">See all 34 markets</a>
+              <summary>Orange County Markets</summary>
+              <a href="/markets">See all 34 Orange County markets</a>
             </details>
             <details class="footer-col">
               <summary>Homeowner Tools</summary>

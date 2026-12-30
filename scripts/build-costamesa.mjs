@@ -313,7 +313,7 @@ function chrome(site, { title, description, canonical, active, bodyClass, schema
         <p class="footer-intro-links">
           <a href="/access.html">Contact</a>
           <a href="/privacy.html">Privacy</a>
-          <a href="/markets">See all 34 markets</a>
+          <a href="/markets">See all 34 Orange County markets</a>
         </p>
         <p class="footer-contact">
           <img src="/assets/justin-nassie.jpg" alt="" width="28" height="28" />
@@ -352,8 +352,8 @@ function chrome(site, { title, description, canonical, active, bodyClass, schema
           <p class="footer-audience-label" id="footer-homeowners-label">For Homeowners</p>
           <div class="footer-audience-cols">
             <details class="footer-col">
-              <summary>Local Markets</summary>
-              <a href="/markets">See all 34 markets</a>
+              <summary>Orange County Markets</summary>
+              <a href="/markets">See all 34 Orange County markets</a>
             </details>
             <details class="footer-col">
               <summary>Homeowner Tools</summary>
@@ -937,7 +937,7 @@ writeFile("sites/costamesa-path/index.html", `<!DOCTYPE html>
         </div>
       </div>
     </div>
-    <div class="cm-wrap" style="padding-bottom:1.2rem"><a class="footer-see-all" href="/markets">See all 34 markets</a></div>
+    <div class="cm-wrap" style="padding-bottom:1.2rem"><a class="footer-see-all" href="/markets">See all 34 Orange County markets</a></div>
   </footer>
   <div class="cm-mobile-cta">
     <a class="cm-cta-primary" href="/costamesa/mesa-verde/tools/home-value">Home value</a>
