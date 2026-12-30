@@ -355,7 +355,9 @@ body.is-scrolled .site-header .brand-name .word-true {
 }
 .nav-desktop a:hover { color: var(--gold-deep); }
 .nav-desktop a[href="/costamesa"]:hover,
-.nav-desktop a[href="/costamesa"]:focus-visible {
+.nav-desktop a[href="/costamesa"]:focus-visible,
+body.is-scrolled .site-header .nav-desktop a[href="/costamesa"]:hover,
+body.is-scrolled .site-header .nav-desktop a[href="/costamesa"]:focus-visible {
   color: #fff;
   background: #2159d3;
   padding-left: 0.4rem;
