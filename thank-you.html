@@ -8,6 +8,13 @@
   <meta name="robots" content="noindex, nofollow" />
   <link rel="canonical" href="https://propertytrue.com/thank-you" />
   <link rel="stylesheet" href="/styles.css?v=lead-1" />
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XVB77V9250"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("js", new Date());
+    gtag("config", "G-XVB77V9250");
+  </script>
   <script src="/analytics.js?v=lead-1" defer></script>
   <style>
     .thanks-wrap { max-width: 720px; margin: 0 auto; padding: 4.5rem 1.25rem 5rem; }
@@ -15,11 +22,14 @@
     .thanks-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.6rem; }
     .thanks-next { margin: 1.4rem 0 0; padding-left: 1.2rem; }
     .thanks-next li { margin: 0.45rem 0; }
+    .thanks-header { background: #fff; border-bottom: 1px solid #e4e0d6; }
+    .thanks-header .container { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 72px; }
+    .thanks-header img { display: block; height: 22px; width: auto; }
   </style>
 </head>
 <body>
-  <header class="header">
-    <div class="container header-inner">
+  <header class="thanks-header">
+    <div class="container">
       <a class="brand" href="/"><img src="/assets/PropertyTrue-Logo-Dark.svg?v=logo-vector-1" alt="PropertyTrue" width="204" height="22" /></a>
       <nav class="nav-links">
         <a href="/markets">Orange County Markets</a>
@@ -77,7 +87,8 @@
         window.gtag("event", "generate_lead", {
           form_name: form,
           city: city || "brand",
-          send_to: "G-XVB77V9250"
+          send_to: "G-XVB77V9250",
+          page_location: location.href
         });
         try {
           sessionStorage.setItem(key, "1");
