@@ -44,6 +44,7 @@ Public pages are listed at https://propertytrue.com/sitemap.xml. Public pages ar
 - [North Laguna](https://propertytrue.com/lagunabeach/north-laguna): North Laguna guide with a labeled sale-price median and North Laguna lead tools.
 - [South Laguna](https://propertytrue.com/lagunabeach/south-laguna): South Laguna guide with a labeled sale-price median and South Laguna lead tools.
 - [Top of the World](https://propertytrue.com/lagunabeach/top-of-the-world): Top of the World guide with a labeled sale-price median and Top of the World lead tools.
+- [Temple Hills](https://propertytrue.com/lagunabeach/temple-hills): Temple Hills guide with a labeled sale-price median and Temple Hills lead tools.
 - [Laguna Beach](https://propertytrue.com/lagunabeach): Laguna Beach overview, labeled area sale prices, and Laguna Beach lead tools.
 - [Laguna Niguel](https://propertytrue.com/lagunaniguel): Laguna Niguel overview, labeled area sale prices, and Laguna Niguel lead tools.
 - [Costa Mesa](https://propertytrue.com/costamesa): Costa Mesa overview, labeled late-2026 submarket prices, and all six neighborhood guides.
