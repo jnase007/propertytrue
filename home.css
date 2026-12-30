@@ -162,8 +162,6 @@ html.home-scroll {
 
 .home-hero .btn:focus-visible,
 .home-path:focus-visible,
-.oc-map a:focus-visible,
-.oc-city-list a:focus-visible,
 .home-count:focus-visible {
   outline: 3px solid #7dffe4;
   outline-offset: 3px;
@@ -667,125 +665,6 @@ html.home-scroll {
   border-color: rgba(255, 255, 255, 0.55);
 }
 
-/* Map */
-.home-map-section {
-  padding: 4.5rem 0 2rem;
-  background: #071018;
-  color: #fff;
-}
-
-.home-map-section .kicker {
-  color: #d7e6ff;
-}
-
-.home-map-section h2 {
-  margin: 0.35rem 0 0.6rem;
-  color: #fff;
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: clamp(2.2rem, 4.5vw, 3.5rem);
-  font-weight: 500;
-  letter-spacing: -0.03em;
-}
-
-.home-map-section .lead {
-  color: rgba(255, 255, 255, 0.82);
-  max-width: 42rem;
-}
-
-.home-map-layout {
-  display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(240px, 0.85fr);
-  gap: 1.5rem;
-  margin-top: 1.6rem;
-  align-items: start;
-}
-
-.oc-map {
-  display: block;
-  width: 100%;
-  height: auto;
-  min-height: 280px;
-  background: #0b1624;
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  border-radius: 16px;
-}
-
-.oc-map .county {
-  fill: #102033;
-  stroke: rgba(215, 230, 255, 0.55);
-  stroke-width: 1.4;
-}
-
-.oc-map a path {
-  fill: #173154;
-  stroke: rgba(215, 230, 255, 0.72);
-  stroke-width: 0.8;
-  transition: fill 160ms ease;
-}
-
-.oc-map a:hover path,
-.oc-map a:focus-visible path,
-.oc-map a.is-active path {
-  fill: #2f6fed;
-}
-
-.oc-map a:focus {
-  outline: none;
-}
-
-.oc-map a:focus-visible path {
-  stroke: #fff;
-  stroke-width: 2.2;
-}
-
-.oc-map-label {
-  fill: #fff;
-  font-family: "Space Grotesk", system-ui, sans-serif;
-  font-size: 13px;
-  pointer-events: none;
-  opacity: 0;
-}
-
-.oc-map-label.is-on {
-  opacity: 1;
-}
-
-.oc-city-list {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0.35rem 0.8rem;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.oc-city-list a {
-  display: block;
-  padding: 0.42rem 0.5rem;
-  border-radius: 6px;
-  color: #f4f7fb;
-  text-decoration: none;
-  font-size: 0.92rem;
-}
-
-.oc-city-list a:hover,
-.oc-city-list a:focus-visible {
-  background: #1d4ed8;
-  color: #fff;
-}
-
-.home-map-note {
-  margin: 0.9rem 0 0;
-  color: rgba(255, 255, 255, 0.78);
-  font-size: 0.8rem;
-  line-height: 1.5;
-}
-.home-map-note a {
-  color: #fff;
-  text-decoration: underline;
-  text-underline-offset: 2px;
-}
-
 .home-cta-band {
   transform-origin: center bottom;
 }
@@ -804,9 +683,7 @@ html.home-scroll {
     padding: 3rem 0 6.5rem;
   }
   .home-path-grid,
-  .home-count-grid,
-  .home-map-layout,
-  .oc-city-list {
+  .home-count-grid {
     grid-template-columns: 1fr;
   }
   .home-path,
