@@ -47,6 +47,12 @@ function mapPath(pathname) {
   if (pathname === "/costamesa" || pathname === "/costamesa/") {
     return "/sites/costamesa-path/index.html";
   }
+  if (pathname === "/irvine" || pathname.startsWith("/irvine/")) {
+    const inner = pathname === "/irvine" || pathname === "/irvine/" ? "/" : pathname.slice("/irvine".length);
+    if (inner === "/") return "/sites/irvine-path/index.html";
+    const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
+    return `/sites/irvine-path${clean}`;
+  }
   const livePaths = {
     "/costamesa/mesa-verde": "mesaverde-path",
     "/costamesa/eastside": "eastside-path",

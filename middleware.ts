@@ -273,6 +273,13 @@ export default function middleware(request: Request) {
         headers: { Vary: mergeVary("Accept-Encoding, Host") },
       });
     }
+    if (pathname === "/irvine" || pathname.startsWith("/irvine/")) {
+      const inner = pathname === "/irvine" ? "/" : pathname.slice("/irvine".length) || "/";
+      const file = inner === "/" ? "/sites/irvine-path/index.html" : `/sites/irvine-path${inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`}`;
+      return rewrite(new URL(file, request.url), {
+        headers: { Vary: mergeVary("Accept-Encoding, Host") },
+      });
+    }
     const communityPath = communityPublicPath(pathname);
     if (communityPath) {
       return serveSite(request, communityPath.site, communityPath.publicPath, communityPath.folder);

@@ -127,7 +127,7 @@
     const tocLinks = Array.from(document.querySelectorAll(".cm-toc a[href^='#']"));
     const setSection = (label, id) => {
       const compact = window.matchMedia && window.matchMedia("(max-width: 759px)").matches;
-      here.textContent = label && label !== place ? (compact ? label : place + " · " + label) : place;
+      here.textContent = label ? (compact ? label : place + " · " + label) : "Overview";
       tocLinks.forEach((link) => {
         const on = id && link.getAttribute("href") === "#" + id;
         link.classList.toggle("is-active", Boolean(on));
@@ -243,7 +243,7 @@
         const result = await res.json();
         if (!res.ok) throw new Error(result.error || "bad status");
         const lead = new FormData();
-        lead.set("_subject", "PropertyTrue Costa Mesa — " + form.dataset.tool);
+        lead.set("_subject", "PropertyTrue " + (document.body.dataset.site === "irvine" ? "Irvine" : "Costa Mesa") + " — " + form.dataset.tool);
         lead.set("_template", "table");
         lead.set("_captcha", "false");
         lead.set("form_type", form.dataset.tool);
