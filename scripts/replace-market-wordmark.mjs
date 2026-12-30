@@ -37,7 +37,7 @@ for (const file of walk(ROOT)) {
     (_, href, label) => `<div class="cm-brand"><a class="cm-brand-logo" href="/" aria-label="PropertyTrue">${logo}</a><a class="cm-brand-sub" href="${href}">${label}</a>
         <span class="cm-audience">For Homeowners</span></div>`
   );
-  text = text.replaceAll("/costamesa/costamesa.css?v=cm-28", "/costamesa/costamesa.css?v=cm-28");
+  text = text.replaceAll("/costamesa/costamesa.css?v=cm-29", "/costamesa/costamesa.css?v=cm-29");
   text = text.replaceAll("/costamesa/costamesa.js?v=cm-25", "/costamesa/costamesa.js?v=cm-25");
   if (text !== before) {
     writeFileSync(file, text);
