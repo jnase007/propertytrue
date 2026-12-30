@@ -394,4 +394,12 @@
   <url><loc>https://propertytrue.com/lahabra/tools/home-value</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://propertytrue.com/lahabra/tools/equity-report</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://propertytrue.com/lahabra/tools/off-market</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://propertytrue.com/gardengrove</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://propertytrue.com/gardengrove/tools/home-value</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://propertytrue.com/gardengrove/tools/equity-report</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://propertytrue.com/gardengrove/tools/off-market</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://propertytrue.com/gardengrove/west-garden-grove</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://propertytrue.com/gardengrove/west-garden-grove/tools/home-value</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://propertytrue.com/gardengrove/west-garden-grove/tools/equity-report</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://propertytrue.com/gardengrove/west-garden-grove/tools/off-market</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
 </urlset>

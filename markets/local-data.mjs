@@ -27,6 +27,7 @@ import { FULLERTON_AREAS, FULLERTON_CITY } from "./fullerton.mjs";
 import { BREA_AREAS, BREA_CITY } from "./brea.mjs";
 import { PLACENTIA_AREAS, PLACENTIA_CITY } from "./placentia.mjs";
 import { LA_HABRA_AREAS, LA_HABRA_CITY } from "./lahabra.mjs";
+import { GARDEN_GROVE_AREAS, GARDEN_GROVE_CITY } from "./garden-grove.mjs";
 
 const ACS = "U.S. Census Bureau, ACS 2020–2024 5-year estimates, table B25064, median gross rent. Checked Dec. 30, 2026.";
 const FEMA = "https://msc.fema.gov/portal/search";
@@ -853,6 +854,39 @@ export const CITIES = {
     lat: 33.9319,
     lon: -117.9462,
   },
+  gardengrove: {
+    name: "Garden Grove",
+    base: "/gardengrove",
+    rent: "$2,012",
+    rentNote: "Garden Grove city median gross rent, U.S. Census Bureau ACS 2020–2024 5-year estimates, table B25064. Margin of error ±$48. Checked Dec. 30, 2026.",
+    schools: "Garden Grove Unified School District says it serves most of Garden Grove and assigns a neighborhood school by home address. Westminster School District says it serves portions of Garden Grove for elementary and middle school. Huntington Beach Union High School District assigns a home high school by address. Orange Unified School District lists Lampson Elementary in Garden Grove. Confirm the district for the address. A city name does not assign a school.",
+    schoolLinks: [
+      ["Garden Grove Unified school boundaries", "https://www.ggusd.us/schools/"],
+      ["Westminster School District school locator", "https://www.wsdk8.us/resources/school-boundaries"],
+      ["Huntington Beach Union school locator", "https://www.hbuhsd.edu/apps/pages/school-locator"],
+      ["Orange Unified school locator and maps", "https://www.orangeusd.org/our-schools/school-locator-maps"],
+    ],
+    hoa: "HOA status varies by tract. Confirm dues and rules for the parcel.",
+    mello: "No neighborhood Mello-Roos range is published here. Check the parcel tax bill.",
+    flood: "Flood zone is a parcel fact. Check the address on the FEMA flood map.",
+    fire: "Fire-hazard zone is a parcel fact. Check the CAL FIRE map for the address.",
+    insurance: "Insurance cost depends on the parcel and the policy. This page does not publish a premium.",
+    adu: "Garden Grove Municipal Code section 9.54.060(B) says an ADU or JADU that is rented shall be rented for a term that is 30 days or longer, and that a short-term rental of less than 30 days is prohibited. Confirm current Garden Grove ADU standards with the city before designing a unit.",
+    sb9: "Garden Grove Municipal Code section 9.56.080 says the rental of any dwelling unit on a lot created through an urban lot split or containing an SB 9 two-unit residential development shall be for a term longer than 30 consecutive days. Lot-split eligibility depends on the parcel and current city and state rules.",
+    str: "The City of Garden Grove says short-term vacation rentals are prohibited in residential zones. The city describes its land-use code as permissive: a use not specifically listed is prohibited. The city treats a short-term rental as a hotel or motel use, rented to transients for less than 30 consecutive days, and says hotels and motels are commercial uses allowed only in commercial zones with a conditional use permit. The city cites section 9.32.020(E)(1), which says land shall not be used except as specifically provided in the title, plus sections 9.08.020.030 and 9.08.020.040(A)(4) for single-family residential zones and sections 9.12.020.030 and 9.12.020.040(A)(4) for multi-family residential zones. The city says renting a residence in a residential zone for less than 30 days is a misdemeanor, with fines up to $1,000 per day, six months in jail, or both, and that each day is a separate offense. The city also warns against transient occupancy of 30 days or less. Confirm the current rule for the address with the city before renting.",
+    rulesLinks: [
+      ["Garden Grove short-term vacation rental terms", "https://ggcity.org/code-enforcement/short-term-vacation-rental-detailed-terms"],
+      ["Garden Grove R-1 permitted uses, section 9.08.020", "https://ecode360.com/42528665"],
+      ["Garden Grove enforcement, section 9.32.020", "https://ecode360.com/42533888"],
+      ["Garden Grove ADU rules, chapter 9.54", "https://ecode360.com/42534894"],
+      ["Garden Grove SB 9 rules, chapter 9.56", "https://ecode360.com/42535001"],
+    ],
+    commute: "This page does not publish one drive time. Open directions for the address.",
+    pipeline: "No neighborhood-wide development count is published here. Check the Garden Grove planning docket.",
+    priceNote: "Garden Grove figures are the labeled medians already published on each page. Not live MLS data.",
+    lat: 33.7739,
+    lon: -117.9414,
+  },
 };
 
 const NOTES = {
@@ -1086,6 +1120,7 @@ export function allPages() {
     ...marketPages("brea", BREA_AREAS, "brea-path", CITIES.brea),
     ...marketPages("placentia", PLACENTIA_AREAS, "placentia-path", CITIES.placentia),
     ...marketPages("lahabra", LA_HABRA_AREAS, "lahabra-path", CITIES.lahabra),
+    ...marketPages("gardengrove", GARDEN_GROVE_AREAS, "gardengrove-path", CITIES.gardengrove),
   ];
 }
 
@@ -1123,6 +1158,7 @@ export function cityMedian(cityKey) {
     brea: BREA_CITY,
     placentia: PLACENTIA_CITY,
     lahabra: LA_HABRA_CITY,
+    gardengrove: GARDEN_GROVE_CITY,
   };
   return map[cityKey] || null;
 }

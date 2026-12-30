@@ -205,6 +205,12 @@ function mapPath(pathname) {
     const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
     return `/sites/lahabra-path${clean}`;
   }
+  if (pathname === "/gardengrove" || pathname.startsWith("/gardengrove/")) {
+    const inner = pathname === "/gardengrove" || pathname === "/gardengrove/" ? "/" : pathname.slice("/gardengrove".length);
+    if (inner === "/") return "/sites/gardengrove-path/index.html";
+    const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
+    return `/sites/gardengrove-path${clean}`;
+  }
   if (pathname === "/missionviejo" || pathname.startsWith("/missionviejo/")) {
     const inner = pathname === "/missionviejo" || pathname === "/missionviejo/" ? "/" : pathname.slice("/missionviejo".length);
     if (inner === "/") return "/sites/missionviejo-path/index.html";
