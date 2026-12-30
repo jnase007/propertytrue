@@ -271,7 +271,7 @@
     $("adminGate").hidden = true;
     $("adminApp").hidden = false;
     var hash = (location.hash || "#buybox").replace("#", "");
-    var known = ["buybox", "pipeline", "active", "review", "investors", "brokers", "raise"];
+    var known = ["buybox", "pipeline", "active", "review", "investors", "prospects", "brokers", "raise"];
     showTab(known.indexOf(hash) >= 0 ? hash : "buybox");
   }
 
@@ -414,6 +414,13 @@
   document.querySelectorAll(".admin-tab").forEach(function (btn) {
     btn.addEventListener("click", function () {
       showTab(btn.getAttribute("data-tab"));
+    });
+  });
+
+  document.querySelectorAll('a[href="#prospects"]').forEach(function (link) {
+    link.addEventListener("click", function (event) {
+      event.preventDefault();
+      showTab("prospects");
     });
   });
 
