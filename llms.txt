@@ -115,6 +115,7 @@ Public pages are listed at https://propertytrue.com/sitemap.xml. Public pages ar
 - [Riverview West](https://propertytrue.com/santaana/riverview-west): Riverview West guide with a labeled sale-price median and lead tools.
 - [Santa Ana](https://propertytrue.com/santaana): Santa Ana overview, labeled area sale prices, and Santa Ana lead tools.
 - [Stanton](https://propertytrue.com/stanton): Stanton overview, labeled city sale price, and Stanton lead tools.
+- [La Palma](https://propertytrue.com/lapalma): La Palma overview, labeled city sale price, and La Palma lead tools.
 - [Laguna Niguel](https://propertytrue.com/lagunaniguel): Laguna Niguel overview, labeled area sale prices, and Laguna Niguel lead tools.
 - [Costa Mesa](https://propertytrue.com/costamesa): Costa Mesa overview, labeled late-2026 submarket prices, and all six neighborhood guides.
 - [Newport Coast](https://propertytrue.com/newportbeach/newport-coast): Newport Coast guide with a labeled sale-price median and Newport Coast lead tools.
