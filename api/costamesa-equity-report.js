@@ -50,7 +50,6 @@ module.exports = async function handler(req, res) {
     store.signups = (store.signups || []).filter((row) => row.email !== signup.email || row.address !== signup.address);
     store.signups.push(signup);
     await saveSignups(store);
-    try {
     await notifyJustin("PropertyTrue Costa Mesa — monthly equity report signup", {
       form_type: "equity_report",
       name: signup.name,
@@ -63,9 +62,6 @@ module.exports = async function handler(req, res) {
       estimate_low: estimate.low,
       estimate_high: estimate.high,
     });
-    } catch (err) {
-      // Browser FormSubmit remains the lead path if server notify is blocked.
-    }
     const origin = `https://${req.headers["x-forwarded-host"] || req.headers.host || "propertytrue.com"}`;
     const unsubscribeUrl = `${origin}/api/costamesa-unsubscribe?token=${token}`;
     const emailed = await sendResend(

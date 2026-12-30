@@ -11,6 +11,7 @@ const apiHandlers = {
   "/api/costamesa-off-market": require("../api/costamesa-off-market.js"),
   "/api/costamesa-unsubscribe": require("../api/costamesa-unsubscribe.js"),
   "/api/costamesa-lookup": require("../api/costamesa-lookup.js"),
+  "/api/lead": require("../api/lead.js"),
 };
 
 const ROOT = join(new URL("..", import.meta.url).pathname);

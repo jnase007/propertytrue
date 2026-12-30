@@ -263,7 +263,6 @@
         lead.set("_captcha", "false");
         lead.set("form_type", form.dataset.tool);
         Object.entries(payload).forEach(([key, value]) => lead.set(key, Array.isArray(value) ? value.join(", ") : String(value ?? "")));
-        fetch("https://formsubmit.co/ajax/justin@brandastic.com", { method: "POST", body: lead, headers: { Accept: "application/json" } }).catch(() => {});
         if (window.propertyTrueLead) {
           window.propertyTrueLead.redirect(form);
           return;
@@ -312,14 +311,15 @@
         submitBtn.textContent = "Sending…";
       }
       try {
-        const res = await fetch(form.action, {
+        const payload = Object.fromEntries(new FormData(form).entries());
+        const res = await fetch(form.action || "/api/lead", {
           method: "POST",
-          body: new FormData(form),
-          headers: { Accept: "application/json" },
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify(payload),
         });
-        if (!res.ok) throw new Error("bad status");
         const data = await res.json();
-        const accepted = data && (data.success === true || data.success === "true");
+        if (!res.ok) throw new Error(data.error || "bad status");
+        const accepted = data && (data.ok === true || data.success === true || data.success === "true");
         if (!accepted) throw new Error("not accepted");
         if (window.propertyTrueLead) {
           window.propertyTrueLead.redirect(form);

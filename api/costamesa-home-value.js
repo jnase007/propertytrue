@@ -15,9 +15,7 @@ module.exports = async function handler(req, res) {
       return;
     }
     const estimate = await estimateHome(input);
-    let notified = false;
-    try {
-      await notifyJustin("PropertyTrue Costa Mesa — instant home value", {
+    await notifyJustin("PropertyTrue Costa Mesa — instant home value", {
       form_type: "instant_home_value",
       name: input.name,
       email: input.email,
@@ -33,14 +31,10 @@ module.exports = async function handler(req, res) {
       estimate_low: estimate.low,
       estimate_high: estimate.high,
       estimate_source: estimate.source,
-      });
-      notified = true;
-    } catch (err) {
-      notified = false;
-    }
+    });
     res.statusCode = 200;
     res.setHeader("Content-Type", "application/json");
-    res.end(JSON.stringify({ ...estimate, notified }));
+    res.end(JSON.stringify({ ...estimate, notified: true }));
   } catch (err) {
     res.statusCode = 500;
     res.setHeader("Content-Type", "application/json");
