@@ -126,6 +126,13 @@
   border: 0;
   margin-top: 0.6rem;
 }
+.cm-lookup-result { margin-top: 0.8rem; }
+.cm-lookup-result h3 { margin: 0.9rem 0 0.3rem; font-size: 1rem; }
+.cm-lookup-result ul { margin: 0.2rem 0 0.4rem; padding-left: 1.15rem; }
+.cm-lookup-status, .cm-lookup-error { margin-top: 0.7rem; }
+.cm-lookup-error { color: #8a1c1c; }
+.cm-lookup-links { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.8rem; }
+.cm-lookup-links .cm-btn { text-decoration: none; }
 .cm-lookup label { display: block; margin-bottom: 0.3rem; }
 .cm-lookup input,
 .cm-quiz select {

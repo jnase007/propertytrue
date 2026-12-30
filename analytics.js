@@ -28,6 +28,12 @@
     form.getAttribute("name") ||
     "form";
 
+  if (!document.querySelector('script[src^="/forms.js"]')) {
+    const forms = document.createElement("script");
+    forms.src = "/forms.js?v=lead-1";
+    document.head.appendChild(forms);
+  }
+
   document.addEventListener(
     "submit",
     (event) => {
@@ -35,7 +41,16 @@
       if (!(form instanceof HTMLFormElement)) return;
       const name = formName(form);
       const market = marketFromPath();
-      track("generate_lead", { market, form_name: name, send_to: MEASUREMENT_ID });
+      const leadForm =
+        form.matches("form[data-cm-form], form[data-tool], #accessForm") ||
+        Boolean(form.querySelector("[name='email']"));
+      if (leadForm) {
+        try {
+          sessionStorage.setItem("pt-lead-submit", name);
+        } catch (err) {
+          /* thank-you page records the conversion */
+        }
+      }
       if (TOOLS.has(name)) {
         track("tool_use", { market, form_name: name, tool: name });
       }

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thank you — PropertyTrue</title>
+  <meta name="description" content="Your PropertyTrue request was received." />
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="canonical" href="https://propertytrue.com/thank-you" />
+  <link rel="stylesheet" href="/styles.css?v=lead-1" />
+  <script src="/analytics.js?v=lead-1" defer></script>
+  <style>
+    .thanks-wrap { max-width: 720px; margin: 0 auto; padding: 4.5rem 1.25rem 5rem; }
+    .thanks-wrap h1 { margin: 0.4rem 0 0.8rem; }
+    .thanks-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.6rem; }
+    .thanks-next { margin: 1.4rem 0 0; padding-left: 1.2rem; }
+    .thanks-next li { margin: 0.45rem 0; }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="/"><img src="/assets/PropertyTrue-Logo-Dark.svg?v=logo-vector-1" alt="PropertyTrue" width="204" height="22" /></a>
+      <nav class="nav-links">
+        <a href="/markets">Orange County Markets</a>
+        <a class="btn btn-gold" href="/access.html">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="thanks-wrap">
+    <p class="kicker">Request received</p>
+    <h1>Thank you. Your note is in.</h1>
+    <p id="thanksLead">Justin has the request. If there is a fit, you will hear back directly.</p>
+    <h2>What happens next</h2>
+    <ol class="thanks-next">
+      <li>The request is reviewed against the details you sent.</li>
+      <li>If a reply is useful, it comes by email or phone.</li>
+      <li>You can keep browsing the city guide or the Orange County market list while you wait.</li>
+    </ol>
+    <div class="thanks-actions">
+      <a class="btn btn-gold" id="cityHub" href="/markets">Back to the city guide</a>
+      <a class="btn btn-outline" href="/markets">Orange County Markets</a>
+    </div>
+  </main>
+  <script>
+    window.addEventListener("DOMContentLoaded", function () {
+      var params = new URLSearchParams(location.search);
+      var form = params.get("form") || "request";
+      var city = params.get("city") || "";
+      var hub = document.getElementById("cityHub");
+      var lead = document.getElementById("thanksLead");
+      var names = {
+        costamesa: "Costa Mesa", newportbeach: "Newport Beach", coronadelmar: "Corona del Mar",
+        irvine: "Irvine", huntingtonbeach: "Huntington Beach", lagunabeach: "Laguna Beach",
+        lagunaniguel: "Laguna Niguel", lagunahills: "Laguna Hills", alisoviejo: "Aliso Viejo",
+        missionviejo: "Mission Viejo", lakeforest: "Lake Forest", ranchosantamargarita: "Rancho Santa Margarita",
+        danapoint: "Dana Point", sanclemente: "San Clemente", sanjuancapistrano: "San Juan Capistrano",
+        tustin: "Tustin", orange: "Orange", santaana: "Santa Ana", anaheim: "Anaheim",
+        fullerton: "Fullerton", brea: "Brea", placentia: "Placentia", yorbalinda: "Yorba Linda",
+        villapark: "Villa Park", fountainvalley: "Fountain Valley", westminster: "Westminster",
+        gardengrove: "Garden Grove", buenapark: "Buena Park", cypress: "Cypress",
+        losalamitos: "Los Alamitos", sealbeach: "Seal Beach", lapalma: "La Palma",
+        lahabra: "La Habra", stanton: "Stanton"
+      };
+      if (city) {
+        var slug = city.replace(/[^a-z0-9-]/gi, "");
+        hub.href = "/" + slug;
+        hub.textContent = "Back to the city guide";
+        lead.textContent = "Justin has the " + form.replace(/-/g, " ") + " request for " + (names[slug] || slug) + ". If there is a fit, you will hear back directly.";
+      }
+      var key = "pt-lead-fired:" + form + ":" + city;
+      var already = false;
+      try { already = sessionStorage.getItem(key) === "1"; } catch (err) {}
+      var submitted = false;
+      try { submitted = Boolean(sessionStorage.getItem("pt-lead-submit") || sessionStorage.getItem("pt-lead-pending")); } catch (err) {}
+      if (!already && submitted && typeof window.gtag === "function") {
+        window.gtag("event", "generate_lead", {
+          form_name: form,
+          city: city || "brand",
+          send_to: "G-XVB77V9250"
+        });
+        try {
+          sessionStorage.setItem(key, "1");
+          sessionStorage.removeItem("pt-lead-submit");
+          sessionStorage.removeItem("pt-lead-pending");
+        } catch (err) {}
+      }
+    });
+  </script>
+</body>
+</html>

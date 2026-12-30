@@ -10,6 +10,7 @@ const apiHandlers = {
   "/api/costamesa-equity-report": require("../api/costamesa-equity-report.js"),
   "/api/costamesa-off-market": require("../api/costamesa-off-market.js"),
   "/api/costamesa-unsubscribe": require("../api/costamesa-unsubscribe.js"),
+  "/api/costamesa-lookup": require("../api/costamesa-lookup.js"),
 };
 
 const ROOT = join(new URL("..", import.meta.url).pathname);
@@ -48,6 +49,9 @@ function mapPath(pathname) {
   }
   if (pathname === "/markets" || pathname === "/markets/") {
     return "/markets.html";
+  }
+  if (pathname === "/thank-you" || pathname === "/thank-you/") {
+    return "/thank-you.html";
   }
   if (pathname === "/costamesa" || pathname === "/costamesa/") {
     return "/sites/costamesa-path/index.html";

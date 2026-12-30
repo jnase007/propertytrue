@@ -264,6 +264,10 @@
         lead.set("form_type", form.dataset.tool);
         Object.entries(payload).forEach(([key, value]) => lead.set(key, Array.isArray(value) ? value.join(", ") : String(value ?? "")));
         fetch("https://formsubmit.co/ajax/justin@brandastic.com", { method: "POST", body: lead, headers: { Accept: "application/json" } }).catch(() => {});
+        if (window.propertyTrueLead) {
+          window.propertyTrueLead.redirect(form);
+          return;
+        }
         if (form.dataset.tool === "home-value") {
           const box = form.querySelector("[data-estimate]");
           const comps = (result.comps || []).map((comp) => `<li>${comp.beds ?? "—"} beds · ${comp.baths ?? "—"} baths · ${comp.sqft ?? "—"} sq ft · ${comp.price ? money(comp.price) : "price not listed"}${comp.distance != null ? " · " + comp.distance + " mi" : ""}</li>`).join("");
@@ -300,6 +304,7 @@
     const original = submitBtn ? submitBtn.textContent : "";
     form.addEventListener("submit", async (e) => {
       e.preventDefault();
+      if (window.propertyTrueLead && window.propertyTrueLead.honeypotFilled(form)) return;
       if (success) success.classList.add("hidden");
       if (errorEl) errorEl.classList.add("hidden");
       if (submitBtn) {
@@ -316,6 +321,10 @@
         const data = await res.json();
         const accepted = data && (data.success === true || data.success === "true");
         if (!accepted) throw new Error("not accepted");
+        if (window.propertyTrueLead) {
+          window.propertyTrueLead.redirect(form);
+          return;
+        }
         if (success) success.classList.remove("hidden");
         form.reset();
       } catch (err) {
