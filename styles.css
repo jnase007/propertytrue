@@ -4283,7 +4283,11 @@ main { z-index: 0 !important; }
   display: flex;
   flex-direction: column;
   gap: 0.42rem;
+  min-width: 0;
 }
+.footer-col a,
+.footer-copy,
+.legal-copy { overflow-wrap: anywhere; }
 .footer-col h4 {
   margin: 0 0 0.35rem;
   font-family: "Space Grotesk", system-ui, sans-serif;
