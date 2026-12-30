@@ -83,6 +83,7 @@ Public pages are listed at https://propertytrue.com/sitemap.xml. Public pages ar
 - [Laguna Hills](https://propertytrue.com/lagunahills): Laguna Hills overview, labeled city sale price, and Laguna Hills lead tools.
 - [Laguna Audubon](https://propertytrue.com/alisoviejo/laguna-audubon): Laguna Audubon guide with a labeled sale-price median and lead tools.
 - [Aliso Viejo](https://propertytrue.com/alisoviejo): Aliso Viejo overview, labeled area sale prices, and Aliso Viejo lead tools.
+- [Rancho Santa Margarita](https://propertytrue.com/ranchosantamargarita): Rancho Santa Margarita overview, labeled city sale price, and Rancho Santa Margarita lead tools.
 - [Laguna Niguel](https://propertytrue.com/lagunaniguel): Laguna Niguel overview, labeled area sale prices, and Laguna Niguel lead tools.
 - [Costa Mesa](https://propertytrue.com/costamesa): Costa Mesa overview, labeled late-2026 submarket prices, and all six neighborhood guides.
 - [Newport Coast](https://propertytrue.com/newportbeach/newport-coast): Newport Coast guide with a labeled sale-price median and Newport Coast lead tools.

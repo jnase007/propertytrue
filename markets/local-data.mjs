@@ -13,6 +13,7 @@ import { TUSTIN_AREAS, TUSTIN_CITY } from "./tustin.mjs";
 import { FOUNTAIN_VALLEY_AREAS, FOUNTAIN_VALLEY_CITY } from "./fountain-valley.mjs";
 import { LAGUNA_HILLS_AREAS, LAGUNA_HILLS_CITY } from "./laguna-hills.mjs";
 import { ALISO_VIEJO_AREAS, ALISO_VIEJO_CITY } from "./aliso-viejo.mjs";
+import { RANCHO_SANTA_MARGARITA_AREAS, RANCHO_SANTA_MARGARITA_CITY } from "./rancho-santa-margarita.mjs";
 
 const ACS = "U.S. Census Bureau, ACS 2020–2024 5-year estimates, table B25064, median gross rent. Checked Dec. 30, 2026.";
 const FEMA = "https://msc.fema.gov/portal/search";
@@ -430,6 +431,35 @@ export const CITIES = {
     lat: 33.5767,
     lon: -117.7256,
   },
+  ranchosantamargarita: {
+    name: "Rancho Santa Margarita",
+    base: "/ranchosantamargarita",
+    rent: "$2,625",
+    rentNote: "Rancho Santa Margarita city median gross rent, U.S. Census Bureau ACS 2020–2024 5-year estimates, table B25064. Margin of error ±$120. Checked Dec. 30, 2026.",
+    schools: "The City of Rancho Santa Margarita says the city is served by Saddleback Valley Unified School District and Capistrano Unified School District. Assignment is by home address. Use both district locators. A neighborhood name does not assign a school.",
+    schoolLinks: [
+      ["City of Rancho Santa Margarita education", "https://www.cityofrsm.org/403/Education"],
+      ["Saddleback Valley Unified school locator", "https://www.svusd.org/i-want-to/find-my-childs-school"],
+      ["Capistrano Unified school locator", "https://www.capousd.org/Schools/School-Locator/"],
+    ],
+    hoa: "HOA status varies by tract. Confirm dues and rules for the parcel.",
+    mello: "No neighborhood Mello-Roos range is published here. Check the parcel tax bill.",
+    flood: "Flood zone is a parcel fact. Check the address on the FEMA flood map.",
+    fire: "Fire-hazard zone is a parcel fact. Check the CAL FIRE map for the address.",
+    insurance: "Insurance cost depends on the parcel and the policy. This page does not publish a premium.",
+    adu: "Confirm current Rancho Santa Margarita ADU standards with the city before designing a unit. This page does not restate a size cap that was not rechecked on the city site for this update.",
+    sb9: "Lot-split eligibility depends on the parcel and current city and state rules.",
+    str: "Rancho Santa Margarita does not publish a citywide short-term rental permit program for ordinary homes. Orange County REALTORS says the city does not have an ordinance regarding short-term rentals and that city staff suggests contacting the HOA. Municipal Code section 9.04.190 says an accessory dwelling unit that is rented shall be rented for a term longer than 30 days, and that a short-term rental of an ADU is prohibited. Confirm the current city rules and any HOA rules for the address before renting.",
+    rulesLinks: [
+      ["Orange County REALTORS short-term rental notes", "https://www.ocrealtors.org/community-information/Short-Term-Rentals"],
+      ["Rancho Santa Margarita Municipal Code chapter 9.04", "https://library.municode.com/ca/rancho_santa_margarita/codes/code_of_ordinances?nodeId=COOR_TIT9PLZO_CH9.04RESPUSST"],
+    ],
+    commute: "This page does not publish one drive time. Open directions for the address.",
+    pipeline: "No neighborhood-wide development count is published here. Check the Rancho Santa Margarita planning docket.",
+    priceNote: "Rancho Santa Margarita figures are the labeled medians already published on each page. Not live MLS data.",
+    lat: 33.6409,
+    lon: -117.6031,
+  },
 };
 
 const NOTES = {
@@ -649,6 +679,7 @@ export function allPages() {
     ...marketPages("fountainvalley", FOUNTAIN_VALLEY_AREAS, "fountainvalley-path", CITIES.fountainvalley),
     ...marketPages("lagunahills", LAGUNA_HILLS_AREAS, "lagunahills-path", CITIES.lagunahills),
     ...marketPages("alisoviejo", ALISO_VIEJO_AREAS, "alisoviejo-path", CITIES.alisoviejo),
+    ...marketPages("ranchosantamargarita", RANCHO_SANTA_MARGARITA_AREAS, "ranchosantamargarita-path", CITIES.ranchosantamargarita),
   ];
 }
 
@@ -672,6 +703,7 @@ export function cityMedian(cityKey) {
     fountainvalley: FOUNTAIN_VALLEY_CITY,
     lagunahills: LAGUNA_HILLS_CITY,
     alisoviejo: ALISO_VIEJO_CITY,
+    ranchosantamargarita: RANCHO_SANTA_MARGARITA_CITY,
   };
   return map[cityKey] || null;
 }

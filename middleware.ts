@@ -359,6 +359,13 @@ export default function middleware(request: Request) {
         headers: { Vary: mergeVary("Accept-Encoding, Host") },
       });
     }
+    if (pathname === "/ranchosantamargarita" || pathname.startsWith("/ranchosantamargarita/")) {
+      const inner = pathname === "/ranchosantamargarita" ? "/" : pathname.slice("/ranchosantamargarita".length) || "/";
+      const file = inner === "/" ? "/sites/ranchosantamargarita-path/index.html" : `/sites/ranchosantamargarita-path${inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`}`;
+      return rewrite(new URL(file, request.url), {
+        headers: { Vary: mergeVary("Accept-Encoding, Host") },
+      });
+    }
     if (pathname === "/missionviejo" || pathname.startsWith("/missionviejo/")) {
       const inner = pathname === "/missionviejo" ? "/" : pathname.slice("/missionviejo".length) || "/";
       const file = inner === "/" ? "/sites/missionviejo-path/index.html" : `/sites/missionviejo-path${inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`}`;
