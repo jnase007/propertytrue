@@ -258,4 +258,12 @@
   <url><loc>https://propertytrue.com/sanclemente/forster-ranch/tools/home-value</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://propertytrue.com/sanclemente/forster-ranch/tools/equity-report</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://propertytrue.com/sanclemente/forster-ranch/tools/off-market</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://propertytrue.com/lakeforest</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://propertytrue.com/lakeforest/tools/home-value</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://propertytrue.com/lakeforest/tools/equity-report</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://propertytrue.com/lakeforest/tools/off-market</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://propertytrue.com/lakeforest/rancho-de-los-alisos</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://propertytrue.com/lakeforest/rancho-de-los-alisos/tools/home-value</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://propertytrue.com/lakeforest/rancho-de-los-alisos/tools/equity-report</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://propertytrue.com/lakeforest/rancho-de-los-alisos/tools/off-market</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
 </urlset>
