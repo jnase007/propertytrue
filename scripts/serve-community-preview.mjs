@@ -169,6 +169,12 @@ function mapPath(pathname) {
     const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
     return `/sites/losalamitos-path${clean}`;
   }
+  if (pathname === "/cypress" || pathname.startsWith("/cypress/")) {
+    const inner = pathname === "/cypress" || pathname === "/cypress/" ? "/" : pathname.slice("/cypress".length);
+    if (inner === "/") return "/sites/cypress-path/index.html";
+    const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
+    return `/sites/cypress-path${clean}`;
+  }
   if (pathname === "/missionviejo" || pathname.startsWith("/missionviejo/")) {
     const inner = pathname === "/missionviejo" || pathname === "/missionviejo/" ? "/" : pathname.slice("/missionviejo".length);
     if (inner === "/") return "/sites/missionviejo-path/index.html";

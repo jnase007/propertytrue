@@ -21,6 +21,7 @@ import { YORBA_LINDA_AREAS, YORBA_LINDA_CITY } from "./yorba-linda.mjs";
 import { VILLA_PARK_AREAS, VILLA_PARK_CITY } from "./villa-park.mjs";
 import { SEAL_BEACH_AREAS, SEAL_BEACH_CITY } from "./seal-beach.mjs";
 import { LOS_ALAMITOS_AREAS, LOS_ALAMITOS_CITY } from "./los-alamitos.mjs";
+import { CYPRESS_AREAS, CYPRESS_CITY } from "./cypress.mjs";
 
 const ACS = "U.S. Census Bureau, ACS 2020–2024 5-year estimates, table B25064, median gross rent. Checked Dec. 30, 2026.";
 const FEMA = "https://msc.fema.gov/portal/search";
@@ -667,6 +668,37 @@ export const CITIES = {
     lat: 33.8031,
     lon: -118.0726,
   },
+  cypress: {
+    name: "Cypress",
+    base: "/cypress",
+    rent: "$2,483",
+    rentNote: "Cypress city median gross rent, U.S. Census Bureau ACS 2020–2024 5-year estimates, table B25064. Margin of error ±$104. Checked Dec. 30, 2026.",
+    schools: "Cypress School District says it serves preschool through sixth grade in the city of Cypress and portions of La Palma and Buena Park, and that students then transition to the Anaheim Union High School District. Use the Cypress School District enrollment page and the Anaheim Union find-my-school locator for the address. A city name does not assign a school.",
+    schoolLinks: [
+      ["Cypress School District enrollment and school locator", "https://www.cypsd.org/enrollment"],
+      ["Anaheim Union High School District find my school", "https://findmyschool.auhsd.us/"],
+    ],
+    hoa: "HOA status varies by tract. Confirm dues and rules for the parcel.",
+    mello: "No neighborhood Mello-Roos range is published here. Check the parcel tax bill.",
+    flood: "Flood zone is a parcel fact. Check the address on the FEMA flood map.",
+    fire: "Fire-hazard zone is a parcel fact. Check the CAL FIRE map for the address.",
+    insurance: "Insurance cost depends on the parcel and the policy. This page does not publish a premium.",
+    adu: "Confirm current Cypress ADU standards with the city before designing a unit. This page does not restate a size cap that was not rechecked on the city site for this update.",
+    sb9: "Lot-split eligibility depends on the parcel and current city and state rules.",
+    str: "Cypress Appendix I zoning section 2.05.030 lists the uses allowed in the residential zoning districts. Short-term rental is not listed in Table 2-2. Section 2.05.030.C says a land use that is not listed in Table 2-2 follows section 4.19.030, director’s review. Section 3.17.200 prohibits rental of an accessory dwelling unit or junior accessory dwelling unit for 30 days or less. Section 3.17.260 says a second primary unit, and both units of a duplex approved under that section, shall not be rented for less than 31 consecutive days. Table 2-6 lists hotels or motels as a conditional use in the CG and CH commercial districts, and as not allowed in the OP and CN districts. The city’s July 21, 2025 response to the Orange County Grand Jury said the city addresses short-term rental activity case by case and does not believe a short-term rental ordinance is necessary at this time. Confirm the current rules and any HOA rules with the city before renting.",
+    rulesLinks: [
+      ["Cypress residential zoning districts", "https://ecode360.com/43174821"],
+      ["Cypress standards for specific land uses", "https://ecode360.com/43176117"],
+      ["Cypress commercial zoning districts", "https://ecode360.com/43174935"],
+      ["Cypress director’s review, section 4.19.030", "https://ecode360.com/43176822"],
+      ["City of Cypress response on short-term rentals", "https://www.ocgrandjury.org/sites/jury/files/2025-07/2025-07-21_City_of_Cypress.pdf"],
+    ],
+    commute: "This page does not publish one drive time. Open directions for the address.",
+    pipeline: "No neighborhood-wide development count is published here. Check the Cypress planning docket.",
+    priceNote: "Cypress figures are the labeled medians already published on each page. Not live MLS data.",
+    lat: 33.8170,
+    lon: -118.0373,
+  },
 };
 
 const NOTES = {
@@ -894,6 +926,7 @@ export function allPages() {
     ...marketPages("villapark", VILLA_PARK_AREAS, "villapark-path", CITIES.villapark),
     ...marketPages("sealbeach", SEAL_BEACH_AREAS, "sealbeach-path", CITIES.sealbeach),
     ...marketPages("losalamitos", LOS_ALAMITOS_AREAS, "losalamitos-path", CITIES.losalamitos),
+    ...marketPages("cypress", CYPRESS_AREAS, "cypress-path", CITIES.cypress),
   ];
 }
 
@@ -925,6 +958,7 @@ export function cityMedian(cityKey) {
     villapark: VILLA_PARK_CITY,
     sealbeach: SEAL_BEACH_CITY,
     losalamitos: LOS_ALAMITOS_CITY,
+    cypress: CYPRESS_CITY,
   };
   return map[cityKey] || null;
 }
