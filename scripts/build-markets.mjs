@@ -28,7 +28,7 @@ function money(value) {
   return `$${Number(value).toLocaleString("en-US")}`;
 }
 
-const LIVE_IRVINE = new Set(["woodbridge"]);
+const LIVE_IRVINE = new Set(["woodbridge", "northwood"]);
 
 function villageHref(slug) {
   return LIVE_IRVINE.has(slug) ? `/irvine/${slug}` : null;
