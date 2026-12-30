@@ -338,6 +338,13 @@ export default function middleware(request: Request) {
         headers: { Vary: mergeVary("Accept-Encoding, Host") },
       });
     }
+    if (pathname === "/fountainvalley" || pathname.startsWith("/fountainvalley/")) {
+      const inner = pathname === "/fountainvalley" ? "/" : pathname.slice("/fountainvalley".length) || "/";
+      const file = inner === "/" ? "/sites/fountainvalley-path/index.html" : `/sites/fountainvalley-path${inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`}`;
+      return rewrite(new URL(file, request.url), {
+        headers: { Vary: mergeVary("Accept-Encoding, Host") },
+      });
+    }
     if (pathname === "/missionviejo" || pathname.startsWith("/missionviejo/")) {
       const inner = pathname === "/missionviejo" ? "/" : pathname.slice("/missionviejo".length) || "/";
       const file = inner === "/" ? "/sites/missionviejo-path/index.html" : `/sites/missionviejo-path${inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`}`;

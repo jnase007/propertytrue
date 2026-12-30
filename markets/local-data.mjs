@@ -10,6 +10,7 @@ import { DANA_POINT_AREAS, DANA_POINT_CITY } from "./dana-point.mjs";
 import { SAN_CLEMENTE_AREAS, SAN_CLEMENTE_CITY } from "./san-clemente.mjs";
 import { LAKE_FOREST_AREAS, LAKE_FOREST_CITY } from "./lake-forest.mjs";
 import { TUSTIN_AREAS, TUSTIN_CITY } from "./tustin.mjs";
+import { FOUNTAIN_VALLEY_AREAS, FOUNTAIN_VALLEY_CITY } from "./fountain-valley.mjs";
 
 const ACS = "U.S. Census Bureau, ACS 2020–2024 5-year estimates, table B25064, median gross rent. Checked Dec. 30, 2026.";
 const FEMA = "https://msc.fema.gov/portal/search";
@@ -345,6 +346,33 @@ export const CITIES = {
     lat: 33.7458,
     lon: -117.8262,
   },
+  fountainvalley: {
+    name: "Fountain Valley",
+    base: "/fountainvalley",
+    rent: "$2,631",
+    rentNote: "Fountain Valley city median gross rent, U.S. Census Bureau ACS 2020–2024 5-year estimates, table B25064. Margin of error ±$134. Checked Dec. 30, 2026.",
+    schools: "Fountain Valley School District assigns TK–8 schools by home address. Huntington Beach Union High School District assigns high schools by home address. Use the district locators. A neighborhood name does not assign a school.",
+    schoolLinks: [
+      ["Fountain Valley School District boundaries", "https://www.fvsd.us/apps/pages/DistrictBoundaries"],
+      ["Huntington Beach Union High School District locator", "https://www.hbuhsd.edu/apps/pages/school-locator"],
+    ],
+    hoa: "HOA status varies by tract. Confirm dues and rules for the parcel.",
+    mello: "No neighborhood Mello-Roos range is published here. Check the parcel tax bill.",
+    flood: "Flood zone is a parcel fact. Check the address on the FEMA flood map.",
+    fire: "Fire-hazard zone is a parcel fact. Check the CAL FIRE map for the address.",
+    insurance: "Insurance cost depends on the parcel and the policy. This page does not publish a premium.",
+    adu: "Confirm current Fountain Valley ADU standards with the city before designing a unit. This page does not restate a size cap that was not rechecked on the city site for this update.",
+    sb9: "Lot-split eligibility depends on the parcel and current city and state rules.",
+    str: "Fountain Valley prohibits short-term rentals. The city page says a short-term rental is a residential rental of 30 consecutive days or less, that the city has never permitted them, and that Ordinance No. 1591 explicitly prohibits them with no exemptions. Confirm the current rules and any HOA rules with the city before renting.",
+    rulesLinks: [
+      ["Fountain Valley short-term rentals", "https://www.fountainvalley.gov/1443/Short-Term-Rentals-STRs"],
+    ],
+    commute: "This page does not publish one drive time. Open directions for the address.",
+    pipeline: "No neighborhood-wide development count is published here. Check the Fountain Valley planning docket.",
+    priceNote: "Fountain Valley figures are the labeled medians already published on each page. Not live MLS data.",
+    lat: 33.7092,
+    lon: -117.9537,
+  },
 };
 
 const NOTES = {
@@ -561,6 +589,7 @@ export function allPages() {
     ...marketPages("sanclemente", SAN_CLEMENTE_AREAS, "sanclemente-path", CITIES.sanclemente),
     ...marketPages("lakeforest", LAKE_FOREST_AREAS, "lakeforest-path", CITIES.lakeforest),
     ...marketPages("tustin", TUSTIN_AREAS, "tustin-path", CITIES.tustin),
+    ...marketPages("fountainvalley", FOUNTAIN_VALLEY_AREAS, "fountainvalley-path", CITIES.fountainvalley),
   ];
 }
 
@@ -581,6 +610,7 @@ export function cityMedian(cityKey) {
     sanclemente: SAN_CLEMENTE_CITY,
     lakeforest: LAKE_FOREST_CITY,
     tustin: TUSTIN_CITY,
+    fountainvalley: FOUNTAIN_VALLEY_CITY,
   };
   return map[cityKey] || null;
 }
