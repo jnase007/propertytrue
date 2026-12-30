@@ -261,6 +261,15 @@ function chrome(site, { title, description, canonical, active, bodyClass, schema
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="stylesheet" href="/costamesa/costamesa.css?v=cm-21" />
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XVB77V9250"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XVB77V9250');
+</script>
+<script src="/analytics.js?v=ga4-1" defer></script>
 </head>
 <body class="${bodyClass || ""}" data-site="${site.id}">
   <a class="cm-skip" href="#main">Skip to content</a>
@@ -336,6 +345,7 @@ function chrome(site, { title, description, canonical, active, bodyClass, schema
         </div>
       </div>
     </div>
+    <div class="cm-wrap" style="padding-bottom:1.2rem"><a class="footer-see-all" href="/markets">See all 34 markets</a></div>
   </footer>
   <div class="cm-mobile-cta">
     <a class="cm-cta-primary" href="/tools/home-value">Home value</a>
@@ -801,6 +811,15 @@ writeFile("sites/costamesa-path/index.html", `<!DOCTYPE html>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="stylesheet" href="/costamesa/costamesa.css?v=cm-21" />
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XVB77V9250"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XVB77V9250');
+</script>
+<script src="/analytics.js?v=ga4-1" defer></script>
 </head>
 <body data-site="re">
   <a class="cm-skip" href="#main">Skip to content</a>
@@ -886,6 +905,7 @@ writeFile("sites/costamesa-path/index.html", `<!DOCTYPE html>
         </div>
       </div>
     </div>
+    <div class="cm-wrap" style="padding-bottom:1.2rem"><a class="footer-see-all" href="/markets">See all 34 markets</a></div>
   </footer>
   <div class="cm-mobile-cta">
     <a class="cm-cta-primary" href="/costamesa/mesa-verde/tools/home-value">Home value</a>

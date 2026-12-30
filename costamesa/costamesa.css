@@ -622,6 +622,19 @@ html { scroll-padding-bottom: 7.5rem; }
   margin-top: 0;
 }
 .cm-footer a { color: #fff; }
+.cm-footer a.footer-see-all {
+  color: #fff;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+}
+.cm-footer a:focus-visible,
+.cm-nav a:focus-visible,
+.cm-btn:focus-visible,
+.cm-hoods-btn:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
 .cm-footer-grid { display: grid; gap: 1.8rem; }
 .cm-footer h2,
 .cm-footer h3 {

@@ -270,6 +270,11 @@ export default function middleware(request: Request) {
   }
 
   if (isMainSiteHost(host)) {
+    if (pathname === "/markets" || pathname === "/markets/") {
+      return rewrite(new URL("/markets.html", request.url), {
+        headers: { Vary: mergeVary("Accept-Encoding, Host") },
+      });
+    }
     if (pathname === "/costamesa") {
       return rewrite(new URL("/sites/costamesa-path/index.html", request.url), {
         headers: { Vary: mergeVary("Accept-Encoding, Host") },

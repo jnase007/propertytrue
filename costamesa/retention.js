@@ -69,8 +69,7 @@
   }
 
   document.querySelectorAll("form[data-tool], form[data-cm-form]").forEach((form) => {
-    form.addEventListener("focusin", () => track("form_start", { form: form.getAttribute("data-tool") || form.getAttribute("data-cm-form") || "form" }), { once: true });
-    form.addEventListener("submit", () => track("tool_use", { form: form.getAttribute("data-tool") || "alert" }));
+    form.addEventListener("focusin", () => track("form_start", { form: form.getAttribute("data-tool") || form.getAttribute("data-cm-form") || "form", market: document.body.getAttribute("data-site") || "" }), { once: true });
   });
 
   const marks = [25, 50, 75, 100];
