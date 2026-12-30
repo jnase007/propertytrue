@@ -1043,3 +1043,94 @@ textarea:focus-visible {
     min-width: 0;
   }
 }
+
+/* Market subnav: roomy hover boxes, aligned dropdown, shared weight */
+.cm-nav {
+  gap: 0.3rem;
+}
+.cm-nav > a:not(.cm-btn),
+.cm-hoods-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.65rem;
+  padding: 10px 18px;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: var(--navy);
+  font-family: "Space Grotesk", system-ui, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+.cm-nav > a.is-active {
+  font-weight: 600;
+}
+.cm-nav > a:not(.cm-btn):hover,
+.cm-nav > a:not(.cm-btn):focus-visible,
+.cm-nav > a:not(.cm-btn).is-active,
+.cm-nav > a:not(.cm-btn).is-active:hover,
+.cm-nav > a:not(.cm-btn).is-active:focus-visible,
+.cm-hoods-btn:hover,
+.cm-hoods-btn:focus-visible,
+.cm-hoods.is-open .cm-hoods-btn,
+.cm-hoods-btn[aria-expanded="true"] {
+  color: #fff;
+  background: #04183b;
+}
+.cm-nav a:focus-visible,
+.cm-hoods-btn:focus-visible,
+.cm-hoods-menu a:focus-visible {
+  outline: 3px solid #1d4ed8;
+  outline-offset: 2px;
+}
+.cm-nav .cm-btn {
+  min-height: 2.65rem;
+  padding: 10px 18px;
+  border-radius: 5px;
+}
+.cm-hoods-menu {
+  top: calc(100% + 4px);
+  left: 0;
+  min-width: 18rem;
+  padding: 0.4rem;
+  background: #04183b;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 5px;
+  box-shadow: 0 16px 36px rgba(4, 24, 59, 0.28);
+}
+.cm-nav .cm-hoods-menu a,
+.cm-hoods-menu a,
+.cm-hoods-menu .cm-soon {
+  display: flex;
+  justify-content: flex-start;
+  min-height: 44px;
+  padding: 0.7rem 0.85rem;
+  border-radius: 4px;
+  color: #fff;
+  background: #04183b;
+  font-size: 0.92rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+.cm-nav .cm-hoods-menu a:hover,
+.cm-nav .cm-hoods-menu a:focus-visible,
+.cm-nav .cm-hoods-menu a.is-active,
+.cm-nav .cm-hoods-menu a.is-active:hover {
+  color: #fff;
+  background: #0b2c66;
+  padding: 0.7rem 0.85rem;
+}
+.cm-hoods-menu a:hover,
+.cm-hoods-menu a:focus-visible,
+.cm-hoods-menu a.is-active {
+  color: #fff;
+  background: #0b2c66;
+  font-weight: 600;
+}

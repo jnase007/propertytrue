@@ -191,10 +191,23 @@
   cursor: pointer;
 }
 
+.admin-tab {
+  border-radius: 5px;
+  padding: 10px 18px;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+.admin-tab:hover,
+.admin-tab:focus-visible,
 .admin-tab.is-active {
-  background: var(--gold-pale);
-  border-color: var(--line-strong);
-  color: var(--gold-deep);
+  background: #04183b;
+  border-color: #04183b;
+  color: #fff;
+}
+
+.admin-tab:focus-visible {
+  outline: 3px solid #1d4ed8;
+  outline-offset: 2px;
 }
 
 .admin-panel h2 {
