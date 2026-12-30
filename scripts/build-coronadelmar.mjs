@@ -28,7 +28,7 @@ function money(value) {
   return `$${Number(value).toLocaleString("en-US")}`;
 }
 
-const LIVE_CORONA_DEL_MAR = new Set();
+const LIVE_CORONA_DEL_MAR = new Set(["flower-streets"]);
 
 function areaHref(slug) {
   return LIVE_CORONA_DEL_MAR.has(slug) ? `/coronadelmar/${slug}` : null;
