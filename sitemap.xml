@@ -46,4 +46,8 @@
   <url><loc>https://propertytrue.com/irvine/woodbridge/tools/home-value</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://propertytrue.com/irvine/woodbridge/tools/equity-report</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://propertytrue.com/irvine/woodbridge/tools/off-market</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://propertytrue.com/irvine/northwood</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://propertytrue.com/irvine/northwood/tools/home-value</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://propertytrue.com/irvine/northwood/tools/equity-report</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://propertytrue.com/irvine/northwood/tools/off-market</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
 </urlset>
