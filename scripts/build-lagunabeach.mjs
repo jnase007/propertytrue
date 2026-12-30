@@ -28,7 +28,7 @@ function money(value) {
   return `$${Number(value).toLocaleString("en-US")}`;
 }
 
-const LIVE_LAGUNA_BEACH = new Set();
+const LIVE_LAGUNA_BEACH = new Set(["north-laguna"]);
 
 function areaHref(slug) {
   return LIVE_LAGUNA_BEACH.has(slug) ? `/lagunabeach/${slug}` : null;
