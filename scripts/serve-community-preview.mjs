@@ -133,6 +133,12 @@ function mapPath(pathname) {
     const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
     return `/sites/sanjuancapistrano-path${clean}`;
   }
+  if (pathname === "/orange" || pathname.startsWith("/orange/")) {
+    const inner = pathname === "/orange" || pathname === "/orange/" ? "/" : pathname.slice("/orange".length);
+    if (inner === "/") return "/sites/orange-path/index.html";
+    const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
+    return `/sites/orange-path${clean}`;
+  }
   if (pathname === "/missionviejo" || pathname.startsWith("/missionviejo/")) {
     const inner = pathname === "/missionviejo" || pathname === "/missionviejo/" ? "/" : pathname.slice("/missionviejo".length);
     if (inner === "/") return "/sites/missionviejo-path/index.html";
