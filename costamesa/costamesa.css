@@ -91,9 +91,15 @@ button, input, select, textarea { font: inherit; }
   color: var(--navy);
   font-weight: 500;
 }
-.cm-nav a.is-active,
+.cm-nav a.is-active { color: var(--navy); font-weight: 700; }
 .cm-nav a:hover,
-.cm-nav a:focus-visible { color: var(--blue); }
+.cm-nav a:focus-visible,
+.cm-nav a.is-active:hover,
+.cm-nav a.is-active:focus-visible {
+  color: #fff;
+  background: var(--blue);
+  padding: 0.35rem 0.45rem;
+}
 .cm-nav .cm-btn,
 .cm-nav .cm-btn:hover,
 .cm-nav .cm-btn:focus-visible {
@@ -152,6 +158,13 @@ button, input, select, textarea { font: inherit; }
   font-family: "Cormorant Garamond", Georgia, serif;
   font-size: 1.7rem;
 }
+.cm-drawer a:hover,
+.cm-drawer a:focus-visible,
+.cm-hoods-mobile a:hover,
+.cm-hoods-mobile a:focus-visible {
+  color: #fff;
+  background: var(--blue);
+}
 .cm-drawer-top {
   display: flex;
   justify-content: space-between;
@@ -181,7 +194,7 @@ button, input, select, textarea { font: inherit; }
   text-transform: uppercase;
 }
 .cm-btn:hover,
-.cm-btn:focus-visible { background: var(--navy); color: #fff; }
+.cm-btn:focus-visible { background: var(--blue); border-color: var(--blue); color: #fff; }
 .cm-form .cm-btn {
   background: var(--navy);
   color: #fff;
@@ -287,9 +300,9 @@ button, input, select, textarea { font: inherit; }
 }
 .cm-hero-secondary:hover,
 .cm-hero-secondary:focus-visible {
-  background: #fff;
-  color: var(--navy);
-  border-color: #fff;
+  background: var(--blue);
+  color: #fff;
+  border-color: var(--blue);
 }
 .cm-hero-scroll-hint {
   margin-top: 1.2rem;
@@ -431,7 +444,8 @@ th {
   font-weight: 600;
 }
 td a { color: var(--navy); font-weight: 600; }
-td a:hover { color: var(--blue); }
+td a:hover,
+td a:focus-visible { color: #fff; background: var(--blue); }
 
 .cm-hood-card {
   overflow: hidden;
@@ -453,7 +467,8 @@ td a:hover { color: var(--blue); }
 .cm-hood-grid { gap: 2rem 1.6rem; }
 .cm-hood-body h3 { margin: 0; font-size: 1.8rem; }
 .cm-hood-meta { color: var(--muted); font-size: 0.9rem; }
-.cm-hood-card:hover h3 { color: var(--blue); }
+.cm-hood-card:hover h3,
+.cm-hood-card:focus-visible h3 { color: #fff; background: var(--blue); }
 
 .cm-map { display: none; }
 .cm-map-note { font-size: 0.82rem; color: var(--muted); }
@@ -512,6 +527,13 @@ td a:hover { color: var(--blue); }
   font-weight: 600;
   margin-bottom: 0.35rem;
   color: var(--navy);
+}
+html { scroll-padding-bottom: 7.5rem; }
+.cm-form input,
+.cm-form select,
+.cm-form textarea,
+.cm-form button {
+  scroll-margin-bottom: 7.5rem;
 }
 .cm-form input,
 .cm-form select,
@@ -664,7 +686,8 @@ td a:hover { color: var(--blue); }
   padding: 0.15rem 0;
   font-size: 0.95rem;
 }
-.cm-related a:hover { color: var(--blue); border-color: var(--blue); }
+.cm-related a:hover,
+.cm-related a:focus-visible { color: #fff; background: var(--blue); border-color: var(--blue); }
 
 @media (min-width: 760px) {
   .cm-listing-grid { grid-template-columns: 1fr 1fr; }
@@ -689,7 +712,7 @@ td a:hover { color: var(--blue); }
   padding: 0.4rem 0;
 }
 .cm-hoods-btn:hover,
-.cm-hoods-btn:focus-visible { color: var(--blue); }
+.cm-hoods-btn:focus-visible { color: #fff; background: var(--blue); }
 .cm-hoods-menu {
   position: absolute;
   top: calc(100% + 0.8rem);
@@ -716,7 +739,7 @@ td a:hover { color: var(--blue); }
   text-transform: none;
 }
 .cm-hoods-menu a:hover,
-.cm-hoods-menu a:focus-visible { color: var(--blue); background: #f4f7fb; }
+.cm-hoods-menu a:focus-visible { color: #fff; background: var(--blue); }
 .cm-hoods-menu a.is-active,
 .cm-hoods-menu .cm-soon.is-active,
 .cm-hoods-mobile .cm-soon.is-active {
@@ -847,7 +870,7 @@ td a:hover { color: var(--blue); }
   color: #fff;
 }
 .cm-contact-card a:hover,
-.cm-contact-card a:focus-visible { color: #fff; text-decoration: underline; }
+.cm-contact-card a:focus-visible { color: #fff; background: var(--blue); text-decoration: none; }
 .cm-mobile-cta {
   display: none;
 }
@@ -886,7 +909,7 @@ td a:hover { color: var(--blue); }
   .cm-mobile-cta .cm-cta-primary:hover,
   .cm-mobile-cta .cm-cta-primary:focus-visible { background: var(--blue); color: #fff; }
   .cm-mobile-cta .cm-cta-secondary:hover,
-  .cm-mobile-cta .cm-cta-secondary:focus-visible { background: var(--navy); color: #fff; }
+  .cm-mobile-cta .cm-cta-secondary:focus-visible { background: var(--blue); border-color: var(--blue); color: #fff; }
   body { padding-bottom: 6.4rem; }
   .cm-contact-card { margin-top: 0.6rem; }
 }
