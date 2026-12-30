@@ -6,6 +6,7 @@ const ROOT = new URL("..", import.meta.url).pathname;
 const FOOTER = readFileSync(join(ROOT, "includes/site-footer.html"), "utf8").trim();
 
 const NAV = `<nav class="nav-desktop">
+        <a href="/">Home</a>
         <div class="nav-group">
           <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="navInvestors">For Investors</button>
           <div id="navInvestors" class="nav-group-menu">
@@ -33,6 +34,7 @@ const NAV = `<nav class="nav-desktop">
 const MOBILE = `<div id="mobileMenu" class="mobile-menu">
       <div class="container mobile-cats">
         <div class="mobile-menu-kicker">Navigate</div>
+        <a href="/">Home</a>
         <div class="nav-group">
           <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="mobileInvestors">For Investors</button>
           <div id="mobileInvestors" class="nav-group-menu">
@@ -54,8 +56,7 @@ const MOBILE = `<div id="mobileMenu" class="mobile-menu">
           </div>
         </div>
         <a href="/about.html">About</a>
-        <a href="/access.html">Contact Us</a>
-        <a href="/">Home</a>
+        <a class="mobile-nav-contact" href="/access.html">Contact Us</a>
       </div>
     </div>
         <div class="nav-group">
@@ -68,8 +69,7 @@ const MOBILE = `<div id="mobileMenu" class="mobile-menu">
           </div>
         </div>
         <a href="/about.html">About</a>
-        <a href="/access.html">Contact Us</a>
-        <a href="/">Home</a>
+        <a class="mobile-nav-contact" href="/access.html">Contact Us</a>
       </div>
     </div>`;
 
@@ -204,9 +204,9 @@ for (const file of walk(ROOT)) {
   }
   text = text
     .replace(/\/footer\.css\?v=ft-3/g, "/footer.css?v=ft-4")
-    .replace(/\/styles\.css\?v=[^"']+/g, "/styles.css?v=audience-3")
+    .replace(/\/styles\.css\?v=[^"']+/g, "/styles.css?v=nav-space-1")
     .replace(/\/site\.js\?v=[^"']+/g, "/site.js?v=audience-2")
-    .replace(/\/costamesa\/costamesa\.css\?v=[^"']+/g, "/costamesa/costamesa.css?v=cm-28");
+    .replace(/\/costamesa\/costamesa\.css\?v=[^"']+/g, "/costamesa/costamesa.css?v=cm-29");
   if (text !== before) {
     writeFileSync(file, text);
     changed += 1;

@@ -167,22 +167,30 @@ button, input, select, textarea { font: inherit; }
   z-index: 50;
   background: #fff;
   color: var(--navy);
-  padding: 1.6rem 1.4rem 2rem;
+  padding: 1.25rem 1.1rem calc(6.5rem + env(safe-area-inset-bottom));
+  overflow: auto;
 }
 .cm-drawer.open { display: block; }
 .cm-drawer a {
-  display: block;
-  padding: 0.95rem 0;
-  border-bottom: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 15px 22px;
+  border-bottom: 0;
+  border-radius: 10px;
+  box-shadow: inset 0 -1px 0 rgba(4, 24, 59, 0.1);
   font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: 1.7rem;
+  font-size: 1.55rem;
+  line-height: 1.25;
 }
 .cm-drawer a:hover,
 .cm-drawer a:focus-visible,
+.cm-drawer a.is-active,
 .cm-hoods-mobile a:hover,
 .cm-hoods-mobile a:focus-visible {
   color: #fff;
-  background: var(--blue);
+  background: #04183b;
+  padding: 15px 22px;
 }
 .cm-drawer-top {
   display: flex;
@@ -804,18 +812,39 @@ textarea:focus-visible {
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
-.cm-hoods-mobile { margin: 0.4rem 0 0.8rem; }
+.cm-hoods-mobile { margin: 0.85rem 0 0.35rem; }
 .cm-hoods-mobile summary {
   cursor: pointer;
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: 1.7rem;
-  padding: 0.7rem 0;
-  border-bottom: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  min-height: 48px;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 15px 22px;
+  border-bottom: 0;
+  border-radius: 10px;
+  box-shadow: inset 0 -1px 0 rgba(4, 24, 59, 0.1);
+}
+.cm-hoods-mobile summary:hover,
+.cm-hoods-mobile summary:focus-visible {
+  color: #fff;
+  background: #04183b;
 }
 .cm-hoods-mobile .cm-hoods-menu {
   position: static;
   border: 0;
-  padding: 0.2rem 0 0.6rem;
+  margin: 0.3rem 0 0.2rem 0.85rem;
+  padding: 0.15rem 0 0.15rem 0.7rem;
+  border-left: 1px solid rgba(4, 24, 59, 0.14);
+}
+.cm-hoods-mobile .cm-hoods-menu a,
+.cm-hoods-mobile .cm-soon {
+  min-height: 48px;
+  padding: 15px 22px;
+  border-radius: 10px;
 }
 .cm-toc {
   margin: 0 0 2rem;
