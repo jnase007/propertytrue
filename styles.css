@@ -2732,7 +2732,7 @@ body.is-scrolled .site-header {
   color: rgba(15, 17, 20, 0.92);
 }
 
-/* Offering bar = live signal ribbon */
+/* Former announcement bar styles retained unused */
 .latest-offering-bar {
   background:
     linear-gradient(90deg, rgba(47,111,237,0.14), transparent 28%),
@@ -3352,7 +3352,7 @@ body {
     linear-gradient(180deg, #f4f7fb 0%, #e9eef6 100%);
 }
 
-/* ── Offering bar — thin live ticker ── */
+/* ── Former announcement bar — thin live ticker ── */
 .latest-offering-bar {
   background: linear-gradient(90deg, #05070c 0%, #0c1422 45%, #0a101c 100%);
   border-bottom: 1px solid rgba(126,176,255,0.12);
@@ -4336,6 +4336,12 @@ main { z-index: 0 !important; }
   .footer-bottom { flex-direction: column; align-items: flex-start; }
   .footer-eho { align-self: flex-end; }
 }
+.footer-disclosures {
+  display: grid;
+  gap: 0.55rem;
+  max-width: 58rem;
+}
+.footer-disclosures a { color: #c5cddc; text-decoration: underline; }
 .site-footer .legal-copy {
   color: #8b95a7;
   font-size: 0.8rem;

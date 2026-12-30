@@ -1,5 +1,3 @@
-[Latest Offering TrueStorage Menifee — Self-Storage Co-Invest · Menifee / Inland Empire View property](https://propertytrue.com/truestorage-menifee.html)
-
 [Property True](https://propertytrue.com/)
 
 [Home](https://propertytrue.com/)
@@ -10,7 +8,9 @@
 
 [About](https://propertytrue.com/about.html)
 
-[Latest Offering](https://propertytrue.com/truestorage-menifee.html)
+[Local Markets](https://propertytrue.com/costamesa)
+
+[TrueStorage](https://propertytrue.com/truestorage-menifee.html)
 
 [Contact Us](https://propertytrue.com/access.html)
 
@@ -46,13 +46,13 @@ Enter the room
 
 Whether you invest, operate, or want the principal behind the brand — pick a lane and go deeper.
 
-01 · Live
+01 · Planning
 
 ### TrueStorage Menifee
 
-First self-storage co-invest chapter: land + ~10,000 sq ft ground-up — named concept, design language, private process.
+Named self-storage concept for Menifee / Inland Empire: design language, market context, and a planning-stage overview.
 
-Open the deal room →
+View the concept →
 
 [TrueStorage Menifee](https://propertytrue.com/truestorage-menifee.html)
 
@@ -102,7 +102,7 @@ Principal
 
 ### Justin Nassie
 
-Active commercial real estate investor since 2007 — including office properties he owns. Helped raise capital across ~$100M in deals for ~15 U.S. syndicators over the past six years, with partnered outcomes historically spanning an approximate 8–30% IRR range (deal-dependent; not a guarantee). Sperry Van Ness portfolio marketing (~$100M), private equity finance background, and founder of Brandastic.
+Active commercial real estate investor since 2007, including office properties he owns. His background includes institutional real estate marketing, private equity finance, and founding Brandastic. Named partnership marks are listed on the track record page with precise role language. Public pages do not publish investment results.
 
 [About Justin](https://propertytrue.com/about.html)
 
@@ -226,11 +226,11 @@ Capital Raise · Partner
 
 [https://propertytrue.com/track-record.html](https://propertytrue.com/track-record.html)
 
-Active Plan · Co-Invest
+Planning · TrueStorage
 
 ## TrueStorage Menifee — land + ~10,000 sq ft.
 
-Named first chapter of TrueStorage: principal land posture, elevated modern-industrial design, and co-invest partnership design for Menifee / Inland Empire. Public details stay high-level. Full economics stay private.
+Named first chapter of TrueStorage: a planning-stage self-storage concept for Menifee / Inland Empire, with elevated modern-industrial design. Public details stay educational and high-level.
 
 Project
 
@@ -244,17 +244,15 @@ Strategy
 
 Land · Ground-Up
 
-Role
+Status
 
-Principal · Co-Invest
+Planning
 
-[Enter Deal Room](https://propertytrue.com/truestorage-menifee.html)
-
-[Pitch Deck](https://propertytrue.com/truestorage-menifee-deck.html)
+[View the concept](https://propertytrue.com/truestorage-menifee.html)
 
 [Read Thesis](https://propertytrue.com/thesis.html)
 
-Planning overview only. Not an offer of securities. No public returns, equity targets, or invest button.
+Planning overview only. Educational information. Not an offer or solicitation of securities.
 
 TrueStorage Menifee self-storage concept exterior
 
@@ -264,7 +262,7 @@ TrueStorage
 
 ### TrueStorage Menifee
 
-Design language, development path, and co-invest framing for a compact Inland Empire storage asset.
+Design language and development path for a compact Inland Empire storage concept.
 
 Open full plan →
 
@@ -300,11 +298,7 @@ Private real estate capital for operators and investors. Direct relationships.
 
 #### TrueStorage
 
-[Menifee Offering](https://propertytrue.com/truestorage-menifee.html)
-
-[Investor Deck](https://propertytrue.com/truestorage-menifee-deck.html)
-
-[Returns Calculator](https://propertytrue.com/truestorage-returns-calculator.html)
+[Menifee Concept](https://propertytrue.com/truestorage-menifee.html)
 
 [Storage Plan](https://propertytrue.com/menifee-storage-plan.html)
 
@@ -314,19 +308,45 @@ Private real estate capital for operators and investors. Direct relationships.
 
 [Menifee Concept](https://propertytrue.com/truehold-menifee.html)
 
-[Concept Deck](https://propertytrue.com/truehold-menifee-deck.html)
-
-[Returns Calculator](https://propertytrue.com/truehold-returns-calculator.html)
-
 #### Operator
 
 [Contact](https://propertytrue.com/access.html)
 
 [Privacy](https://propertytrue.com/privacy.html)
 
-**©  Property True.** General information only. Not an offer to sell securities. Private placements, if any, are made only through confidential documents to qualified investors. Real estate involves risk, including loss of principal. Not investment, legal, or tax advice.
+[Terms of Use](https://propertytrue.com/terms.html)
 
-· [Privacy](https://propertytrue.com/privacy.html) · [Do Not Sell or Share My Personal Information](https://propertytrue.com/privacy.html#do-not-sell) · [Accessibility](https://propertytrue.com/accessibility.html)
+[Disclosures](https://propertytrue.com/disclosures.html)
+
+#### Local Markets
+
+[Costa Mesa](https://propertytrue.com/costamesa)
+
+[Irvine](https://propertytrue.com/irvine)
+
+[Newport Beach](https://propertytrue.com/newportbeach)
+
+[Laguna Niguel](https://propertytrue.com/lagunaniguel)
+
+[Laguna Niguel](https://propertytrue.com/lagunaniguel)
+
+#### Homeowner Tools
+
+[Home Value Estimate](https://propertytrue.com/costamesa/mesa-verde/tools/home-value)
+
+[Monthly Equity Report](https://propertytrue.com/costamesa/mesa-verde/tools/equity-report)
+
+[Off-Market Buyers](https://propertytrue.com/costamesa/mesa-verde/tools/off-market)
+
+**©  Property True.** Operated by [LEGAL ENTITY NAME — TO CONFIRM]. Business address: [BUSINESS ADDRESS — TO CONFIRM].
+
+**No offer or solicitation.** This website is general information only. Nothing on this site is an offer to sell, or a solicitation of an offer to buy, any security or investment. There are no public offerings on this site. Any future private placement, if one is made, would be made only through confidential documents in a direct relationship, and only as permitted by applicable law.
+
+**Forward-looking statements.** Descriptions of plans, markets, concepts, or possible projects are forward-looking. They may not occur. Markets, costs, timing, and outcomes can differ from any discussion on this site.
+
+**No investment advice.** Nothing on this site is investment, legal, tax, or accounting advice. Real estate involves risk, including loss of principal. Read the [Disclosures](https://propertytrue.com/disclosures.html) and the draft [Terms of Use](https://propertytrue.com/terms.html).
+
+· [Privacy](https://propertytrue.com/privacy.html) · [Terms of Use](https://propertytrue.com/terms.html) · [Disclosures](https://propertytrue.com/disclosures.html) · [Do Not Sell or Share My Personal Information](https://propertytrue.com/privacy.html#do-not-sell) · [Accessibility](https://propertytrue.com/accessibility.html)
 
 [Equal Housing Opportunity](https://propertytrue.com/privacy.html)
 
@@ -348,13 +368,25 @@ Brand
 
 [Partners](https://propertytrue.com/partners.html)
 
+Local Markets
+
+[Costa Mesa](https://propertytrue.com/costamesa)
+
+[Irvine](https://propertytrue.com/irvine)
+
+[Newport Beach](https://propertytrue.com/newportbeach)
+
+Homeowner Tools
+
+[Home Value Estimate](https://propertytrue.com/costamesa/mesa-verde/tools/home-value)
+
+[Monthly Equity Report](https://propertytrue.com/costamesa/mesa-verde/tools/equity-report)
+
+[Off-Market Buyers](https://propertytrue.com/costamesa/mesa-verde/tools/off-market)
+
 TrueStorage
 
-[Menifee Offering](https://propertytrue.com/truestorage-menifee.html)
-
-[Investor Deck](https://propertytrue.com/truestorage-menifee-deck.html)
-
-[Returns Calculator](https://propertytrue.com/truestorage-returns-calculator.html)
+[Menifee Concept](https://propertytrue.com/truestorage-menifee.html)
 
 [Storage Plan](https://propertytrue.com/menifee-storage-plan.html)
 
@@ -364,14 +396,14 @@ TrueHold
 
 [Menifee Concept](https://propertytrue.com/truehold-menifee.html)
 
-[Concept Deck](https://propertytrue.com/truehold-menifee-deck.html)
-
-[Returns Calculator](https://propertytrue.com/truehold-returns-calculator.html)
-
 Operator
 
 [Contact Us](https://propertytrue.com/access.html)
 
 [Privacy](https://propertytrue.com/privacy.html)
+
+[Terms of Use](https://propertytrue.com/terms.html)
+
+[Disclosures](https://propertytrue.com/disclosures.html)
 
 Canonical URL: https://propertytrue.com/

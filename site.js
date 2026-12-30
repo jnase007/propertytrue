@@ -298,49 +298,11 @@
     });
   }
 
-  // Access form UX
-  const form = document.getElementById("accessForm");
-  if (!form) return;
-
-  const success = document.getElementById("formSuccess");
-  const errorEl = document.getElementById("formError");
-  const submitBtn = document.getElementById("submitBtn");
-  const successPanel = document.getElementById("formSuccessPanel");
-
-  form.addEventListener("submit", async (e) => {
-    e.preventDefault();
-    if (success) success.classList.add("hidden");
-    if (errorEl) errorEl.classList.add("hidden");
-    if (successPanel) successPanel.classList.add("hidden");
-    if (submitBtn) {
-      submitBtn.disabled = true;
-      submitBtn.textContent = "Sending…";
-    }
-    try {
-      const res = await fetch(form.action, {
-        method: "POST",
-        body: new FormData(form),
-        headers: { Accept: "application/json" },
-      });
-      if (!res.ok) throw new Error("bad status");
-      const data = await res.json();
-      const accepted = data && (data.success === true || data.success === "true");
-      if (!accepted) throw new Error((data && data.message) || "not accepted");
-      if (successPanel) {
-        successPanel.classList.remove("hidden");
-        form.classList.add("hidden");
-        successPanel.scrollIntoView({ behavior: "smooth", block: "center" });
-      } else if (success) {
-        success.classList.remove("hidden");
-      }
-      form.reset();
-    } catch (err) {
-      if (errorEl) errorEl.classList.remove("hidden");
-    } finally {
-      if (submitBtn) {
-        submitBtn.disabled = false;
-        submitBtn.textContent = "Submit Request";
-      }
-    }
+  // Conversation forms post to FormSubmit with captcha enabled (native submit).
+  document.querySelectorAll("form[data-conversation-form]").forEach((form) => {
+    const next = form.querySelector("#formNext");
+    if (next) next.value = location.origin + "/thanks.html";
+    const pageField = form.querySelector("#formPage");
+    if (pageField) pageField.value = location.pathname || pageField.value;
   });
 })();

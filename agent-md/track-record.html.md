@@ -1,5 +1,3 @@
-[Latest Offering TrueStorage Menifee — Self-Storage Co-Invest · Menifee / Inland Empire View property](https://propertytrue.com/truestorage-menifee.html)
-
 [Property True](https://propertytrue.com/)
 
 [Home](https://propertytrue.com/)
@@ -10,7 +8,9 @@
 
 [About](https://propertytrue.com/about.html)
 
-[Latest Offering](https://propertytrue.com/truestorage-menifee.html)
+[Local Markets](https://propertytrue.com/costamesa)
+
+[TrueStorage](https://propertytrue.com/truestorage-menifee.html)
 
 [Contact Us](https://propertytrue.com/access.html)
 
@@ -20,7 +20,7 @@ Track Record
 
 These marks reflect capital raised and partnership alongside operator-sponsors, plus select principal closed assets. Public details stay high-level by design.
 
-Public track record stays partner-safe on purpose. IRR, equity size, coupons, min investment, and pro forma returns are shared only in private conversation or confidential materials — not on this website.
+Public track record stays high-level on purpose. Property names and roles are listed. Investment results, equity size, and minimums are not published on this website.
 
 Westminster Square townhouse community exterior in Westminster, Orange County
 
@@ -92,7 +92,7 @@ Status
 
 Closed Mark
 
-Project cost, equity size, IRR, MOIC, and investor terms stay private by design.
+Project cost, equity size, and investment terms stay unpublished by design.
 
 Hyland Plaza office building exterior at 3525 Hyland Ave, Costa Mesa
 
@@ -160,7 +160,7 @@ Status
 
 Active
 
-Hold thesis, deal-room materials, and projected returns are deal-specific and shared privately — not published as a public offering on this site.
+Hold thesis and any project materials stay private. This site does not publish investment results.
 
 TrueStorage Menifee self-storage concept exterior
 
@@ -170,7 +170,7 @@ Property True · TrueStorage
 
 ### TrueStorage Menifee
 
-Principal co-invest self-storage mark — land + approximately 10,000 sq ft ground-up in Menifee / Inland Empire. First TrueStorage chapter: elevated modern-industrial design, operator-aware partnership posture, private process.
+Planning-stage self-storage concept — land + approximately 10,000 sq ft ground-up in Menifee / Inland Empire. First TrueStorage chapter: elevated modern-industrial design.
 
 Market
 
@@ -186,7 +186,7 @@ Land · Ground-Up
 
 Public Role
 
-Principal · Co-Invest
+Principal · Planning
 
 Brand
 
@@ -222,11 +222,7 @@ Private real estate capital for operators and investors. Direct relationships.
 
 #### TrueStorage
 
-[Menifee Offering](https://propertytrue.com/truestorage-menifee.html)
-
-[Investor Deck](https://propertytrue.com/truestorage-menifee-deck.html)
-
-[Returns Calculator](https://propertytrue.com/truestorage-returns-calculator.html)
+[Menifee Concept](https://propertytrue.com/truestorage-menifee.html)
 
 [Storage Plan](https://propertytrue.com/menifee-storage-plan.html)
 
@@ -236,19 +232,45 @@ Private real estate capital for operators and investors. Direct relationships.
 
 [Menifee Concept](https://propertytrue.com/truehold-menifee.html)
 
-[Concept Deck](https://propertytrue.com/truehold-menifee-deck.html)
-
-[Returns Calculator](https://propertytrue.com/truehold-returns-calculator.html)
-
 #### Operator
 
 [Contact](https://propertytrue.com/access.html)
 
 [Privacy](https://propertytrue.com/privacy.html)
 
-**©  Property True.** General information only. Not an offer to sell securities. Private placements, if any, are made only through confidential documents to qualified investors. Real estate involves risk, including loss of principal. Not investment, legal, or tax advice.
+[Terms of Use](https://propertytrue.com/terms.html)
 
-· [Privacy](https://propertytrue.com/privacy.html) · [Do Not Sell or Share My Personal Information](https://propertytrue.com/privacy.html#do-not-sell) · [Accessibility](https://propertytrue.com/accessibility.html)
+[Disclosures](https://propertytrue.com/disclosures.html)
+
+#### Local Markets
+
+[Costa Mesa](https://propertytrue.com/costamesa)
+
+[Irvine](https://propertytrue.com/irvine)
+
+[Newport Beach](https://propertytrue.com/newportbeach)
+
+[Laguna Niguel](https://propertytrue.com/lagunaniguel)
+
+[Laguna Niguel](https://propertytrue.com/lagunaniguel)
+
+#### Homeowner Tools
+
+[Home Value Estimate](https://propertytrue.com/costamesa/mesa-verde/tools/home-value)
+
+[Monthly Equity Report](https://propertytrue.com/costamesa/mesa-verde/tools/equity-report)
+
+[Off-Market Buyers](https://propertytrue.com/costamesa/mesa-verde/tools/off-market)
+
+**©  Property True.** Operated by [LEGAL ENTITY NAME — TO CONFIRM]. Business address: [BUSINESS ADDRESS — TO CONFIRM].
+
+**No offer or solicitation.** This website is general information only. Nothing on this site is an offer to sell, or a solicitation of an offer to buy, any security or investment. There are no public offerings on this site. Any future private placement, if one is made, would be made only through confidential documents in a direct relationship, and only as permitted by applicable law.
+
+**Forward-looking statements.** Descriptions of plans, markets, concepts, or possible projects are forward-looking. They may not occur. Markets, costs, timing, and outcomes can differ from any discussion on this site.
+
+**No investment advice.** Nothing on this site is investment, legal, tax, or accounting advice. Real estate involves risk, including loss of principal. Read the [Disclosures](https://propertytrue.com/disclosures.html) and the draft [Terms of Use](https://propertytrue.com/terms.html).
+
+· [Privacy](https://propertytrue.com/privacy.html) · [Terms of Use](https://propertytrue.com/terms.html) · [Disclosures](https://propertytrue.com/disclosures.html) · [Do Not Sell or Share My Personal Information](https://propertytrue.com/privacy.html#do-not-sell) · [Accessibility](https://propertytrue.com/accessibility.html)
 
 [Equal Housing Opportunity](https://propertytrue.com/privacy.html)
 
@@ -270,13 +292,25 @@ Brand
 
 [Partners](https://propertytrue.com/partners.html)
 
+Local Markets
+
+[Costa Mesa](https://propertytrue.com/costamesa)
+
+[Irvine](https://propertytrue.com/irvine)
+
+[Newport Beach](https://propertytrue.com/newportbeach)
+
+Homeowner Tools
+
+[Home Value Estimate](https://propertytrue.com/costamesa/mesa-verde/tools/home-value)
+
+[Monthly Equity Report](https://propertytrue.com/costamesa/mesa-verde/tools/equity-report)
+
+[Off-Market Buyers](https://propertytrue.com/costamesa/mesa-verde/tools/off-market)
+
 TrueStorage
 
-[Menifee Offering](https://propertytrue.com/truestorage-menifee.html)
-
-[Investor Deck](https://propertytrue.com/truestorage-menifee-deck.html)
-
-[Returns Calculator](https://propertytrue.com/truestorage-returns-calculator.html)
+[Menifee Concept](https://propertytrue.com/truestorage-menifee.html)
 
 [Storage Plan](https://propertytrue.com/menifee-storage-plan.html)
 
@@ -286,14 +320,14 @@ TrueHold
 
 [Menifee Concept](https://propertytrue.com/truehold-menifee.html)
 
-[Concept Deck](https://propertytrue.com/truehold-menifee-deck.html)
-
-[Returns Calculator](https://propertytrue.com/truehold-returns-calculator.html)
-
 Operator
 
 [Contact Us](https://propertytrue.com/access.html)
 
 [Privacy](https://propertytrue.com/privacy.html)
+
+[Terms of Use](https://propertytrue.com/terms.html)
+
+[Disclosures](https://propertytrue.com/disclosures.html)
 
 Canonical URL: https://propertytrue.com/track-record.html

@@ -8,7 +8,15 @@
     { "source": "/deals/", "destination": "/", "permanent": true },
     { "source": "/deals.html", "destination": "/", "permanent": true },
     { "source": "/deals/:path*", "destination": "/", "permanent": true },
-    { "source": "/deals/:path*/", "destination": "/", "permanent": true }
+    { "source": "/deals/:path*/", "destination": "/", "permanent": true },
+    { "source": "/truestorage-returns-calculator.html", "destination": "/truestorage-menifee.html", "permanent": true },
+    { "source": "/truestorage-returns-calculator", "destination": "/truestorage-menifee.html", "permanent": true },
+    { "source": "/truehold-returns-calculator.html", "destination": "/truestorage-menifee.html", "permanent": true },
+    { "source": "/trustorage-returns-calculator.html", "destination": "/truestorage-menifee.html", "permanent": true },
+    { "source": "/truestorage-menifee-deck.html", "destination": "/truestorage-menifee.html", "permanent": true },
+    { "source": "/truestorage-menifee-deck", "destination": "/truestorage-menifee.html", "permanent": true },
+    { "source": "/truehold-menifee-deck.html", "destination": "/truestorage-menifee.html", "permanent": true },
+    { "source": "/trustorage-menifee-deck.html", "destination": "/truestorage-menifee.html", "permanent": true }
   ],
   "headers": [
     {
