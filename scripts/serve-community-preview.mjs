@@ -40,7 +40,9 @@ function mapPath(pathname) {
   if (
     pathname.startsWith("/costamesa/assets/") ||
     pathname === "/costamesa/costamesa.css" ||
-    pathname === "/costamesa/costamesa.js"
+    pathname === "/costamesa/costamesa.js" ||
+    pathname === "/costamesa/retention.css" ||
+    pathname === "/costamesa/retention.js"
   ) {
     return pathname;
   }
