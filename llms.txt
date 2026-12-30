@@ -39,6 +39,7 @@ Public pages are listed at https://propertytrue.com/sitemap.xml. Public pages ar
 - [Irvine](https://propertytrue.com/irvine): Irvine overview, labeled Redfin village sale prices for the three months ending November 2026, and Irvine lead tools.
 - [Northwood](https://propertytrue.com/irvine/northwood): Northwood village guide with labeled Redfin sale prices and Northwood lead tools.
 - [Turtle Rock](https://propertytrue.com/irvine/turtle-rock): Turtle Rock village guide with labeled Redfin sale prices and Turtle Rock lead tools.
+- [University Park](https://propertytrue.com/irvine/university-park): University Park village guide with labeled Redfin sale prices and University Park lead tools.
 - [Woodbridge](https://propertytrue.com/irvine/woodbridge): Woodbridge village guide with labeled Redfin sale prices and Woodbridge lead tools.
 - [Mesa Verde](https://propertytrue.com/costamesa/mesa-verde): Living in Mesa Verde, Costa Mesa, including homes, schools, micro-pockets, and sourced buyer and seller questions. Canonical neighborhood host, once connected: https://mesaverde.propertytrue.com/.
 - [Eastside Costa Mesa](https://propertytrue.com/costamesa/eastside): Living in Eastside Costa Mesa, including 17th Street, Back Bay, schools, and sourced buyer and seller questions.
