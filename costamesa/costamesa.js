@@ -52,9 +52,21 @@
       window.clearTimeout(closeTimer);
       setOpen(true);
     };
+    let hoodsScrolling = false;
+    let hoodsScrollTimer = 0;
+    window.addEventListener("scroll", () => {
+      hoodsScrolling = true;
+      window.clearTimeout(hoodsScrollTimer);
+      hoodsScrollTimer = window.setTimeout(() => {
+        hoodsScrolling = false;
+      }, 320);
+    }, { passive: true });
     const closeMenuSoon = () => {
+      if (pinned || hoodsScrolling) return;
       window.clearTimeout(closeTimer);
-      closeTimer = window.setTimeout(() => setOpen(false), 180);
+      closeTimer = window.setTimeout(() => {
+        if (!pinned && !hoods.matches(":hover") && !hoods.contains(document.activeElement)) setOpen(false);
+      }, 280);
     };
     const hoverOk = window.matchMedia && window.matchMedia("(hover: hover) and (pointer: fine)").matches;
     let pinned = false;

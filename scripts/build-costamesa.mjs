@@ -260,7 +260,7 @@ function chrome(site, { title, description, canonical, active, bodyClass, schema
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
-  <link rel="stylesheet" href="/costamesa/costamesa.css?v=cm-29" />
+  <link rel="stylesheet" href="/costamesa/costamesa.css?v=cm-30" />
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-XVB77V9250"></script>
 <script>
@@ -378,7 +378,7 @@ function chrome(site, { title, description, canonical, active, bodyClass, schema
     <a class="cm-cta-primary" href="/tools/home-value">Home value</a>
     <a class="cm-cta-secondary" href="/tools/listing-alerts">Listing alerts</a>
   </div>
-  <script src="/costamesa/costamesa.js?v=cm-27"></script>
+  <script src="/costamesa/costamesa.js?v=cm-30"></script>
 </body>
 </html>`;
 }
@@ -837,7 +837,7 @@ writeFile("sites/costamesa-path/index.html", `<!DOCTYPE html>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
-  <link rel="stylesheet" href="/costamesa/costamesa.css?v=cm-29" />
+  <link rel="stylesheet" href="/costamesa/costamesa.css?v=cm-30" />
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-XVB77V9250"></script>
 <script>
@@ -943,7 +943,7 @@ writeFile("sites/costamesa-path/index.html", `<!DOCTYPE html>
     <a class="cm-cta-primary" href="/costamesa/mesa-verde/tools/home-value">Home value</a>
     <a class="cm-cta-secondary" href="#alerts">Listing alerts</a>
   </div>
-  <script src="/costamesa/costamesa.js?v=cm-27"></script>
+  <script src="/costamesa/costamesa.js?v=cm-30"></script>
 </body>
 </html>
 `);

@@ -16,39 +16,78 @@
   const path = (location.pathname.replace(/\/$/, "") || "/").toLowerCase();
   const page =
     path.endsWith(".html") ? path.split("/").pop() : path === "/" ? "index.html" : path;
+  const desktopNav = () => window.matchMedia("(min-width: 1024px)").matches;
+  const closeNavGroup = (group) => {
+    group.classList.remove("is-open", "is-pinned");
+    const button = group.querySelector(".nav-group-btn");
+    if (button) button.setAttribute("aria-expanded", "false");
+    window.clearTimeout(group._closeTimer);
+  };
+  const openNavGroup = (group) => {
+    document.querySelectorAll(".nav-group.is-open").forEach((other) => {
+      if (other !== group) closeNavGroup(other);
+    });
+    window.clearTimeout(group._closeTimer);
+    group.classList.add("is-open");
+    const button = group.querySelector(".nav-group-btn");
+    if (button) button.setAttribute("aria-expanded", "true");
+  };
+  let navScrolling = false;
+  let navScrollTimer = 0;
+  window.addEventListener("scroll", () => {
+    navScrolling = true;
+    window.clearTimeout(navScrollTimer);
+    navScrollTimer = window.setTimeout(() => {
+      navScrolling = false;
+    }, 320);
+  }, { passive: true });
+
   document.querySelectorAll(".nav-group").forEach((group) => {
     const button = group.querySelector(".nav-group-btn");
     if (!button) return;
-    const setOpen = (open) => {
-      group.classList.toggle("is-open", open);
-      button.setAttribute("aria-expanded", open ? "true" : "false");
+    const scheduleClose = () => {
+      if (group.classList.contains("is-pinned") || navScrolling) return;
+      window.clearTimeout(group._closeTimer);
+      group._closeTimer = window.setTimeout(() => {
+        if (!group.classList.contains("is-pinned") && !group.matches(":hover") && !group.contains(document.activeElement)) {
+          closeNavGroup(group);
+        }
+      }, 280);
     };
     button.addEventListener("click", (event) => {
       event.preventDefault();
-      const open = !group.classList.contains("is-open");
-      document.querySelectorAll(".nav-group.is-open").forEach((other) => {
-        if (other !== group) {
-          other.classList.remove("is-open");
-          const otherBtn = other.querySelector(".nav-group-btn");
-          if (otherBtn) otherBtn.setAttribute("aria-expanded", "false");
-        }
-      });
-      setOpen(open);
+      event.stopPropagation();
+      const open = group.classList.contains("is-open");
+      const pinned = group.classList.contains("is-pinned");
+      if (!open) {
+        openNavGroup(group);
+        group.classList.add("is-pinned");
+        return;
+      }
+      if (desktopNav() && !pinned) {
+        group.classList.add("is-pinned");
+        return;
+      }
+      closeNavGroup(group);
     });
     group.addEventListener("mouseenter", () => {
-      if (window.matchMedia("(min-width: 1024px)").matches) setOpen(true);
+      if (desktopNav()) openNavGroup(group);
     });
     group.addEventListener("mouseleave", () => {
-      if (window.matchMedia("(min-width: 1024px)").matches) setOpen(false);
+      if (desktopNav()) scheduleClose();
     });
+    group.addEventListener("focusin", () => openNavGroup(group));
+    group.addEventListener("focusout", (event) => {
+      if (!group.contains(event.relatedTarget)) scheduleClose();
+    });
+  });
+  document.addEventListener("click", (event) => {
+    if (event.target.closest(".nav-group")) return;
+    document.querySelectorAll(".nav-group.is-open").forEach((group) => closeNavGroup(group));
   });
   document.addEventListener("keydown", (event) => {
     if (event.key !== "Escape") return;
-    document.querySelectorAll(".nav-group.is-open").forEach((group) => {
-      group.classList.remove("is-open");
-      const button = group.querySelector(".nav-group-btn");
-      if (button) button.setAttribute("aria-expanded", "false");
-    });
+    document.querySelectorAll(".nav-group.is-open").forEach((group) => closeNavGroup(group));
   });
 
   document.querySelectorAll(".nav-desktop a, .mobile-menu a").forEach((a) => {

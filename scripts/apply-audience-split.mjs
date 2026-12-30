@@ -204,9 +204,9 @@ for (const file of walk(ROOT)) {
   }
   text = text
     .replace(/\/footer\.css\?v=ft-3/g, "/footer.css?v=ft-4")
-    .replace(/\/styles\.css\?v=[^"']+/g, "/styles.css?v=nav-space-1")
-    .replace(/\/site\.js\?v=[^"']+/g, "/site.js?v=audience-2")
-    .replace(/\/costamesa\/costamesa\.css\?v=[^"']+/g, "/costamesa/costamesa.css?v=cm-29");
+    .replace(/\/styles\.css\?v=[^"']+/g, "/styles.css?v=nav-hover-1")
+    .replace(/\/site\.js\?v=[^"']+/g, "/site.js?v=nav-hover-1")
+    .replace(/\/costamesa\/costamesa\.css\?v=[^"']+/g, "/costamesa/costamesa.css?v=cm-30");
   if (text !== before) {
     writeFileSync(file, text);
     changed += 1;
