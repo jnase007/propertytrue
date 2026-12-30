@@ -36,6 +36,7 @@ Public pages are listed at https://propertytrue.com/sitemap.xml. Public pages ar
 - [Privacy](https://propertytrue.com/privacy.html): Privacy policy for PropertyTrue.com, including California privacy rights.
 - [Accessibility](https://propertytrue.com/accessibility.html): Accessibility statement for PropertyTrue.com and the Costa Mesa community sites.
 - [Costa Mesa](https://propertytrue.com/costamesa): Costa Mesa overview, labeled late-2026 submarket prices, and all six neighborhood guides.
+- [Newport Coast](https://propertytrue.com/newportbeach/newport-coast): Newport Coast guide with a labeled sale-price median and Newport Coast lead tools.
 - [Newport Beach](https://propertytrue.com/newportbeach): Newport Beach overview, labeled area sale prices, and Newport Beach lead tools.
 - [Irvine](https://propertytrue.com/irvine): Irvine overview, labeled Redfin village sale prices for the three months ending November 2026, and Irvine lead tools.
 - [Northwood](https://propertytrue.com/irvine/northwood): Northwood village guide with labeled Redfin sale prices and Northwood lead tools.
