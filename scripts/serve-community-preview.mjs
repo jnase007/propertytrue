@@ -109,6 +109,12 @@ function mapPath(pathname) {
     const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
     return `/sites/fountainvalley-path${clean}`;
   }
+  if (pathname === "/lagunahills" || pathname.startsWith("/lagunahills/")) {
+    const inner = pathname === "/lagunahills" || pathname === "/lagunahills/" ? "/" : pathname.slice("/lagunahills".length);
+    if (inner === "/") return "/sites/lagunahills-path/index.html";
+    const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
+    return `/sites/lagunahills-path${clean}`;
+  }
   if (pathname === "/missionviejo" || pathname.startsWith("/missionviejo/")) {
     const inner = pathname === "/missionviejo" || pathname === "/missionviejo/" ? "/" : pathname.slice("/missionviejo".length);
     if (inner === "/") return "/sites/missionviejo-path/index.html";

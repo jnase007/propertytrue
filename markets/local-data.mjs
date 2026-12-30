@@ -11,6 +11,7 @@ import { SAN_CLEMENTE_AREAS, SAN_CLEMENTE_CITY } from "./san-clemente.mjs";
 import { LAKE_FOREST_AREAS, LAKE_FOREST_CITY } from "./lake-forest.mjs";
 import { TUSTIN_AREAS, TUSTIN_CITY } from "./tustin.mjs";
 import { FOUNTAIN_VALLEY_AREAS, FOUNTAIN_VALLEY_CITY } from "./fountain-valley.mjs";
+import { LAGUNA_HILLS_AREAS, LAGUNA_HILLS_CITY } from "./laguna-hills.mjs";
 
 const ACS = "U.S. Census Bureau, ACS 2020–2024 5-year estimates, table B25064, median gross rent. Checked Dec. 30, 2026.";
 const FEMA = "https://msc.fema.gov/portal/search";
@@ -373,6 +374,33 @@ export const CITIES = {
     lat: 33.7092,
     lon: -117.9537,
   },
+  lagunahills: {
+    name: "Laguna Hills",
+    base: "/lagunahills",
+    rent: "$2,728",
+    rentNote: "Laguna Hills city median gross rent, U.S. Census Bureau ACS 2020–2024 5-year estimates, table B25064. Margin of error ±$98. Checked Dec. 30, 2026.",
+    schools: "Saddleback Valley Unified School District assigns schools by home address. The City of Laguna Hills FAQ says Saddleback Valley Unified serves the city. Use the district locator. A neighborhood name does not assign a school.",
+    schoolLinks: [
+      ["Saddleback Valley Unified school locator", "https://www.svusd.org/i-want-to/find-my-childs-school"],
+      ["City of Laguna Hills FAQ", "https://www.lagunahillsca.gov/m/FAQ"],
+    ],
+    hoa: "HOA status varies by tract. Confirm dues and rules for the parcel.",
+    mello: "No neighborhood Mello-Roos range is published here. Check the parcel tax bill.",
+    flood: "Flood zone is a parcel fact. Check the address on the FEMA flood map.",
+    fire: "Fire-hazard zone is a parcel fact. Check the CAL FIRE map for the address.",
+    insurance: "Insurance cost depends on the parcel and the policy. This page does not publish a premium.",
+    adu: "Confirm current Laguna Hills ADU standards with the city before designing a unit. This page does not restate a size cap that was not rechecked on the city site for this update.",
+    sb9: "Lot-split eligibility depends on the parcel and current city and state rules.",
+    str: "Laguna Hills prohibits short-term rentals. The city page says a short-term rental is a residential rental of 30 consecutive days or less, that the city has never permitted them, and that Ordinance No. 2023-2 and Municipal Code Chapter 6-40 explicitly prohibit them with no exemptions. Confirm the current rules and any HOA rules with the city before renting.",
+    rulesLinks: [
+      ["Laguna Hills short-term rentals", "https://www.lagunahillsca.gov/551/Short-Term-Rentals-STRs"],
+    ],
+    commute: "This page does not publish one drive time. Open directions for the address.",
+    pipeline: "No neighborhood-wide development count is published here. Check the Laguna Hills planning docket.",
+    priceNote: "Laguna Hills figures are the labeled medians already published on each page. Not live MLS data.",
+    lat: 33.6125,
+    lon: -117.7128,
+  },
 };
 
 const NOTES = {
@@ -590,6 +618,7 @@ export function allPages() {
     ...marketPages("lakeforest", LAKE_FOREST_AREAS, "lakeforest-path", CITIES.lakeforest),
     ...marketPages("tustin", TUSTIN_AREAS, "tustin-path", CITIES.tustin),
     ...marketPages("fountainvalley", FOUNTAIN_VALLEY_AREAS, "fountainvalley-path", CITIES.fountainvalley),
+    ...marketPages("lagunahills", LAGUNA_HILLS_AREAS, "lagunahills-path", CITIES.lagunahills),
   ];
 }
 
@@ -611,6 +640,7 @@ export function cityMedian(cityKey) {
     lakeforest: LAKE_FOREST_CITY,
     tustin: TUSTIN_CITY,
     fountainvalley: FOUNTAIN_VALLEY_CITY,
+    lagunahills: LAGUNA_HILLS_CITY,
   };
   return map[cityKey] || null;
 }
