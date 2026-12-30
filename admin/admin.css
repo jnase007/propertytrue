@@ -228,6 +228,42 @@
   padding: 1rem 1.05rem;
 }
 
+.admin-prospect-card {
+  margin: 0 0 1.1rem;
+}
+
+.admin-prospect-card h2 {
+  margin: 0 0 0.45rem;
+  font-size: 1.35rem;
+}
+
+.admin-prospect-action {
+  margin: 0.9rem 0 0;
+}
+
+.admin-prospect-btn,
+a.admin-prospect-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.7rem 1.1rem;
+  background: #1d4ed8;
+  color: #ffffff;
+  border: 1px solid #1d4ed8;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.admin-prospect-btn:hover,
+.admin-prospect-btn:focus,
+a.admin-prospect-btn:hover,
+a.admin-prospect-btn:focus {
+  background: #163ea8;
+  color: #ffffff;
+  border-color: #163ea8;
+}
+
 .admin-card h3 {
   margin: 0 0 0.35rem;
   font-size: 0.95rem;
