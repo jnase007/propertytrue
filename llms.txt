@@ -47,6 +47,7 @@ Public pages are listed at https://propertytrue.com/sitemap.xml. Public pages ar
 - [Temple Hills](https://propertytrue.com/lagunabeach/temple-hills): Temple Hills guide with a labeled sale-price median and Temple Hills lead tools.
 - [Flower Streets and Village](https://propertytrue.com/coronadelmar/flower-streets): Flower Streets and Village guide with a labeled sale-price median and lead tools.
 - [Shore Cliffs](https://propertytrue.com/coronadelmar/shore-cliffs): Shore Cliffs guide with a labeled sale-price figure and lead tools.
+- [Cameo Shores](https://propertytrue.com/coronadelmar/cameo-shores): Cameo Shores guide with a labeled sale-price median and lead tools.
 - [Corona del Mar](https://propertytrue.com/coronadelmar): Corona del Mar market section, labeled area sale prices, and Corona del Mar lead tools. The shorter Newport Beach page remains at https://propertytrue.com/newportbeach/corona-del-mar.
 - [Laguna Beach](https://propertytrue.com/lagunabeach): Laguna Beach overview, labeled area sale prices, and Laguna Beach lead tools.
 - [Laguna Niguel](https://propertytrue.com/lagunaniguel): Laguna Niguel overview, labeled area sale prices, and Laguna Niguel lead tools.
@@ -54,6 +55,7 @@ Public pages are listed at https://propertytrue.com/sitemap.xml. Public pages ar
 - [Newport Coast](https://propertytrue.com/newportbeach/newport-coast): Newport Coast guide with a labeled sale-price median and Newport Coast lead tools.
 - [Flower Streets and Village](https://propertytrue.com/coronadelmar/flower-streets): Flower Streets and Village guide with a labeled sale-price median and lead tools.
 - [Shore Cliffs](https://propertytrue.com/coronadelmar/shore-cliffs): Shore Cliffs guide with a labeled sale-price figure and lead tools.
+- [Cameo Shores](https://propertytrue.com/coronadelmar/cameo-shores): Cameo Shores guide with a labeled sale-price median and lead tools.
 - [Corona del Mar](https://propertytrue.com/newportbeach/corona-del-mar): Corona del Mar guide with a labeled sale-price median and Corona del Mar lead tools.
 - [Balboa Island and Peninsula](https://propertytrue.com/newportbeach/balboa): Balboa Island and Peninsula guide with labeled sale-price medians and lead tools.
 - [Newport Heights](https://propertytrue.com/newportbeach/newport-heights): Newport Heights guide with a labeled sale-price median and Newport Heights lead tools.
