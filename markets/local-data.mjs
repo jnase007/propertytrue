@@ -30,6 +30,7 @@ import { LA_HABRA_AREAS, LA_HABRA_CITY } from "./lahabra.mjs";
 import { GARDEN_GROVE_AREAS, GARDEN_GROVE_CITY } from "./garden-grove.mjs";
 import { WESTMINSTER_AREAS, WESTMINSTER_CITY } from "./westminster.mjs";
 import { SANTA_ANA_AREAS, SANTA_ANA_CITY } from "./santa-ana.mjs";
+import { STANTON_AREAS, STANTON_CITY } from "./stanton.mjs";
 
 const ACS = "U.S. Census Bureau, ACS 2020–2024 5-year estimates, table B25064, median gross rent. Checked Dec. 30, 2026.";
 const FEMA = "https://msc.fema.gov/portal/search";
@@ -956,6 +957,39 @@ export const CITIES = {
     lat: 33.7455,
     lon: -117.8677,
   },
+  stanton: {
+    name: "Stanton",
+    base: "/stanton",
+    rent: "$1,997",
+    rentNote: "Stanton city median gross rent, U.S. Census Bureau ACS 2020–2024 5-year estimates, table B25064. Margin of error ±$92. Checked Dec. 30, 2026.",
+    schools: "The City of Stanton lists Garden Grove Unified School District, Magnolia School District, Savanna School District, and Anaheim Union High School District. Garden Grove Unified assigns a neighborhood school by home address. Magnolia School District and Savanna School District publish elementary boundary maps. Anaheim Union High School District publishes an address finder for junior high and high school. Confirm the district for the address. A city name does not assign a school.",
+    schoolLinks: [
+      ["City of Stanton school districts", "https://www.stantonca.gov/community/moving_to_stanton/school_districts.php"],
+      ["Garden Grove Unified school boundaries", "https://www.ggusd.us/schools/"],
+      ["Magnolia School District boundaries", "https://www.magnoliasd.org/apps/pages/boundaries"],
+      ["Savanna School District boundaries", "https://www.savsd.org/school-boundaries"],
+      ["Anaheim Union High School District find my school", "https://findmyschool.auhsd.us/"],
+    ],
+    hoa: "HOA status varies by tract. Confirm dues and rules for the parcel.",
+    mello: "No neighborhood Mello-Roos range is published here. Check the parcel tax bill.",
+    flood: "Flood zone is a parcel fact. Check the address on the FEMA flood map.",
+    fire: "Fire-hazard zone is a parcel fact. Check the CAL FIRE map for the address.",
+    insurance: "Insurance cost depends on the parcel and the policy. This page does not publish a premium.",
+    adu: "Stanton Municipal Code section 20.400.330(F)(4) says no ADU or JADU may be rented for a term shorter than 30 days, regardless of when the unit was created. The city short-term rental page cites section 20.400.330.E.4 for the same ADU rule. The city approved Urgency Ordinance No. 1179 on December 8, 2026, amending section 20.400.330, and a January 12, 2027 hearing is noticed to consider extending that urgency ordinance and a related zone-code amendment. Confirm current Stanton ADU standards with the city before designing a unit.",
+    sb9: "Lot-split eligibility depends on the parcel and current city and state rules.",
+    str: "Stanton Municipal Code chapter 20.240 defines a short-term or vacation rental as a rental of a dwelling unit, or portion of one, for lodging or sleeping for less than 30 consecutive calendar days. Section 20.240.020 makes it unlawful in any zone to offer, rent, or advertise a short-term or vacation rental. Ordinance 1148 adopted the chapter on November 12, 2024. A violation is a strict-liability offense and a public nuisance, and it may be charged as a misdemeanor. The city short-term rental page says a short-term rental is a dwelling unit rented for fewer than 31 consecutive days, that short-term rentals are prohibited in all residential zones, and that administrative fines start at $100 and progress to $500 each day a violation continues. The city cites sections 20.105.020, 20.210.020, and 20.400.330.E.4. Confirm the current rule for the address with the city before renting.",
+    rulesLinks: [
+      ["Stanton short-term rentals", "https://www.stantonca.gov/departments/public_safety/code_enforcement/short-term_rentals.php"],
+      ["Stanton short-term rentals, chapter 20.240", "https://ecode360.com/46255653"],
+      ["Stanton ADU rules, section 20.400.330", "https://ecode360.com/43156474"],
+      ["Stanton public notices", "https://www.stantonca.gov/departments/administration/city_clerk/public_notices.php"],
+    ],
+    commute: "This page does not publish one drive time. Open directions for the address.",
+    pipeline: "No neighborhood-wide development count is published here. Check the Stanton planning docket.",
+    priceNote: "Stanton figures are the labeled medians already published on each page. Not live MLS data.",
+    lat: 33.8025,
+    lon: -117.9931,
+  },
 };
 
 const NOTES = {
@@ -1192,6 +1226,7 @@ export function allPages() {
     ...marketPages("gardengrove", GARDEN_GROVE_AREAS, "gardengrove-path", CITIES.gardengrove),
     ...marketPages("westminster", WESTMINSTER_AREAS, "westminster-path", CITIES.westminster),
     ...marketPages("santaana", SANTA_ANA_AREAS, "santaana-path", CITIES.santaana),
+    ...marketPages("stanton", STANTON_AREAS, "stanton-path", CITIES.stanton),
   ];
 }
 
@@ -1232,6 +1267,7 @@ export function cityMedian(cityKey) {
     gardengrove: GARDEN_GROVE_CITY,
     westminster: WESTMINSTER_CITY,
     santaana: SANTA_ANA_CITY,
+    stanton: STANTON_CITY,
   };
   return map[cityKey] || null;
 }
