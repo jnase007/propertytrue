@@ -14,22 +14,19 @@ module.exports = async function handler(req, res) {
       res.end(JSON.stringify({ error: "Name, email, and phone are required." }));
       return;
     }
-    try {
     await notifyJustin("PropertyTrue Costa Mesa — off-market buyer request", {
       form_type: "off_market",
       name: input.name,
       email: input.email,
       phone: input.phone,
       neighborhoods: input.neighborhoods,
-      price_range: input.priceRange,
+      price_range: input.priceRange || input.budget,
       beds: input.beds,
       baths: input.baths,
       must_haves: input.mustHaves,
       timeline: input.timeline,
+      notes: input.notes,
     });
-    } catch (err) {
-      // Browser FormSubmit remains the lead path if server notify is blocked.
-    }
     res.statusCode = 200;
     res.setHeader("Content-Type", "application/json");
     res.end(JSON.stringify({ ok: true }));

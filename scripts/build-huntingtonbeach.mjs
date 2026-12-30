@@ -281,7 +281,7 @@ function areaCards() {
 }
 
 function alertForm() {
-  return `<form class="cm-form" data-cm-form action="https://formsubmit.co/ajax/justin@brandastic.com" method="POST">
+  return `<form class="cm-form" data-cm-form action="/api/lead" method="POST">
     <input type="hidden" name="_subject" value="PropertyTrue Huntington Beach — listing alert" />
     <input type="hidden" name="_template" value="table" />
     <input type="hidden" name="_captcha" value="false" />

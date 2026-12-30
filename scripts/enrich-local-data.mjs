@@ -137,7 +137,7 @@ function sectionHtml(page, city, siblings) {
     <div class="cm-kicker">Neighborhood report</div>
     <h2>Get the ${esc(page.name)} notes by email</h2>
     <p class="cm-take">No hard gate. The guide stays open. This signup asks for the same labeled notes already on the page.</p>
-    <form class="cm-form" data-cm-form action="https://formsubmit.co/ajax/justin@brandastic.com" method="POST">
+    <form class="cm-form" data-cm-form action="/api/lead" method="POST">
       <input type="hidden" name="_subject" value="PropertyTrue ${esc(page.name)} neighborhood report" />
       <input type="hidden" name="_template" value="table" />
       <input type="hidden" name="_captcha" value="false" />

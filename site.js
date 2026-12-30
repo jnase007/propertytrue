@@ -410,14 +410,16 @@
       submitBtn.textContent = "Sending…";
     }
     try {
-      const res = await fetch(form.action, {
+      const payload = Object.fromEntries(new FormData(form).entries());
+      if (!payload.form_type) payload.form_type = "private-access";
+      const res = await fetch(form.action || "/api/lead", {
         method: "POST",
-        body: new FormData(form),
-        headers: { Accept: "application/json" },
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify(payload),
       });
-      if (!res.ok) throw new Error("bad status");
       const data = await res.json();
-      const accepted = data && (data.success === true || data.success === "true");
+      if (!res.ok) throw new Error((data && data.error) || "bad status");
+      const accepted = data && (data.ok === true || data.success === true || data.success === "true");
       if (!accepted) throw new Error((data && data.message) || "not accepted");
       if (window.propertyTrueLead) {
         window.propertyTrueLead.redirect(form);
