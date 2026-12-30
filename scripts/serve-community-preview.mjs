@@ -211,6 +211,12 @@ function mapPath(pathname) {
     const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
     return `/sites/gardengrove-path${clean}`;
   }
+  if (pathname === "/westminster" || pathname.startsWith("/westminster/")) {
+    const inner = pathname === "/westminster" || pathname === "/westminster/" ? "/" : pathname.slice("/westminster".length);
+    if (inner === "/") return "/sites/westminster-path/index.html";
+    const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
+    return `/sites/westminster-path${clean}`;
+  }
   if (pathname === "/missionviejo" || pathname.startsWith("/missionviejo/")) {
     const inner = pathname === "/missionviejo" || pathname === "/missionviejo/" ? "/" : pathname.slice("/missionviejo".length);
     if (inner === "/") return "/sites/missionviejo-path/index.html";
