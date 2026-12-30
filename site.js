@@ -173,6 +173,19 @@
   const year = document.getElementById("year");
   if (year) year.textContent = String(new Date().getFullYear());
 
+  const footerCols = document.querySelectorAll(".site-footer .footer-col");
+  const syncFooter = () => {
+    const desktop = window.matchMedia("(min-width: 761px)").matches;
+    footerCols.forEach((col) => {
+      if (desktop) col.setAttribute("open", "");
+      else col.removeAttribute("open");
+    });
+  };
+  if (footerCols.length) {
+    syncFooter();
+    window.addEventListener("resize", syncFooter);
+  }
+
   // Reveal on scroll (stagger siblings in grids)
   const reveals = document.querySelectorAll(".reveal");
   if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {

@@ -60,7 +60,18 @@ button, input, select, textarea { font: inherit; }
 .cm-brand {
   display: flex;
   flex-direction: column;
-  gap: 0.28rem;
+  align-items: flex-start;
+  gap: 0.22rem;
+  min-width: 0;
+}
+.cm-brand-logo {
+  display: block;
+  line-height: 0;
+}
+.cm-brand-logo img {
+  width: 156px;
+  height: auto;
+  display: block;
 }
 .cm-wordmark {
   font-family: "Space Grotesk", sans-serif;
@@ -359,6 +370,9 @@ button, input, select, textarea { font: inherit; }
   max-width: 58ch;
 }
 .cm-hero-copy .cm-lead { color: rgba(255,255,255,0.9); }
+.cm-hero-copy .cm-kicker,
+.cm-hero-copy .cm-hero-secondary,
+.cm-hero-copy .cm-hero-scroll-hint { display: none; }
 
 .cm-section { padding: 5rem 0; }
 .cm-section h2 {
@@ -542,7 +556,7 @@ html { scroll-padding-bottom: 7.5rem; }
 .cm-form textarea {
   width: 100%;
   min-height: 48px;
-  border: 1px solid rgba(4, 24, 59, 0.55);
+  border: 2px solid #04183b;
   border-radius: 0;
   padding: 0.75rem 0.85rem;
   background: #fff;
@@ -622,6 +636,19 @@ html { scroll-padding-bottom: 7.5rem; }
   margin-top: 0;
 }
 .cm-footer a { color: #fff; }
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #2159d3;
+  outline-offset: 2px;
+}
+.cm-footer a:focus-visible,
+.cm-hero-copy a:focus-visible {
+  outline-color: #fff;
+}
 .cm-footer a.footer-see-all {
   color: #fff;
   font-weight: 700;
@@ -802,6 +829,8 @@ html { scroll-padding-bottom: 7.5rem; }
   .cm-here-crumb { flex: 0 1 auto; min-width: 0; }
   .cm-here-section { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-align: right; }
   .cm-wrap { width: min(var(--container), calc(100% - 1.6rem)); }
+  .cm-header-row { gap: 0.7rem; }
+  .cm-brand-logo img { width: 128px; }
   .cm-section { padding: 3.4rem 0; }
   .cm-hero-copy { bottom: 6.4rem; }
   .cm-hero-copy .cm-lead { font-size: 0.95rem; }
@@ -938,7 +967,8 @@ html { scroll-padding-bottom: 7.5rem; }
   .cm-mobile-cta .cm-cta-primary:focus-visible { background: var(--blue); color: #fff; }
   .cm-mobile-cta .cm-cta-secondary:hover,
   .cm-mobile-cta .cm-cta-secondary:focus-visible { background: var(--blue); border-color: var(--blue); color: #fff; }
-  body { padding-bottom: 6.4rem; }
+  body { padding-bottom: 7.6rem; }
+  .cm-footer { padding-bottom: 7.2rem; }
   .cm-contact-card { margin-top: 0.6rem; }
 }
 

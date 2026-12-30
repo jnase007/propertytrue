@@ -174,7 +174,8 @@ function enrich(html, page, siblings) {
   const note = noteFor(page);
   let out = html;
   if (!out.includes("retention.css")) {
-    out = out.replace("</head>", `  <link rel="stylesheet" href="/costamesa/retention.css?v=ld-3" />\n</head>`);
+    out = out.replace("  <link rel="stylesheet" href="/footer.css?v=ft-1" />
+</head>", `  <link rel="stylesheet" href="/costamesa/retention.css?v=ld-3" />\n</head>`);
   }
   if (!out.includes("retention.js")) {
     out = out.replace("</body>", `  <script src="/costamesa/retention.js?v=ld-3"></script>\n</body>`);

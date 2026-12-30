@@ -14,17 +14,8 @@
   if (previewPrefix) {
     document.querySelectorAll('a[href^="/"]').forEach((anchor) => {
       const href = anchor.getAttribute("href") || "";
-      if (
-        href.startsWith("/re") ||
-        href === "/costamesa" ||
-        href.startsWith("/costamesa/") ||
-        href.startsWith("/costamesa#") ||
-        href.startsWith("/assets/") ||
-        href.startsWith("/privacy") ||
-        href.startsWith("/admin")
-      ) {
-        return;
-      }
+      const local = /^\/(tools|news|guides|homes|pockets|westside-bluffs|wimbledon-village)(\/|$|#|\?)/.test(href);
+      if (!local) return;
       anchor.setAttribute("href", previewPrefix + href);
     });
     document.querySelectorAll('a[href^="https://"]').forEach((anchor) => {
@@ -165,6 +156,18 @@
 
   const year = document.getElementById("year");
   if (year) year.textContent = String(new Date().getFullYear());
+  const footerCols = document.querySelectorAll(".site-footer .footer-col");
+  const syncFooter = () => {
+    const desktop = window.matchMedia("(min-width: 761px)").matches;
+    footerCols.forEach((col) => {
+      if (desktop) col.setAttribute("open", "");
+      else col.removeAttribute("open");
+    });
+  };
+  if (footerCols.length) {
+    syncFooter();
+    window.addEventListener("resize", syncFooter);
+  }
 
   const hero = document.querySelector("[data-day-night-hero]");
   const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -268,6 +271,14 @@
         if (submitBtn) submitBtn.disabled = false;
       }
     });
+  });
+
+  document.querySelectorAll("form label").forEach((label, index) => {
+    if (label.htmlFor) return;
+    const field = label.parentElement && label.parentElement.querySelector("input, select, textarea");
+    if (!field || field.type === "hidden" || field.name === "_honey") return;
+    if (!field.id) field.id = "cm-field-" + index + "-" + (field.name || "input");
+    label.htmlFor = field.id;
   });
 
   document.querySelectorAll("form[data-cm-form]").forEach((form) => {
