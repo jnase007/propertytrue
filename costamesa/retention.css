@@ -133,6 +133,9 @@
   min-height: 44px;
   font-size: 1rem;
   padding: 0.4rem 0.6rem;
+  border: 2px solid #04183b;
+  background: #fff;
+  color: #1c2430;
 }
 .cm-sticky-cta { display: none !important; }
 .cm-exit {

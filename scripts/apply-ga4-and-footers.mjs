@@ -55,7 +55,8 @@ for (const file of walk(ROOT)) {
   htmlCount += 1;
 
   if (!html.includes("G-XVB77V9250")) {
-    if (!html.includes("</head>")) {
+    if (!html.includes("  <link rel="stylesheet" href="/footer.css?v=ft-1" />
+</head>")) {
       throw new Error(`No </head> in ${file}`);
     }
     html = html.replace("</head>", `${SNIPPET}\n</head>`);

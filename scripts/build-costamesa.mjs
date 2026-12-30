@@ -270,15 +270,16 @@ function chrome(site, { title, description, canonical, active, bodyClass, schema
   gtag('config', 'G-XVB77V9250');
 </script>
 <script src="/analytics.js?v=ga4-1" defer></script>
+  <link rel="stylesheet" href="/footer.css?v=ft-3" />
 </head>
 <body class="${bodyClass || ""}" data-site="${site.id}">
   <a class="cm-skip" href="#main">Skip to content</a>
   <header class="cm-header">
     <div class="cm-wrap cm-header-row">
-      <a class="cm-brand" href="/costamesa" aria-label="PropertyTrue Costa Mesa">
-        <span class="cm-wordmark">PROPERTY<span class="true">TRUE</span></span>
-        <span class="cm-brand-sub">Costa Mesa</span>
-      </a>
+      <div class="cm-brand">
+        <a class="cm-brand-logo" href="/" aria-label="PropertyTrue"><img src="/assets/PropertyTrue-Logo-Light.svg" alt="PropertyTrue" width="156" height="17" /></a>
+        <a class="cm-brand-sub" href="/costamesa">Costa Mesa</a>
+      </div>
       <nav class="cm-nav" aria-label="${esc(site.name)}">
         ${neighborhoodMenu(site)}
         ${nav(site, active)}
@@ -290,7 +291,10 @@ function chrome(site, { title, description, canonical, active, bodyClass, schema
   ${wayfinding(site)}
   <div id="cmDrawer" class="cm-drawer">
     <div class="cm-drawer-top">
-      <a class="cm-brand" href="/costamesa"><span class="cm-wordmark">PROPERTY<span class="true">TRUE</span></span><span class="cm-brand-sub">Costa Mesa</span></a>
+      <div class="cm-brand">
+        <a class="cm-brand-logo" href="/" aria-label="PropertyTrue"><img src="/assets/PropertyTrue-Logo-Light.svg" alt="PropertyTrue" width="156" height="17" /></a>
+        <a class="cm-brand-sub" href="/costamesa">Costa Mesa</a>
+      </div>
       <button id="cmDrawerClose" class="cm-drawer-close" aria-label="Close menu">×</button>
     </div>
     <details class="cm-hoods-mobile"><summary>Submarkets</summary><div class="cm-hoods-menu">${neighborhoodItems(site)}</div></details>
@@ -298,60 +302,67 @@ function chrome(site, { title, description, canonical, active, bodyClass, schema
     <a href="${site.id === "re" ? "/costamesa#alerts" : "/tools/listing-alerts"}">Listing alerts</a>
   </div>
   <main id="main">${main}</main>
-  <footer class="cm-footer">
-    <div class="cm-wrap">
-      <div class="cm-footer-grid">
-        <div>
-          <div class="cm-wordmark" style="color:#fff">PROPERTY<span class="true">TRUE</span></div>
-          <p>${esc(site.name)} is a PropertyTrue neighborhood guide. Notes by Justin Nassie, a Costa Mesa resident. Informational only. Not a brokerage listing service.</p>
-        </div>
-        <div>
-          <h2>This site</h2>
-          <ul>
-            <li><a href="/">Home</a></li>
-            <li><a href="/news">News &amp; events</a></li>
-            <li><a href="/tools/home-value">Home value</a></li>
-            <li><a href="/tools/equity-report">Monthly equity report</a></li>
-            <li><a href="/tools/off-market">Off-market request</a></li>
-          </ul>
-        </div>
-        <div>
-          <h2>Neighborhoods</h2>
-          <ul>
-            ${NEIGHBORHOOD_MENU.map((item) => item.href ? `<li><a href="${item.href}">${esc(item.label)}</a></li>` : `<li>${esc(item.label)}, coming soon</li>`).join("\n            ")}
-          </ul>
-        </div>
-        <div>
-          <h2>PropertyTrue</h2>
-          <ul>
-            <li><a href="https://propertytrue.com/">Investor site</a></li>
-            <li><a href="https://propertytrue.com/privacy.html">Privacy</a></li>
-            <li><a href="mailto:justin@brandastic.com">justin@brandastic.com</a></li>
-          </ul>
-        </div>
-        ${contactCard()}
+  <footer class="site-footer">
+  <div class="container footer-shell">
+    <div class="footer-top">
+      <div class="footer-intro">
+        <div class="footer-brand"><img src="/assets/PropertyTrue-Logo-Dark.svg?v=logo-vector-1" alt="PropertyTrue" width="168" height="18" /></div>
+        <p class="footer-copy">Private real estate capital for operators and investors. Direct relationships.</p>
+        <p class="footer-intro-links">
+          <a href="/access.html">Contact</a>
+          <a href="/privacy.html">Privacy</a>
+          <a href="/markets">See all 34 markets</a>
+        </p>
+        <p class="footer-contact">
+          <img src="/assets/justin-nassie.jpg" alt="" width="28" height="28" />
+          <span>Justin Nassie</span>
+          <a href="tel:+19498928944">(949) 892-8944</a>
+          <a href="mailto:justin@brandastic.com">justin@brandastic.com</a>
+        </p>
       </div>
-      <div class="cm-footer-bottom">
-        <div class="cm-footer-legal">
-          <p>Market figures come from public sources and are dated on each page. They are deemed reliable but not guaranteed. Verify independently.</p>
-          <p>Not intended to solicit properties currently listed with another broker.</p>
-          <p><a href="https://propertytrue.com/privacy.html">Privacy</a> · <a href="https://propertytrue.com/privacy.html#do-not-sell">Do Not Sell or Share My Personal Information</a> · <a href="https://propertytrue.com/accessibility.html">Accessibility</a></p>
-          <p>© <span id="year"></span> PropertyTrue. Informational only.</p>
-          <!-- TODO: once licensed, add "Justin Nassie, DRE #XXXXXXX, [Broker name] DRE #XXXXXXX" and MLS/IDX attribution. Do not publish a DRE number or broker name before then. -->
-        </div>
-        <div class="cm-eho">
-          <img class="cm-eho-logo" src="/costamesa/assets/equal-housing-opportunity.svg" alt="" width="36" height="36" />
-          <span>Equal Housing Opportunity</span>
-        </div>
+      <div class="footer-dirs">
+        <details class="footer-col">
+          <summary>Brand</summary>
+          <a href="/approach.html">Approach</a>
+          <a href="/network.html">Network</a>
+          <a href="/partners.html">Partners</a>
+        </details>
+        <details class="footer-col">
+          <summary>TrueStorage</summary>
+          <a href="/truestorage-menifee.html">Menifee Offering</a>
+          <a href="/truestorage-menifee-deck.html">Investor Deck</a>
+          <a href="/truestorage-returns-calculator.html">Returns Calculator</a>
+          <a href="/menifee-storage-plan.html">Storage Plan</a>
+          <a href="/ie-self-storage-market-report.html">IE Market Report</a>
+        </details>
+        <details class="footer-col">
+          <summary>TrueHold</summary>
+          <a href="/truehold-menifee.html">Menifee Concept</a>
+          <a href="/truehold-menifee-deck.html">Concept Deck</a>
+          <a href="/truehold-returns-calculator.html">Returns Calculator</a>
+        </details>
+        <details class="footer-col">
+          <summary>Homeowner Tools</summary>
+          <a href="/costamesa/mesa-verde/tools/home-value">Home Value Estimate</a>
+          <a href="/costamesa/mesa-verde/tools/equity-report">Monthly Equity Report</a>
+          <a href="/costamesa/mesa-verde/tools/off-market">Off-Market Buyers</a>
+        </details>
       </div>
     </div>
-    <div class="cm-wrap" style="padding-bottom:1.2rem"><a class="footer-see-all" href="/markets">See all 34 markets</a></div>
-  </footer>
+    <div class="footer-bottom">
+      <p class="legal-copy">© <span id="year"></span> Property True. Informational only. <a href="/privacy.html">Privacy</a> · <a href="/privacy.html#do-not-sell">Do Not Sell or Share</a> · <a href="/accessibility.html">Accessibility</a> · <a href="/admin">Admin</a></p>
+      <a class="footer-eho" href="/privacy.html">
+        <img src="/assets/equal-housing-opportunity.svg" alt="" width="22" height="22" />
+        <span>Equal Housing Opportunity</span>
+      </a>
+    </div>
+  </div>
+</footer>
   <div class="cm-mobile-cta">
     <a class="cm-cta-primary" href="/tools/home-value">Home value</a>
     <a class="cm-cta-secondary" href="/tools/listing-alerts">Listing alerts</a>
   </div>
-  <script src="/costamesa/costamesa.js?v=cm-18"></script>
+  <script src="/costamesa/costamesa.js?v=cm-27"></script>
 </body>
 </html>`;
 }
@@ -825,10 +836,10 @@ writeFile("sites/costamesa-path/index.html", `<!DOCTYPE html>
   <a class="cm-skip" href="#main">Skip to content</a>
   <header class="cm-header">
     <div class="cm-wrap cm-header-row">
-      <a class="cm-brand" href="/costamesa" aria-label="PropertyTrue Costa Mesa">
-        <span class="cm-wordmark">PROPERTY<span class="true">TRUE</span></span>
-        <span class="cm-brand-sub">Costa Mesa</span>
-      </a>
+      <div class="cm-brand">
+        <a class="cm-brand-logo" href="/" aria-label="PropertyTrue"><img src="/assets/PropertyTrue-Logo-Light.svg" alt="PropertyTrue" width="156" height="17" /></a>
+        <a class="cm-brand-sub" href="/costamesa">Costa Mesa</a>
+      </div>
       <nav class="cm-nav" aria-label="Costa Mesa">
         ${neighborhoodMenu({ id: "re" })}
         <a class="is-active" href="/costamesa">Overview</a>
@@ -844,7 +855,10 @@ writeFile("sites/costamesa-path/index.html", `<!DOCTYPE html>
   ${wayfinding({ id: "re", name: "Costa Mesa", lockup: "Costa Mesa" })}
   <div id="cmDrawer" class="cm-drawer">
     <div class="cm-drawer-top">
-      <a class="cm-brand" href="/costamesa"><span class="cm-wordmark">PROPERTY<span class="true">TRUE</span></span><span class="cm-brand-sub">Costa Mesa</span></a>
+      <div class="cm-brand">
+        <a class="cm-brand-logo" href="/" aria-label="PropertyTrue"><img src="/assets/PropertyTrue-Logo-Light.svg" alt="PropertyTrue" width="156" height="17" /></a>
+        <a class="cm-brand-sub" href="/costamesa">Costa Mesa</a>
+      </div>
       <button id="cmDrawerClose" class="cm-drawer-close" aria-label="Close menu">×</button>
     </div>
     <details class="cm-hoods-mobile"><summary>Submarkets</summary><div class="cm-hoods-menu">${neighborhoodItems({ id: "re" })}</div></details>
@@ -911,7 +925,7 @@ writeFile("sites/costamesa-path/index.html", `<!DOCTYPE html>
     <a class="cm-cta-primary" href="/costamesa/mesa-verde/tools/home-value">Home value</a>
     <a class="cm-cta-secondary" href="#alerts">Listing alerts</a>
   </div>
-  <script src="/costamesa/costamesa.js?v=cm-18"></script>
+  <script src="/costamesa/costamesa.js?v=cm-27"></script>
 </body>
 </html>
 `);
