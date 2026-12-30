@@ -102,6 +102,7 @@ Public pages are listed at https://propertytrue.com/sitemap.xml. Public pages ar
 - [Seal Beach](https://propertytrue.com/sealbeach): Seal Beach overview, labeled area sale prices, and Seal Beach lead tools.
 - [Los Alamitos](https://propertytrue.com/losalamitos): Los Alamitos overview, labeled city sale price, and Los Alamitos lead tools.
 - [Cypress](https://propertytrue.com/cypress): Cypress overview, labeled city sale price, and Cypress lead tools.
+- [Buena Park](https://propertytrue.com/buenapark): Buena Park overview, labeled city sale price, and Buena Park lead tools.
 - [Laguna Niguel](https://propertytrue.com/lagunaniguel): Laguna Niguel overview, labeled area sale prices, and Laguna Niguel lead tools.
 - [Costa Mesa](https://propertytrue.com/costamesa): Costa Mesa overview, labeled late-2026 submarket prices, and all six neighborhood guides.
 - [Newport Coast](https://propertytrue.com/newportbeach/newport-coast): Newport Coast guide with a labeled sale-price median and Newport Coast lead tools.
