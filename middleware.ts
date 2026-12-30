@@ -394,6 +394,13 @@ export default function middleware(request: Request) {
         headers: { Vary: mergeVary("Accept-Encoding, Host") },
       });
     }
+    if (pathname === "/villapark" || pathname.startsWith("/villapark/")) {
+      const inner = pathname === "/villapark" ? "/" : pathname.slice("/villapark".length) || "/";
+      const file = inner === "/" ? "/sites/villapark-path/index.html" : `/sites/villapark-path${inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`}`;
+      return rewrite(new URL(file, request.url), {
+        headers: { Vary: mergeVary("Accept-Encoding, Host") },
+      });
+    }
     if (pathname === "/missionviejo" || pathname.startsWith("/missionviejo/")) {
       const inner = pathname === "/missionviejo" ? "/" : pathname.slice("/missionviejo".length) || "/";
       const file = inner === "/" ? "/sites/missionviejo-path/index.html" : `/sites/missionviejo-path${inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`}`;
