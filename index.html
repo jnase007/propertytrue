@@ -62,7 +62,6 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png?v=logo-vector-1" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=logo-vector-1" />
   <link rel="stylesheet" href="/styles.css?v=nav-room-1" />
-  <link rel="stylesheet" href="/home.css?v=home-5" />
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-XVB77V9250"></script>
 <script>
@@ -118,123 +117,58 @@
 </header>
 
   <main>
-    <section class="home-hero" aria-labelledby="hero-title">
-      <div class="home-hero-pin">
-        <canvas class="mf-sky" aria-hidden="true"></canvas>
-        <div class="mf-glass" aria-hidden="true"><span></span><span></span><span></span></div>
-        <div class="mf-layout">
-          <div class="home-hero-copy">
-            <p class="home-hero-kicker"><span class="eyebrow-dot"></span> Orange County real estate</p>
-            <h1 id="hero-title">
-              <span class="reveal-line">Invest alongside</span><br />
-              <span class="reveal-line"><em>PropertyTrue.</em></span>
+    <section class="hero hero-simple hero-club">
+      <div class="hero-stage" aria-hidden="true">
+        <video
+          class="hero-media hero-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          poster="/assets/hero-storage.jpg"
+        >
+          <source src="/assets/hero-storage.mp4" type="video/mp4" />
+        </video>
+        <img class="hero-media hero-fallback" src="/assets/hero-storage.jpg" alt="" />
+      </div>
+      <div class="bg-type bg-type-hero" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-club-grid">
+          <div class="hero-simple-copy reveal">
+            <div class="eyebrow"><span class="eyebrow-dot"></span> Private Capital · By Invitation</div>
+            <h1>
+              <span class="hero-line">Precision capital.</span>
+              <span class="hero-line"><em>Private relationships.</em></span>
+              <span class="hero-line">Enduring real assets.</span>
             </h1>
-            <p class="home-hero-lead">PropertyTrue raises capital from investors to invest in houses, apartment communities, and self-storage.</p>
+            <p class="lead">A private real estate capital brand for operators and investors — direct relationships.</p>
             <div class="hero-actions">
               <a class="btn btn-gold" href="/truestorage-menifee.html">Enter TrueStorage</a>
               <a class="btn btn-ghost-light" href="/track-record.html">View Marks</a>
             </div>
           </div>
-          <div class="mf-stage">
-            <div class="mf-tower" aria-hidden="true">
-              <div class="mf-crown">
-                <span class="mf-rail"></span>
-                <span class="mf-deck-glow"></span>
-              </div>
-              <div class="mf-floor" data-floor="8" data-kind="penthouse">
-                <span class="mf-win"></span><span class="mf-win"></span><span class="mf-win"></span><span class="mf-win"></span>
-              </div>
-              <div class="mf-floor" data-floor="7" data-kind="two">
-                <span class="mf-win"></span><span class="mf-win"></span><span class="mf-win"></span><span class="mf-win"></span><span class="mf-win"></span><span class="mf-win"></span>
-              </div>
-              <div class="mf-floor" data-floor="6" data-kind="one">
-                <span class="mf-win"></span><span class="mf-win"></span><span class="mf-win"></span><span class="mf-win"></span><span class="mf-win"></span><span class="mf-win"></span>
-              </div>
-              <div class="mf-floor" data-floor="5" data-kind="studio">
-                <span class="mf-win"></span><span class="mf-win"></span><span class="mf-win"></span><span class="mf-win"></span><span class="mf-win"></span><span class="mf-win"></span><span class="mf-win"></span><span class="mf-win"></span>
-              </div>
-              <div class="mf-floor" data-floor="4" data-kind="lounge">
-                <span class="mf-win mf-win-wide"></span><span class="mf-win mf-win-wide"></span><span class="mf-win mf-win-wide"></span>
-              </div>
-              <div class="mf-floor" data-floor="3" data-kind="fitness">
-                <span class="mf-win"></span><span class="mf-win"></span><span class="mf-win"></span><span class="mf-win"></span><span class="mf-win"></span>
-              </div>
-              <div class="mf-floor mf-floor-pool" data-floor="2" data-kind="pool">
-                <span class="mf-pool"></span>
-              </div>
-              <div class="mf-floor mf-floor-park" data-floor="1" data-kind="parking">
-                <span class="mf-bay"></span><span class="mf-bay"></span><span class="mf-bay"></span><span class="mf-bay"></span>
-              </div>
-              <div class="mf-plinth"></div>
-            </div>
-            <div class="mf-callout">
-              <p class="mf-callout-kicker">Now lit</p>
-              <p class="mf-callout-name" id="mfFloorName">Parking</p>
-              <p class="mf-callout-note" id="mfFloorNote">Ground level, under the residences.</p>
-            </div>
-            <ol class="mf-floor-list">
-              <li data-floor="1">Parking</li>
-              <li data-floor="2">Pool courtyard</li>
-              <li data-floor="3">Fitness</li>
-              <li data-floor="4">Coworking lounge</li>
-              <li data-floor="5">Studio</li>
-              <li data-floor="6">1 bedroom</li>
-              <li data-floor="7">2 bedroom</li>
-              <li data-floor="8">Penthouse</li>
-              <li data-floor="9">Rooftop deck</li>
-            </ol>
-          </div>
         </div>
-        <div class="mf-assets" id="mfAssets">
-          <p class="mf-assets-kicker">Three ways the capital is invested</p>
-          <ul>
-            <li>Single-family homes</li>
-            <li>Apartment communities</li>
-            <li>Self-storage</li>
-          </ul>
-        </div>
-        <p class="home-scroll-cue">Scroll to raise the building</p>
-        <div class="home-hero-progress" aria-hidden="true"><span></span></div>
       </div>
     </section>
 
-    <section class="home-asset-strip" aria-labelledby="asset-strip-title">
-      <div class="container">
-        <p class="kicker" id="asset-strip-title">What PropertyTrue invests in</p>
-        <ul>
-          <li>Single-family homes</li>
-          <li>Apartment communities</li>
-          <li>Self-storage</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="home-paths" aria-label="Choose a path">
-      <div class="home-paths-pin">
-        <div class="container">
-          <div class="home-paths-head">
-            <div class="kicker">Two paths</div>
-            <h2>Invest, or know the house.</h2>
+    
+    <section class="audience-doors" aria-label="Choose a path">
+      <div class="container audience-door-grid">
+        <a class="audience-card" href="/truestorage-menifee.html">
+          <img src="/assets/hero-storage.jpg" alt="" width="1200" height="675" />
+          <div class="audience-card-copy">
+            <h2>For Investors</h2>
+            <p>Private co-invest opportunities and partnered track record</p>
           </div>
-          <div class="home-path-grid">
-            <a class="home-path" href="/truestorage-menifee.html">
-              <img src="/assets/home/invest-westminster-1600.webp" srcset="/assets/home/invest-westminster-900.webp 900w, /assets/home/invest-westminster-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 50vw" alt="Westminster Square townhouse community in Westminster, Orange County" width="1600" height="900" loading="lazy" decoding="async" />
-              <div class="home-path-copy">
-                <h3>For Investors</h3>
-                <p>Private co-invest opportunities and partnered track record</p>
-                <span>Enter the investor path →</span>
-              </div>
-            </a>
-            <a class="home-path" href="/markets">
-              <img src="/assets/home/house-day-1600.webp" srcset="/assets/home/house-day-900.webp 900w, /assets/home/house-day-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 50vw" alt="Orange County house used for the homeowner market guides" width="1600" height="900" loading="lazy" decoding="async" />
-              <div class="home-path-copy">
-                <h3>For Homeowners</h3>
-                <p>Local market data and free home value tools across 34 Orange County cities</p>
-                <span>See Orange County markets →</span>
-              </div>
-            </a>
+        </a>
+        <a class="audience-card" href="/markets">
+          <img src="/costamesa/assets/heroes/mesaverde-day.jpg" alt="" width="1200" height="675" />
+          <div class="audience-card-copy">
+            <h2>For Homeowners</h2>
+            <p>Local market data and free home value tools across 34 Orange County cities</p>
           </div>
-        </div>
+        </a>
       </div>
     </section>
 
@@ -265,35 +199,6 @@
         </div>
       </div>
     </div>
-
-    <section class="home-counts" aria-labelledby="counts-title">
-      <div class="container">
-        <div class="section-head">
-          <div class="kicker">Published figures</div>
-          <h2 id="counts-title">Numbers already on this site.</h2>
-          <p>Each figure is labeled with the same language used on the About and Track Record pages. Past results are not a guarantee.</p>
-        </div>
-        <div class="home-count-grid">
-          <article class="home-count">
-            <div class="home-count-value"><span data-count="100" data-prefix="$" data-suffix="M">$100M</span></div>
-            <p class="home-count-label">Capital raised across deals for syndicators over the past six years. Approximate, as stated on the About page.</p>
-          </article>
-          <article class="home-count">
-            <div class="home-count-value"><span data-count="15">15</span></div>
-            <p class="home-count-label">U.S. syndicators supported in that same capital-raise work. Approximate.</p>
-          </article>
-          <article class="home-count">
-            <div class="home-count-value"><span data-count="34">34</span></div>
-            <p class="home-count-label">Orange County market guides published on this site.</p>
-          </article>
-          <article class="home-count">
-            <div class="home-count-value"><span data-count="64" data-prefix="~">~64</span></div>
-            <p class="home-count-label">Townhomes in the Westminster Square entitlement partnership. Approximate.</p>
-          </article>
-        </div>
-        <p class="home-count-note">Partnered outcomes have historically spanned an approximate 8–30% IRR range, deal-dependent. That range is not a single figure and is not a promise of future results. TrueStorage Menifee is planned at about 10,000 sq ft.</p>
-      </div>
-    </section>
 
     <section class="section section-soft has-bg-type">
       <div class="bg-type bg-type-soft" aria-hidden="true"></div>
@@ -339,8 +244,25 @@
     </section>
 
     <section class="section">
-      <div class="container">
+      <div class="container split">
         <div class="reveal">
+          <div class="portrait-frame">
+            <picture>
+              <source srcset="/assets/justin-nassie.webp?v=blazer-1" type="image/webp" />
+              <img src="/assets/justin-nassie.jpg?v=blazer-1" alt="Justin Nassie, Principal of Property True" width="1200" height="1500" />
+            </picture>
+            <div class="body">
+              <div class="kicker">Principal</div>
+              <h3>Justin Nassie</h3>
+              <p>Active commercial real estate investor since 2007 — including office properties he owns. Helped raise capital across ~$100M in deals for ~15 U.S. syndicators over the past six years, with partnered outcomes historically spanning an approximate 8–30% IRR range (deal-dependent; not a guarantee). Sperry Van Ness portfolio marketing (~$100M), private equity finance background, and founder of Brandastic.</p>
+              <div class="hero-actions" style="margin-top:1.1rem;">
+                <a class="btn btn-outline" href="/about.html">About Justin</a>
+                <a class="btn btn-gold" href="/access.html">Contact Us</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="reveal reveal-delay-1">
           <div class="kicker">The Standard</div>
           <h2 style="font-size:clamp(2.1rem,4vw,3.15rem);line-height:1.04;letter-spacing:-0.02em;">Operator-aware capital.<br /><em style="font-style:italic;color:var(--gold-deep);">Principal standards.</em></h2>
           <div class="divider-gold"></div>
@@ -466,7 +388,7 @@
 
     <section class="section">
       <div class="container">
-        <div class="cta-band reveal home-cta-band">
+        <div class="cta-band reveal">
           <div>
             <div class="kicker">Private Access</div>
             <h2>Ready for a direct conversation?</h2>
@@ -492,6 +414,7 @@
           <a href="/markets">See all 34 Orange County markets</a>
         </p>
         <p class="footer-contact">
+          <img src="/assets/justin-nassie.jpg" alt="" width="28" height="28" />
           <span>Justin Nassie</span>
           <a href="tel:+19498928944">(949) 892-8944</a>
           <a href="mailto:justin@brandastic.com">justin@brandastic.com</a>
@@ -578,10 +501,6 @@
       </div>
     </div>
 
-    <script src="/vendor/gsap.min.js"></script>
-    <script src="/vendor/ScrollTrigger.min.js"></script>
-    <script src="/vendor/lenis.min.js"></script>
     <script src="/site.js?v=lead-2"></script>
-    <script src="/home.js?v=home-5"></script>
 </body>
 </html>
