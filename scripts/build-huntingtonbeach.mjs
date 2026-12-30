@@ -28,7 +28,7 @@ function money(value) {
   return `$${Number(value).toLocaleString("en-US")}`;
 }
 
-const LIVE_HUNTINGTON_BEACH = new Set(["downtown", "huntington-harbour", "seacliff", "southeast"]);
+const LIVE_HUNTINGTON_BEACH = new Set(["downtown", "huntington-harbour", "seacliff", "southeast", "bolsa-chica-heil", "northwest"]);
 
 function areaHref(slug) {
   return LIVE_HUNTINGTON_BEACH.has(slug) ? `/huntingtonbeach/${slug}` : null;
@@ -216,7 +216,7 @@ const hubFaqs = [
   { q: "Is Justin Nassie presented as a licensed agent?", a: "No. This site does not present him as a licensed agent or Realtor and does not publish a DRE number." },
   { q: "How do I get a home-value estimate?", a: "Use the instant home value tool. It is an automated estimate, not an appraisal." },
   { q: "Where is Huntington Beach?", a: "Huntington Beach is an Orange County coastal city between Seal Beach and Newport Beach." },
-  { q: "Are the area guides open?", a: "Not yet. This hub lists the six areas and marks each guide coming soon until that guide ships." },
+  { q: "Are the area guides open?", a: "Yes. Downtown Huntington Beach, Huntington Harbour, Seacliff, Southeast Huntington Beach, Bolsa Chica-Heil, and Northwest Huntington Beach are open from this hub." },
 ];
 
 function marketTable() {
@@ -227,7 +227,7 @@ function marketTable() {
     return `<tr><td>${name}</td><td>${median}</td><td>${area.ppsf ? money(area.ppsf) : "Not published"}</td><td>${esc(area.yoy)}</td><td>${esc(area.housing)}</td></tr>`;
   }).join("");
   return `<div class="cm-table-wrap"><table><thead><tr><th>Area</th><th>Median sale price</th><th>Median price per sq ft</th><th>Change vs. a year earlier</th><th>Primary housing</th></tr></thead><tbody>${rows}</tbody></table></div>
-  <p class="cm-fine">Sources checked Dec. 30, 2026. Each area figure is a Redfin median for all home types over the three months ending November 2026. Northwest uses Redfin’s rounded $1.36 million median. Seacliff and Bolsa Chica-Heil have small November sale counts. Each row’s label is on the area guide once that guide opens. Not live MLS data.</p>`;
+  <p class="cm-fine">Sources checked Dec. 30, 2026. Each area figure is a Redfin median for all home types over the three months ending November 2026. Northwest uses Redfin’s rounded $1.36 million median. Seacliff and Bolsa Chica-Heil have small November sale counts. Each row’s label is on the area guide. Not live MLS data.</p>`;
 }
 
 function areaCards() {
