@@ -187,6 +187,12 @@ function mapPath(pathname) {
     const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
     return `/sites/fullerton-path${clean}`;
   }
+  if (pathname === "/brea" || pathname.startsWith("/brea/")) {
+    const inner = pathname === "/brea" || pathname === "/brea/" ? "/" : pathname.slice("/brea".length);
+    if (inner === "/") return "/sites/brea-path/index.html";
+    const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
+    return `/sites/brea-path${clean}`;
+  }
   if (pathname === "/missionviejo" || pathname.startsWith("/missionviejo/")) {
     const inner = pathname === "/missionviejo" || pathname === "/missionviejo/" ? "/" : pathname.slice("/missionviejo".length);
     if (inner === "/") return "/sites/missionviejo-path/index.html";
