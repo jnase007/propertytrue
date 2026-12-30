@@ -4788,3 +4788,97 @@ body.menu-open .site-header .brand-logo-dark { display: block; }
 @media (max-width: 380px) {
   .brand-logo { height: 17px; max-width: min(160px, calc(100vw - 5.8rem)); }
 }
+
+/* Desktop nav: roomy hover boxes, shared type, matching dropdowns */
+.nav-desktop {
+  gap: 0.35rem;
+  align-items: center;
+}
+.nav-desktop a:not(.btn),
+.nav-desktop .nav-group-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.65rem;
+  padding: 10px 18px;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: rgba(15, 17, 20, 0.92);
+  font-family: "Space Grotesk", system-ui, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+.nav-desktop a:not(.btn)::after,
+.nav-desktop a.is-active::after {
+  content: none !important;
+  display: none !important;
+}
+.nav-desktop .nav-group-menu a {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  width: 100%;
+  min-height: 0;
+  text-align: left;
+  white-space: normal;
+}
+.nav-desktop .nav-group-menu {
+  min-width: 280px;
+}
+.nav-desktop a:not(.btn):hover,
+.nav-desktop a:not(.btn):focus-visible,
+.nav-desktop a:not(.btn).is-active,
+.nav-desktop .nav-group-btn:hover,
+.nav-desktop .nav-group-btn:focus-visible,
+.nav-desktop .nav-group.is-open .nav-group-btn {
+  color: #fff;
+  background: #04183b;
+}
+.nav-desktop a:not(.btn):focus-visible,
+.nav-desktop .nav-group-btn:focus-visible,
+.nav-desktop .nav-group-menu a:focus-visible {
+  outline: 3px solid #1d4ed8;
+  outline-offset: 2px;
+}
+.nav-desktop .btn {
+  min-height: 2.65rem;
+  margin-left: 0.15rem;
+}
+.nav-group-menu,
+.nav-desktop .nav-group-menu {
+  border-radius: 5px;
+  padding: 0.4rem;
+}
+.nav-desktop .nav-group-menu a,
+body.is-scrolled .site-header .nav-desktop .nav-group-menu a {
+  border-radius: 4px;
+  color: #fff;
+  background: #04183b;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+.nav-desktop .nav-group-menu a:hover,
+.nav-desktop .nav-group-menu a:focus-visible,
+.nav-desktop .nav-group-menu a.is-active,
+body.is-scrolled .site-header .nav-desktop .nav-group-menu a:hover,
+body.is-scrolled .site-header .nav-desktop .nav-group-menu a:focus-visible {
+  color: #fff;
+  background: #0b2c66;
+}
+body.is-scrolled .site-header .nav-desktop a:not(.btn),
+body.is-scrolled .site-header .nav-group-btn {
+  color: rgba(255, 255, 255, 0.92);
+}
+body.is-scrolled .site-header .nav-desktop a:not(.btn):hover,
+body.is-scrolled .site-header .nav-desktop a:not(.btn):focus-visible,
+body.is-scrolled .site-header .nav-desktop a:not(.btn).is-active,
+body.is-scrolled .site-header .nav-group-btn:hover,
+body.is-scrolled .site-header .nav-group-btn:focus-visible,
+body.is-scrolled .site-header .nav-group.is-open .nav-group-btn {
+  color: #fff;
+  background: #1d4ed8;
+}
