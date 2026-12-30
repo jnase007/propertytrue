@@ -18,6 +18,7 @@ import { SAN_JUAN_CAPISTRANO_AREAS, SAN_JUAN_CAPISTRANO_CITY } from "./san-juan-
 import { ORANGE_AREAS, ORANGE_CITY } from "./orange.mjs";
 import { ANAHEIM_AREAS, ANAHEIM_CITY } from "./anaheim.mjs";
 import { YORBA_LINDA_AREAS, YORBA_LINDA_CITY } from "./yorba-linda.mjs";
+import { VILLA_PARK_AREAS, VILLA_PARK_CITY } from "./villa-park.mjs";
 
 const ACS = "U.S. Census Bureau, ACS 2020–2024 5-year estimates, table B25064, median gross rent. Checked Dec. 30, 2026.";
 const FEMA = "https://msc.fema.gov/portal/search";
@@ -577,6 +578,34 @@ export const CITIES = {
     lat: 33.8886,
     lon: -117.8131,
   },
+  villapark: {
+    name: "Villa Park",
+    base: "/villapark",
+    rent: null,
+    rentNote: "Villa Park city median gross rent, U.S. Census Bureau ACS 2020–2024 5-year estimates, table B25064. The Census table did not publish a median gross rent for Villa Park on this check. Checked Dec. 30, 2026.",
+    schools: "The City of Villa Park says the city is part of the Orange Unified School District. Use the district locator for the address. A city name does not assign a school.",
+    schoolLinks: [
+      ["City of Villa Park schools", "https://villapark.org/Villa-Park/Residents/Schools"],
+      ["Orange Unified school locator", "https://www.orangeusd.org/our-schools/school-locator-maps"],
+    ],
+    hoa: "HOA status varies by tract. Confirm dues and rules for the parcel.",
+    mello: "No neighborhood Mello-Roos range is published here. Check the parcel tax bill.",
+    flood: "Flood zone is a parcel fact. Check the address on the FEMA flood map.",
+    fire: "Fire-hazard zone is a parcel fact. Check the CAL FIRE map for the address.",
+    insurance: "Insurance cost depends on the parcel and the policy. This page does not publish a premium.",
+    adu: "Confirm current Villa Park ADU standards with the city before designing a unit. This page does not restate a size cap that was not rechecked on the city site for this update.",
+    sb9: "Lot-split eligibility depends on the parcel and current city and state rules.",
+    str: "The City of Villa Park says short-term rentals are not allowed. Municipal Code section 23-3.5 makes it unlawful to offer, rent, or occupy a residential dwelling, dwelling unit, or room for less than 30 consecutive days for compensation, and it prohibits advertising a short-term rental. Confirm the current rules and any HOA rules with the city before renting.",
+    rulesLinks: [
+      ["Villa Park code enforcement and short-term rentals", "https://villapark.org/Departments/Code-Enforcement"],
+      ["Villa Park Municipal Code section 23-3.5", "https://library.municode.com/ca/villa_park/codes/code_of_ordinances?nodeId=CHXXIIIZO_ART23-3EFZORE_S23-3.5SHRMRE"],
+    ],
+    commute: "This page does not publish one drive time. Open directions for the address.",
+    pipeline: "No neighborhood-wide development count is published here. Check the Villa Park planning docket.",
+    priceNote: "Villa Park figures are the labeled medians already published on each page. Not live MLS data.",
+    lat: 33.8145,
+    lon: -117.8131,
+  },
 };
 
 const NOTES = {
@@ -801,6 +830,7 @@ export function allPages() {
     ...marketPages("orange", ORANGE_AREAS, "orange-path", CITIES.orange),
     ...marketPages("anaheim", ANAHEIM_AREAS, "anaheim-path", CITIES.anaheim),
     ...marketPages("yorbalinda", YORBA_LINDA_AREAS, "yorbalinda-path", CITIES.yorbalinda),
+    ...marketPages("villapark", VILLA_PARK_AREAS, "villapark-path", CITIES.villapark),
   ];
 }
 
@@ -829,6 +859,7 @@ export function cityMedian(cityKey) {
     orange: ORANGE_CITY,
     anaheim: ANAHEIM_CITY,
     yorbalinda: YORBA_LINDA_CITY,
+    villapark: VILLA_PARK_CITY,
   };
   return map[cityKey] || null;
 }

@@ -151,6 +151,12 @@ function mapPath(pathname) {
     const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
     return `/sites/yorbalinda-path${clean}`;
   }
+  if (pathname === "/villapark" || pathname.startsWith("/villapark/")) {
+    const inner = pathname === "/villapark" || pathname === "/villapark/" ? "/" : pathname.slice("/villapark".length);
+    if (inner === "/") return "/sites/villapark-path/index.html";
+    const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
+    return `/sites/villapark-path${clean}`;
+  }
   if (pathname === "/missionviejo" || pathname.startsWith("/missionviejo/")) {
     const inner = pathname === "/missionviejo" || pathname === "/missionviejo/" ? "/" : pathname.slice("/missionviejo".length);
     if (inner === "/") return "/sites/missionviejo-path/index.html";
