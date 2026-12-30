@@ -10,6 +10,11 @@ export const NEWPORT_AREAS = [
     sold: 26,
     dom: 46,
     priceLabel: "Redfin Newport Coast city page, all home types, 3 months ending Nov. 2026",
+    facts: [
+      "Newport Coast is the coastal community south of Corona del Mar, with hillside homes above the beaches.",
+      "Redfin’s Newport Coast page, checked Dec. 30, 2026, lists nearby schools as a reference only. An area name does not assign a school.",
+      "Redfin rates flood risk in Newport Coast as major and wildfire risk as moderate. Confirm the map for a specific address.",
+    ],
   },
   {
     slug: "corona-del-mar",
@@ -22,6 +27,11 @@ export const NEWPORT_AREAS = [
     sold: 65,
     dom: 62,
     priceLabel: "Redfin ZIP 92625, all home types, 3 months ending Nov. 2026",
+    facts: [
+      "Corona del Mar is the coastal village at the south end of Newport Beach.",
+      "The price on this page is Redfin’s ZIP 92625 median, which covers Corona del Mar.",
+      "The ZIP median combines different home types, so it is not a price for one street or one beach cottage.",
+    ],
   },
   {
     slug: "balboa",
@@ -34,6 +44,11 @@ export const NEWPORT_AREAS = [
     sold: 10,
     dom: 84,
     priceLabel: "Redfin Balboa Island, all home types, 3 months ending Nov. 2026. Peninsula is labeled separately on the area page.",
+    facts: [
+      "This guide covers Balboa Island and the Balboa Peninsula, two harbor neighborhoods with different sale mixes.",
+      "Redfin’s Balboa Island page, checked Dec. 30, 2026, lists a median sale price of $4,120,336 for the three months ending November 2026.",
+      "Redfin’s Balboa Peninsula page lists a median sale price of about $5.57 million and about $2,270 per square foot for the same three-month window, with 9 homes sold. That peninsula median can swing because the sale count is small.",
+    ],
   },
   {
     slug: "newport-heights",
@@ -46,6 +61,11 @@ export const NEWPORT_AREAS = [
     sold: 12,
     dom: 35,
     priceLabel: "Redfin Newport Heights, all home types, 3 months ending Nov. 2026. Price per sq ft is Redfin’s rounded $1.1K.",
+    facts: [
+      "Newport Heights sits above Newport Harbor and is known for cottages and newer rebuilds.",
+      "Redfin’s Newport Heights page, checked Dec. 30, 2026, lists nearby Newport Heights Elementary as a reference only.",
+      "The three-month median rose 24% from a year earlier. A neighborhood median can move when the mix of homes that sold changes.",
+    ],
   },
   {
     slug: "eastbluff",
@@ -58,6 +78,11 @@ export const NEWPORT_AREAS = [
     sold: 3,
     dom: 51,
     priceLabel: "Redfin Eastbluff, all home types, 3 months ending Nov. 2026. Median and price per sq ft are Redfin’s rounded $1.62M and $1.01K. Only 3 homes sold in November.",
+    facts: [
+      "Eastbluff sits beside the Back Bay, with Vista tract homes and larger-lot homes.",
+      "Redfin’s Eastbluff page shows 3 homes sold in November 2026, so the median can move sharply.",
+      "A separate MLS report for September through November 2026 put the Eastbluff median at $1,995,000 across 13 sales. That window and source differ from the Redfin figure used in the snapshot.",
+    ],
   },
   {
     slug: "westcliff",
@@ -70,6 +95,11 @@ export const NEWPORT_AREAS = [
     sold: 43,
     dom: 19,
     priceLabel: "TEAMIRI analysis of CRMLS closings, Jan. 1 through Nov. 4, 2026. Not a Redfin three-month median.",
+    facts: [
+      "Westcliff is a harbor-view neighborhood of ranch homes on curving streets east of Irvine Avenue.",
+      "TEAMIRI’s CRMLS pull, Jan. 1 through Nov. 4, 2026, counted 43 closed sales at a median of $4,295,000 and $1,468 per square foot.",
+      "No matching Redfin three-month neighborhood page was available, so this guide does not present a Redfin Westcliff median.",
+    ],
   },
 ];
 

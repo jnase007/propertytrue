@@ -28,7 +28,7 @@ function money(value) {
   return `$${Number(value).toLocaleString("en-US")}`;
 }
 
-const LIVE_NEWPORT = new Set();
+const LIVE_NEWPORT = new Set(["newport-coast"]);
 
 function areaHref(slug) {
   return LIVE_NEWPORT.has(slug) ? `/newportbeach/${slug}` : null;
@@ -429,14 +429,14 @@ function areaFaqs(area) {
   return [
     { q: `What is ${area.name}?`, a: `${area.blurb} ${area.facts[0]}` },
     { q: `What homes are typical in ${area.name}?`, a: `${area.housing}. ${area.facts[1]}` },
-    { q: `What was the ${area.name} median sale price?`, a: `Redfin’s ${area.name} housing-market page, checked Dec. 30, 2026, lists a median sale price of ${price} for all home types over the three months ending November 2026, ${area.yoy} from a year earlier.` },
-    { q: `What was the ${area.name} price per square foot?`, a: `Redfin lists ${ppsf} per square foot for ${area.name}, all home types, over the three months ending November 2026.` },
-    { q: `How many ${area.name} homes sold?`, a: `Redfin’s ${area.name} page shows ${area.sold} homes sold in November 2026. A small monthly count can move the median.` },
-    { q: `How long did ${area.name} homes take to sell?`, a: `Redfin lists a median of ${area.dom} days on market for ${area.name} over the three months ending November 2026.` },
-    { q: `Is the ${area.name} figure a live listing price?`, a: "No. It is a dated Redfin median sale price for all home types. It is not a live MLS feed and not a price for one home." },
-    { q: `How does ${area.name} compare with Newport Beach overall?`, a: `Newport Beach’s Redfin median sale price was ${money(NEWPORT_CITY.median)} for the three months ending November 2026. ${area.name} was ${price} in the same window.` },
+    { q: `What was the ${area.name} median sale price?`, a: `${area.priceLabel}: ${price}. Year-over-year change: ${area.yoy}.` },
+    { q: `What was the ${area.name} price per square foot?`, a: `${area.priceLabel}. Price per square foot: ${ppsf}.` },
+    { q: `How many ${area.name} homes sold?`, a: `The labeled source shows ${area.sold} homes sold in the reported window. A small count can move the median.` },
+    { q: `How long did ${area.name} homes take to sell?`, a: `The labeled source lists a median of ${area.dom} days on market for ${area.name}.` },
+    { q: `Is the ${area.name} figure a live listing price?`, a: "No. It is a dated median sale price. It is not a live MLS feed and not a price for one home." },
+    { q: `How does ${area.name} compare with Newport Beach overall?`, a: `Newport Beach’s Redfin median sale price was ${money(NEWPORT_CITY.median)} for the three months ending November 2026. ${area.name} is labeled separately: ${area.priceLabel}.` },
     { q: `Are the homes on this page for sale?`, a: "No. The homes shown are labeled samples. They are not MLS listings and not claims that a specific home is available." },
-    { q: "Which school serves a home here?", a: "A area name does not assign a school. Confirm the attendance area with the school district for the specific address." },
+    { q: "Which school serves a home here?", a: "An area name does not assign a school. Confirm the attendance area with the school district for the specific address." },
     { q: "Is Justin Nassie presented as a licensed agent?", a: "No. This site does not present him as a licensed agent or Realtor and does not publish a DRE number." },
     { q: `How do I estimate a ${area.name} home value?`, a: "Use the instant home value tool. It is an automated estimate, not an appraisal." },
     { q: "What is the monthly equity report?", a: "It compares a labeled automated estimate with the purchase price you enter. It is not an appraisal." },
@@ -444,7 +444,7 @@ function areaFaqs(area) {
     { q: "How do listing alerts work?", a: "The form records the area you want to watch. Live MLS search is not on this site yet." },
     { q: `Where is ${area.name} in Newport Beach?`, a: area.facts[0] },
     { q: `What should I check before buying in ${area.name}?`, a: `${area.facts[2]} Also confirm HOA dues, special taxes, and insurance for the specific address.` },
-    { q: "Do area medians include condos?", a: "Yes. Redfin’s figures on this page are for all home types, so attached and detached sales are combined." },
+    { q: "Do area medians include condos?", a: "The labeled figures on this page cover the home types in that source. They are not a detached-home-only price." },
     { q: "Why can the year-over-year change look large?", a: "Area medians move when the mix of homes that sold changes, especially when the monthly sale count is small." },
     { q: "Is this an appraisal?", a: "No. Market figures and automated estimates on this site are not appraisals or broker price opinions." },
     { q: "Can I rely on these figures without checking?", a: "No. Figures are deemed reliable but not guaranteed. Verify independently before acting." },
@@ -452,7 +452,7 @@ function areaFaqs(area) {
     { q: "Are short-term rentals allowed?", a: "Do not assume a rental rule from the area name. Check the city rules and any HOA rules for the address." },
     { q: "What does Equal Housing Opportunity mean here?", a: "PropertyTrue presents these guides as informational pages and supports equal housing opportunity. The pages are not a brokerage listing service." },
     { q: `How do I reach PropertyTrue about ${area.name}?`, a: "Email justin@brandastic.com or call (949) 892-8944. This site does not present Justin Nassie as a licensed agent." },
-    { q: `Where is the ${area.name} source for prices?`, a: `Redfin ${area.name} housing-market page, checked Dec. 30, 2026, for the three months ending November 2026.` },
+    { q: `Where is the ${area.name} source for prices?`, a: area.priceLabel },
   ];
 }
 
@@ -479,7 +479,7 @@ function writeArea(area) {
         <div class="cm-wrap cm-hero-copy">
           <div class="cm-kicker">${esc(area.name)}, Newport Beach</div>
           <h1>${esc(area.name)}</h1>
-          <p class="cm-lead">${esc(area.blurb)} Median sale price, all home types, 3 months ending Nov. 2026: ${money(area.median)}.</p>
+          <p class="cm-lead">${esc(area.blurb)} ${esc(area.priceLabel)}: ${money(area.median)}.</p>
           <div class="cm-hero-actions">
             <a class="cm-btn cm-hero-primary" href="${base}/tools/home-value">See what your home is worth</a>
             <a class="cm-btn cm-hero-secondary" href="#alerts">Get new listings</a>
@@ -489,15 +489,15 @@ function writeArea(area) {
       </div>
     </section>
     <section class="cm-section" id="alerts" data-section="Listing alerts"><div class="cm-wrap" style="max-width:760px"><div class="cm-kicker">Listing alerts</div><h2>New-listing alerts</h2>${alertForm()}</div></section>
-    <section class="cm-section cm-section-soft" id="overview" data-section="Overview"><div class="cm-wrap cm-prose"><div class="cm-kicker">Area guide</div><h2>${esc(area.name)} at a glance</h2>${area.facts.map((fact) => `<p>${esc(fact)}</p>`).join("")}<p>Price source: Redfin ${esc(area.name)} housing-market page, checked Dec. 30, 2026. Planning areas: City of Newport Beach planning-areas map.</p></div></section>
-    <section class="cm-section" id="market" data-section="Market"><div class="cm-wrap"><div class="cm-kicker">Market snapshot</div><h2>${esc(area.name)} sales, three months ending November 2026</h2><div class="cm-table-wrap"><table><thead><tr><th>Figure</th><th>Value</th><th>Label</th></tr></thead><tbody><tr><td>Median sale price</td><td>${money(area.median)}</td><td>All home types, 3 months ending Nov. 2026</td></tr><tr><td>Median price per sq ft</td><td>${money(area.ppsf)}</td><td>Same window</td></tr><tr><td>Change vs. a year earlier</td><td>${esc(area.yoy)}</td><td>Median sale price</td></tr><tr><td>Homes sold in November 2026</td><td>${area.sold}</td><td>Redfin monthly count</td></tr><tr><td>Median days on market</td><td>${area.dom}</td><td>3 months ending Nov. 2026</td></tr></tbody></table></div><p class="cm-fine">Source: Redfin, checked Dec. 30, 2026. Not live MLS data.</p></div></section>
+    <section class="cm-section cm-section-soft" id="overview" data-section="Overview"><div class="cm-wrap cm-prose"><div class="cm-kicker">Area guide</div><h2>${esc(area.name)} at a glance</h2>${area.facts.map((fact) => `<p>${esc(fact)}</p>`).join("")}<p>Price source: ${esc(area.priceLabel)}. Checked Dec. 30, 2026.</p></div></section>
+    <section class="cm-section" id="market" data-section="Market"><div class="cm-wrap"><div class="cm-kicker">Market snapshot</div><h2>${esc(area.name)} sales</h2><div class="cm-table-wrap"><table><thead><tr><th>Figure</th><th>Value</th><th>Label</th></tr></thead><tbody><tr><td>Median sale price</td><td>${money(area.median)}</td><td>${esc(area.priceLabel)}</td></tr><tr><td>Median price per sq ft</td><td>${money(area.ppsf)}</td><td>${esc(area.priceLabel)}</td></tr><tr><td>Change vs. a year earlier</td><td>${esc(area.yoy)}</td><td>Median sale price</td></tr><tr><td>Homes sold</td><td>${area.sold}</td><td>Count in the labeled source</td></tr><tr><td>Median days on market</td><td>${area.dom}</td><td>Labeled source</td></tr></tbody></table></div><p class="cm-fine">Checked Dec. 30, 2026. Not live MLS data.</p></div></section>
     <section class="cm-section cm-section-soft" id="homes" data-section="Sample homes"><div class="cm-wrap"><div class="cm-kicker">Samples only</div><h2>Sample homes</h2><p class="cm-lead">These are labeled samples for illustration. They are not listings and not recent sales.</p><div class="cm-homes">${sampleHomes(area)}</div></div></section>
     <section class="cm-section" id="tools" data-section="Tools"><div class="cm-wrap"><div class="cm-kicker">Tools</div><h2>${esc(area.name)} lead tools</h2><div class="cm-related"><a href="${base}/tools/home-value">Instant home value</a><a href="${base}/tools/equity-report">Monthly equity report</a><a href="${base}/tools/off-market">Off-market buyer request</a></div></div></section>
     <section class="cm-section cm-section-soft" id="qa" data-section="Q&amp;A"><div class="cm-wrap"><h2>${esc(area.name)} questions</h2>${faqHtml(faqs)}</div></section>
   `;
   write(`sites/newportbeach-path/${area.slug}/index.html`, chrome({
     title: `${area.name}, Newport Beach | PropertyTrue`,
-    description: `${area.name} guide with labeled Redfin sale prices for the three months ending November 2026.`,
+    description: `${area.name} guide with a labeled sale-price median and ${area.name} lead tools.`,
     canonical: url,
     active: "overview",
     base,
