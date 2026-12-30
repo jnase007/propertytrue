@@ -16,11 +16,49 @@
   const path = (location.pathname.replace(/\/$/, "") || "/").toLowerCase();
   const page =
     path.endsWith(".html") ? path.split("/").pop() : path === "/" ? "index.html" : path;
+  document.querySelectorAll(".nav-group").forEach((group) => {
+    const button = group.querySelector(".nav-group-btn");
+    if (!button) return;
+    const setOpen = (open) => {
+      group.classList.toggle("is-open", open);
+      button.setAttribute("aria-expanded", open ? "true" : "false");
+    };
+    button.addEventListener("click", (event) => {
+      event.preventDefault();
+      const open = !group.classList.contains("is-open");
+      document.querySelectorAll(".nav-group.is-open").forEach((other) => {
+        if (other !== group) {
+          other.classList.remove("is-open");
+          const otherBtn = other.querySelector(".nav-group-btn");
+          if (otherBtn) otherBtn.setAttribute("aria-expanded", "false");
+        }
+      });
+      setOpen(open);
+    });
+    group.addEventListener("mouseenter", () => {
+      if (window.matchMedia("(min-width: 1024px)").matches) setOpen(true);
+    });
+    group.addEventListener("mouseleave", () => {
+      if (window.matchMedia("(min-width: 1024px)").matches) setOpen(false);
+    });
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape") return;
+    document.querySelectorAll(".nav-group.is-open").forEach((group) => {
+      group.classList.remove("is-open");
+      const button = group.querySelector(".nav-group-btn");
+      if (button) button.setAttribute("aria-expanded", "false");
+    });
+  });
+
   document.querySelectorAll(".nav-desktop a, .mobile-menu a").forEach((a) => {
     const href = (a.getAttribute("href") || "").replace(/^\//, "").toLowerCase();
     const isHome = (href === "" || href === "/" || href === "index.html") && (page === "index.html" || page === "/");
     const isMatch = href && page === href;
     if (isHome || isMatch) a.classList.add("is-active");
+  });
+  document.querySelectorAll(".nav-group").forEach((group) => {
+    if (group.querySelector("a.is-active")) group.classList.add("is-current");
   });
 
   // Header scroll state
@@ -90,7 +128,9 @@
 
     // Upgrade structure once: kicker + numbered links + footer note
     const shell = mobileMenu.querySelector(".container");
-    if (shell && !shell.querySelector(".mobile-menu-links")) {
+    if (shell && shell.querySelector(".nav-group")) {
+      // Audience groups stay in the drawer and open on tap.
+    } else if (shell && !shell.querySelector(".mobile-menu-links")) {
       // De-dupe by href before building (guards against stale duplicate markup)
       const seen = new Set();
       const links = Array.from(shell.querySelectorAll("a")).filter((a) => {

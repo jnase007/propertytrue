@@ -20,6 +20,7 @@ function brandBlock(href, label) {
   return `<div class="cm-brand">
         <a class="cm-brand-logo" href="/" aria-label="PropertyTrue">${logo}</a>
         <a class="cm-brand-sub" href="${href}">${label}</a>
+        <span class="cm-audience">For Homeowners</span>
       </div>`;
 }
 
@@ -33,9 +34,10 @@ for (const file of walk(ROOT)) {
   );
   text = text.replace(
     /<a class="cm-brand" href="([^"]+)"><span class="cm-wordmark">PROPERTY<span class="true">TRUE<\/span><\/span><span class="cm-brand-sub">([^<]*)<\/span><\/a>/g,
-    (_, href, label) => `<div class="cm-brand"><a class="cm-brand-logo" href="/" aria-label="PropertyTrue">${logo}</a><a class="cm-brand-sub" href="${href}">${label}</a></div>`
+    (_, href, label) => `<div class="cm-brand"><a class="cm-brand-logo" href="/" aria-label="PropertyTrue">${logo}</a><a class="cm-brand-sub" href="${href}">${label}</a>
+        <span class="cm-audience">For Homeowners</span></div>`
   );
-  text = text.replaceAll("/costamesa/costamesa.css?v=cm-25", "/costamesa/costamesa.css?v=cm-25");
+  text = text.replaceAll("/costamesa/costamesa.css?v=cm-28", "/costamesa/costamesa.css?v=cm-28");
   text = text.replaceAll("/costamesa/costamesa.js?v=cm-25", "/costamesa/costamesa.js?v=cm-25");
   if (text !== before) {
     writeFileSync(file, text);

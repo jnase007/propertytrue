@@ -85,7 +85,7 @@ for (const file of walk(ROOT)) {
     );
   }
 
-  html = html.replaceAll("/styles.css?v=footer-1", "/styles.css?v=footer-2");
+  html = html.replaceAll("/styles.css?v=audience-3", "/styles.css?v=audience-3");
   html = html.replaceAll("/costamesa/retention.js?v=ld-3", "/costamesa/retention.js?v=ld-4");
 
   if (html !== before) writeFileSync(file, html);

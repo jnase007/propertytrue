@@ -90,6 +90,14 @@ button, input, select, textarea { font: inherit; }
   text-transform: uppercase;
   font-weight: 600;
 }
+.cm-audience {
+  color: var(--navy);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+.cm-here-crumb .cm-audience { margin-right: 0.15rem; }
 .cm-nav {
   display: none;
   align-items: center;

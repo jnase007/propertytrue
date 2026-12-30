@@ -20,7 +20,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png?v=logo-vector-1" />
   <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png?v=logo-vector-1" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=logo-vector-1" />
-  <link rel="stylesheet" href="/styles.css?v=footer-2" />
+  <link rel="stylesheet" href="/styles.css?v=audience-3" />
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-XVB77V9250"></script>
 <script>
@@ -30,7 +30,7 @@
   gtag('config', 'G-XVB77V9250');
 </script>
 <script src="/analytics.js?v=ga4-1" defer></script>
-  <link rel="stylesheet" href="/footer.css?v=ft-3" />
+  <link rel="stylesheet" href="/footer.css?v=ft-4" />
 </head>
 <body>
     <a class="latest-offering-bar" href="/truestorage-menifee.html">
@@ -47,12 +47,27 @@
         <img class="brand-logo brand-logo-dark" src="/assets/PropertyTrue-Logo-Dark.svg?v=logo-vector-1" alt="" width="204" height="22" />
       </a>
                         <nav class="nav-desktop">
-        <a href="/">Home</a>
-        <a href="/track-record.html">Track Record</a>
-        <a href="/thesis.html">Thesis</a>
+        <div class="nav-group">
+          <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="navInvestors">For Investors</button>
+          <div id="navInvestors" class="nav-group-menu">
+            <a href="/truestorage-menifee.html">TrueStorage / Latest Offering</a>
+            <a href="/track-record.html">Track Record</a>
+            <a href="/thesis.html">Thesis</a>
+            <a href="/approach.html">Approach</a>
+            <a href="/network.html">Network</a>
+            <a href="/partners.html">Partners</a>
+          </div>
+        </div>
+        <div class="nav-group">
+          <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="navHomeowners">For Homeowners</button>
+          <div id="navHomeowners" class="nav-group-menu">
+            <a href="/markets">Local Markets</a>
+            <a href="/costamesa/mesa-verde/tools/home-value">Home Value Estimate</a>
+            <a href="/costamesa/mesa-verde/tools/equity-report">Monthly Equity Report</a>
+            <a href="/costamesa/mesa-verde/tools/off-market">Off-Market Buyers</a>
+          </div>
+        </div>
         <a href="/about.html">About</a>
-        <a href="/markets">Local Markets</a>
-        <a class="btn btn-outline" href="/truestorage-menifee.html">Latest Offering</a>
         <a class="btn btn-gold" href="/access.html">Contact Us</a>
       </nav>
       <button id="menuBtn" class="menu-btn" aria-label="Open menu">☰</button>
@@ -100,32 +115,46 @@
         </p>
       </div>
       <div class="footer-dirs">
-        <details class="footer-col">
-          <summary>Brand</summary>
-          <a href="/approach.html">Approach</a>
-          <a href="/network.html">Network</a>
-          <a href="/partners.html">Partners</a>
-        </details>
-        <details class="footer-col">
-          <summary>TrueStorage</summary>
-          <a href="/truestorage-menifee.html">Menifee Offering</a>
-          <a href="/truestorage-menifee-deck.html">Investor Deck</a>
-          <a href="/truestorage-returns-calculator.html">Returns Calculator</a>
-          <a href="/menifee-storage-plan.html">Storage Plan</a>
-          <a href="/ie-self-storage-market-report.html">IE Market Report</a>
-        </details>
-        <details class="footer-col">
-          <summary>TrueHold</summary>
-          <a href="/truehold-menifee.html">Menifee Concept</a>
-          <a href="/truehold-menifee-deck.html">Concept Deck</a>
-          <a href="/truehold-returns-calculator.html">Returns Calculator</a>
-        </details>
-        <details class="footer-col">
-          <summary>Homeowner Tools</summary>
-          <a href="/costamesa/mesa-verde/tools/home-value">Home Value Estimate</a>
-          <a href="/costamesa/mesa-verde/tools/equity-report">Monthly Equity Report</a>
-          <a href="/costamesa/mesa-verde/tools/off-market">Off-Market Buyers</a>
-        </details>
+        <section class="footer-audience" aria-labelledby="footer-investors-label">
+          <p class="footer-audience-label" id="footer-investors-label">For Investors</p>
+          <div class="footer-audience-cols">
+            <details class="footer-col">
+              <summary>Brand</summary>
+              <a href="/approach.html">Approach</a>
+              <a href="/network.html">Network</a>
+              <a href="/partners.html">Partners</a>
+            </details>
+            <details class="footer-col">
+              <summary>TrueStorage</summary>
+              <a href="/truestorage-menifee.html">Menifee Offering</a>
+              <a href="/truestorage-menifee-deck.html">Investor Deck</a>
+              <a href="/truestorage-returns-calculator.html">Returns Calculator</a>
+              <a href="/menifee-storage-plan.html">Storage Plan</a>
+              <a href="/ie-self-storage-market-report.html">IE Market Report</a>
+            </details>
+            <details class="footer-col">
+              <summary>TrueHold</summary>
+              <a href="/truehold-menifee.html">Menifee Concept</a>
+              <a href="/truehold-menifee-deck.html">Concept Deck</a>
+              <a href="/truehold-returns-calculator.html">Returns Calculator</a>
+            </details>
+          </div>
+        </section>
+        <section class="footer-audience" aria-labelledby="footer-homeowners-label">
+          <p class="footer-audience-label" id="footer-homeowners-label">For Homeowners</p>
+          <div class="footer-audience-cols">
+            <details class="footer-col">
+              <summary>Local Markets</summary>
+              <a href="/markets">See all 34 markets</a>
+            </details>
+            <details class="footer-col">
+              <summary>Homeowner Tools</summary>
+              <a href="/costamesa/mesa-verde/tools/home-value">Home Value Estimate</a>
+              <a href="/costamesa/mesa-verde/tools/equity-report">Monthly Equity Report</a>
+              <a href="/costamesa/mesa-verde/tools/off-market">Off-Market Buyers</a>
+            </details>
+          </div>
+        </section>
       </div>
     </div>
     <div class="footer-bottom">
@@ -140,36 +169,32 @@
 <div id="mobileMenu" class="mobile-menu">
       <div class="container mobile-cats">
         <div class="mobile-menu-kicker">Navigate</div>
-        <div class="mobile-cat-title">Brand</div>
-        <a href="/">Home</a>
+        <div class="nav-group">
+          <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="mobileInvestors">For Investors</button>
+          <div id="mobileInvestors" class="nav-group-menu">
+            <a href="/truestorage-menifee.html">TrueStorage / Latest Offering</a>
+            <a href="/track-record.html">Track Record</a>
+            <a href="/thesis.html">Thesis</a>
+            <a href="/approach.html">Approach</a>
+            <a href="/network.html">Network</a>
+            <a href="/partners.html">Partners</a>
+          </div>
+        </div>
+        <div class="nav-group">
+          <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="mobileHomeowners">For Homeowners</button>
+          <div id="mobileHomeowners" class="nav-group-menu">
+            <a href="/markets">Local Markets</a>
+            <a href="/costamesa/mesa-verde/tools/home-value">Home Value Estimate</a>
+            <a href="/costamesa/mesa-verde/tools/equity-report">Monthly Equity Report</a>
+            <a href="/costamesa/mesa-verde/tools/off-market">Off-Market Buyers</a>
+          </div>
+        </div>
         <a href="/about.html">About</a>
-        <a href="/thesis.html">Thesis</a>
-        <a href="/approach.html">Approach</a>
-        <a href="/track-record.html">Track Record</a>
-        <a href="/network.html">Network</a>
-        <a href="/partners.html">Partners</a>
-        <div class="mobile-cat-title">Local Markets</div>
-        <a class="footer-see-all" href="/markets">See all 34 markets</a>
-        <div class="mobile-cat-title">Homeowner Tools</div>
-        <a href="/costamesa/mesa-verde/tools/home-value">Home Value Estimate</a>
-        <a href="/costamesa/mesa-verde/tools/equity-report">Monthly Equity Report</a>
-        <a href="/costamesa/mesa-verde/tools/off-market">Off-Market Buyers</a>
-        <div class="mobile-cat-title">TrueStorage</div>
-        <a href="/truestorage-menifee.html">Menifee Offering</a>
-        <a href="/truestorage-menifee-deck.html">Investor Deck</a>
-        <a href="/truestorage-returns-calculator.html">Returns Calculator</a>
-        <a href="/menifee-storage-plan.html">Storage Plan</a>
-        <a href="/ie-self-storage-market-report.html">IE Market Report</a>
-        <div class="mobile-cat-title">TrueHold</div>
-        <a href="/truehold-menifee.html">Menifee Concept</a>
-        <a href="/truehold-menifee-deck.html">Concept Deck</a>
-        <a href="/truehold-returns-calculator.html">Returns Calculator</a>
-        <div class="mobile-cat-title">Operator</div>
         <a href="/access.html">Contact Us</a>
-        <a href="/privacy.html">Privacy</a>
+        <a href="/">Home</a>
       </div>
     </div>
 
-    <script src="/site.js?v=footer-3"></script>
+    <script src="/site.js?v=audience-2"></script>
 </body>
 </html>
