@@ -4272,17 +4272,32 @@ main { z-index: 0 !important; }
   color: #fff;
   background: #04183b;
 }
+.site-header,
+.nav-row,
+.nav-desktop,
+.nav-desktop .nav-group {
+  overflow: visible;
+}
+.nav-desktop .nav-group { z-index: 1200; }
 .nav-group-menu {
   display: none;
   position: absolute;
-  top: calc(100% + 0.35rem);
+  top: 100%;
   left: 0;
   min-width: 240px;
   padding: 0.45rem;
   background: #04183b;
   border: 1px solid rgba(255,255,255,0.12);
   box-shadow: 0 16px 36px rgba(4, 24, 59, 0.28);
-  z-index: 30;
+  z-index: 1200;
+}
+.nav-desktop .nav-group-menu::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -14px;
+  height: 14px;
 }
 .nav-group:hover .nav-group-menu,
 .nav-group:focus-within .nav-group-menu,
