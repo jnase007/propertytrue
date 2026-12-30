@@ -58,6 +58,7 @@ Public pages are listed at https://propertytrue.com/sitemap.xml. Public pages ar
 - [Downtown Huntington Beach](https://propertytrue.com/huntingtonbeach/downtown): Downtown Huntington Beach guide with a labeled sale-price median and lead tools.
 - [Huntington Harbour](https://propertytrue.com/huntingtonbeach/huntington-harbour): Huntington Harbour guide with a labeled sale-price median and lead tools.
 - [Seacliff](https://propertytrue.com/huntingtonbeach/seacliff): Seacliff guide with a labeled sale-price median and lead tools.
+- [Southeast Huntington Beach](https://propertytrue.com/huntingtonbeach/southeast): Southeast Huntington Beach guide with a labeled sale-price median and lead tools.
 - [Huntington Beach](https://propertytrue.com/huntingtonbeach): Huntington Beach overview, labeled area sale prices, and Huntington Beach lead tools.
 - [Laguna Niguel](https://propertytrue.com/lagunaniguel): Laguna Niguel overview, labeled area sale prices, and Laguna Niguel lead tools.
 - [Costa Mesa](https://propertytrue.com/costamesa): Costa Mesa overview, labeled late-2026 submarket prices, and all six neighborhood guides.
