@@ -26,6 +26,7 @@ import { BUENA_PARK_AREAS, BUENA_PARK_CITY } from "./buena-park.mjs";
 import { FULLERTON_AREAS, FULLERTON_CITY } from "./fullerton.mjs";
 import { BREA_AREAS, BREA_CITY } from "./brea.mjs";
 import { PLACENTIA_AREAS, PLACENTIA_CITY } from "./placentia.mjs";
+import { LA_HABRA_AREAS, LA_HABRA_CITY } from "./lahabra.mjs";
 
 const ACS = "U.S. Census Bureau, ACS 2020–2024 5-year estimates, table B25064, median gross rent. Checked Dec. 30, 2026.";
 const FEMA = "https://msc.fema.gov/portal/search";
@@ -822,6 +823,36 @@ export const CITIES = {
     lat: 33.8722,
     lon: -117.8703,
   },
+  lahabra: {
+    name: "La Habra",
+    base: "/lahabra",
+    rent: "$2,129",
+    rentNote: "La Habra city median gross rent, U.S. Census Bureau ACS 2020–2024 5-year estimates, table B25064. Margin of error ±$50. Checked Dec. 30, 2026.",
+    schools: "The City of La Habra says youth are served by La Habra City School District, Lowell Joint School District, and Fullerton Joint Union High School District. Confirm the district for the address. A city name does not assign a school.",
+    schoolLinks: [
+      ["City of La Habra schools", "https://lahabraca.gov/532/Schools"],
+      ["La Habra City School District boundaries and school locator", "https://www.lahabraschools.org/for-parents/boundaries"],
+      ["Lowell Joint school of residence", "https://www.ljsd.org/68060_3"],
+      ["Fullerton Joint Union school of residence", "https://www.fjuhsd.org/school-of-residence-information"],
+    ],
+    hoa: "HOA status varies by tract. Confirm dues and rules for the parcel.",
+    mello: "No neighborhood Mello-Roos range is published here. Check the parcel tax bill.",
+    flood: "Flood zone is a parcel fact. Check the address on the FEMA flood map.",
+    fire: "Fire-hazard zone is a parcel fact. Check the CAL FIRE map for the address.",
+    insurance: "Insurance cost depends on the parcel and the policy. This page does not publish a premium.",
+    adu: "Confirm current La Habra ADU standards with the city before designing a unit. This page does not restate a size cap that was not rechecked on the city site for this update.",
+    sb9: "Lot-split eligibility depends on the parcel and current city and state rules.",
+    str: "La Habra Municipal Code section 18.04.030 defines a short-term residential rental as the rental of a residential dwelling unit by the owner for a continuous period of 30 days or less. Table 18.06.040.A lists short-term residential rentals as not permitted in the zones shown on that matrix. Ordinance 1836, passed August 16, 2021, amended sections 18.04.030 and 18.06.040 for short-term residential rentals. Confirm the current rule for the address with the city before renting.",
+    rulesLinks: [
+      ["La Habra land-use matrix, section 18.06.040", "https://ecode360.com/42846496"],
+      ["La Habra zoning definitions, section 18.04.030", "https://ecode360.com/42846410"],
+    ],
+    commute: "This page does not publish one drive time. Open directions for the address.",
+    pipeline: "No neighborhood-wide development count is published here. Check the La Habra planning docket.",
+    priceNote: "La Habra figures are the labeled medians already published on each page. Not live MLS data.",
+    lat: 33.9319,
+    lon: -117.9462,
+  },
 };
 
 const NOTES = {
@@ -1054,6 +1085,7 @@ export function allPages() {
     ...marketPages("fullerton", FULLERTON_AREAS, "fullerton-path", CITIES.fullerton),
     ...marketPages("brea", BREA_AREAS, "brea-path", CITIES.brea),
     ...marketPages("placentia", PLACENTIA_AREAS, "placentia-path", CITIES.placentia),
+    ...marketPages("lahabra", LA_HABRA_AREAS, "lahabra-path", CITIES.lahabra),
   ];
 }
 
@@ -1090,6 +1122,7 @@ export function cityMedian(cityKey) {
     fullerton: FULLERTON_CITY,
     brea: BREA_CITY,
     placentia: PLACENTIA_CITY,
+    lahabra: LA_HABRA_CITY,
   };
   return map[cityKey] || null;
 }
