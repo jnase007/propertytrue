@@ -1,5 +1,3 @@
-[Latest Offering TrueStorage Menifee — Self-Storage Co-Invest · Menifee / Inland Empire View property](https://propertytrue.com/truestorage-menifee.html)
-
 [Property True](https://propertytrue.com/)
 
 [Home](https://propertytrue.com/)
@@ -10,21 +8,23 @@
 
 [About](https://propertytrue.com/about.html)
 
-[Latest Offering](https://propertytrue.com/truestorage-menifee.html)
+[Local Markets](https://propertytrue.com/costamesa)
+
+[TrueStorage](https://propertytrue.com/truestorage-menifee.html)
 
 [Contact Us](https://propertytrue.com/access.html)
 
-Co-Invest Plan · TrueStorage
+Planning concept · TrueStorage
 
 # TrueStorage Menifee *land + ~10,000 sq ft ground-up.*
 
-Working name for Property True’s first self-storage co-invest chapter: principal land posture, a compact modern facility in the Menifee / Inland Empire corridor, and a calm, elevated design language built for investor conversations and long-term operations.
+Working name for Property True’s first self-storage chapter: a compact modern facility concept in the Menifee / Inland Empire corridor, and a calm, elevated design language for long-term operations.
 
-This page is a planning overview for relationship and diligence context only. It is
+This page is a planning overview for educational context. It is
 
 **not**
 
-an offer to sell securities or a solicitation. Land cost, equity size, debt terms, preferred returns, IRR, MOIC, unit rents as underwriting targets, and minimum investment — if any — are shared only in private materials.
+an offer or solicitation of securities. Project costs, financing, and any investment terms are not published on this page.
 
 TrueStorage Menifee self-storage concept exterior and drive aisle
 
@@ -34,7 +34,7 @@ Named Concept
 
 ### TrueStorage Menifee
 
-Brand family: **TrueStorage**. First site working name: **TrueStorage Menifee**. A compact, modern self-storage facility for disciplined Inland Empire entry — land, entitlement, design, construction, and lease-up with an operator-aware co-invest posture.
+Brand family: **TrueStorage**. First site working name: **TrueStorage Menifee**. A compact, modern self-storage facility concept for the Inland Empire — land, entitlement, design, construction, and lease-up.
 
 Project Name
 
@@ -56,19 +56,19 @@ Strategy
 
 Land · Ground-Up
 
-Public Role
+Status
 
-Principal · Co-Invest
+Planning
 
 Aerial framing for TrueStorage campus concept
 
 Why This Plan
 
-### Storage-forward. Market-led. Pitch-ready.
+### Storage-forward. Market-led.
 
 Property True’s forward thesis is self-storage. Menifee sits in one of Southern California’s faster-growing inland corridors — household formation, relative housing affordability versus coastal counties, and Inland Empire expansion support demand when site selection and supply discipline are right.
 
-~10,000 sq ft is intentionally right-sized for a first principal storage chapter: real enough to operate, disciplined enough to underwrite carefully. Principal land investment; co-invest structure for the vertical as partners fit.
+~10,000 sq ft is a compact first-chapter size: large enough to operate, small enough to study carefully. This page does not describe a capital raise.
 
 Name & Identity
 
@@ -80,13 +80,13 @@ Name & Identity
 
 ### Brand line
 
-**TrueStorage** — “Secure space. Clear process. True stewardship.” Investor-facing: principal-led ground-up storage with operator-aware execution.
+**TrueStorage** — “Secure space. Clear process. True stewardship.” The public description is a principal-led ground-up storage concept with operator-aware execution.
 
 02
 
 ### Personality
 
-Calm, elevated, modern — not orange big-box. More private club + clean industrial than discount warehouse. Designed to photograph well for decks and site tours.
+Calm, elevated, modern — not orange big-box. More private club + clean industrial than discount warehouse. Designed to read clearly from the street and in photography.
 
 03
 
@@ -96,9 +96,9 @@ Master brand **TrueStorage** + market suffix: TrueStorage Menifee, TrueStorage P
 
 04
 
-### Why it fits the pitch
+### Why the name fits
 
-Easy to say, serious enough for accredited capital conversations, consumer-clear for lease-up, and aligned with Property True’s blue classic identity.
+Easy to say, consumer-clear for lease-up, and aligned with Property True’s blue classic identity.
 
 Design Language
 
@@ -150,11 +150,11 @@ Exterior / Curb
 
 ### Looks intentional from the street.
 
-Investors should feel “institutional discipline, local scale.” Residents should feel “safe, modern, easy.” That dual read is the design job.
+The property should feel intentional from the street. Residents should feel the site is safe, modern, and easy to use.
 
 **Design brief (one line):**
 
-A calm blue-and-concrete storage campus that looks more Property True than big-box — compact ~10k sq ft, drought-smart landscape, digital-first operations, photographable for investor decks.
+A calm blue-and-concrete storage campus that looks more Property True than big-box — compact ~10k sq ft, drought-smart landscape, and digital-first operations.
 
 Market Thesis
 
@@ -184,7 +184,7 @@ High homeownership, family-oriented demographics, vehicle storage needs, and sma
 
 ### Digital leasing economics
 
-Modern storage operates with strong digital acquisition, dynamic pricing, and lean staffing models — a cleaner operational narrative for a capital-brand co-GP / principal structure.
+Modern storage operates with strong digital acquisition, dynamic pricing, and lean staffing models — a cleaner operational narrative for a professionally managed storage property.
 
 Self-storage materials and unit corridor detail
 
@@ -256,9 +256,9 @@ What Stays Private
 
 ### Off this page on purpose
 
-Purchase price targets · equity raise size · debt terms · preferred coupon · investor min · projected IRR / MOIC · unit-level rent roll as underwriting · promote splits · full pro forma.
+Project costs, financing, unit-level underwriting, and any investment terms.
 
-Those items live in private investor materials only — if and when a qualified conversation warrants them.
+Those items are not published on this website.
 
 Risks (Plain Language)
 
@@ -316,9 +316,9 @@ D
 
 ### Private underwriting room
 
-Build full sources & uses, construction budget ranges, and sensitivity cases for qualified partners only.
+Study construction feasibility privately before any later conversation.
 
-If you are an operator, land source, or known investor relationship and this corridor is relevant — start with a direct conversation.
+If you are an operator, land source, or other counterparty and this corridor is relevant, start with a direct conversation.
 
 [Contact Us](https://propertytrue.com/access.html)
 
@@ -346,11 +346,7 @@ Private real estate capital for operators and investors. Direct relationships.
 
 #### TrueStorage
 
-[Menifee Offering](https://propertytrue.com/truestorage-menifee.html)
-
-[Investor Deck](https://propertytrue.com/truestorage-menifee-deck.html)
-
-[Returns Calculator](https://propertytrue.com/truestorage-returns-calculator.html)
+[Menifee Concept](https://propertytrue.com/truestorage-menifee.html)
 
 [Storage Plan](https://propertytrue.com/menifee-storage-plan.html)
 
@@ -360,19 +356,45 @@ Private real estate capital for operators and investors. Direct relationships.
 
 [Menifee Concept](https://propertytrue.com/truehold-menifee.html)
 
-[Concept Deck](https://propertytrue.com/truehold-menifee-deck.html)
-
-[Returns Calculator](https://propertytrue.com/truehold-returns-calculator.html)
-
 #### Operator
 
 [Contact](https://propertytrue.com/access.html)
 
 [Privacy](https://propertytrue.com/privacy.html)
 
-**©  Property True.** General information only. Not an offer to sell securities. Private placements, if any, are made only through confidential documents to qualified investors. Real estate involves risk, including loss of principal. Not investment, legal, or tax advice.
+[Terms of Use](https://propertytrue.com/terms.html)
 
-· [Privacy](https://propertytrue.com/privacy.html) · [Do Not Sell or Share My Personal Information](https://propertytrue.com/privacy.html#do-not-sell) · [Accessibility](https://propertytrue.com/accessibility.html)
+[Disclosures](https://propertytrue.com/disclosures.html)
+
+#### Local Markets
+
+[Costa Mesa](https://propertytrue.com/costamesa)
+
+[Irvine](https://propertytrue.com/irvine)
+
+[Newport Beach](https://propertytrue.com/newportbeach)
+
+[Laguna Niguel](https://propertytrue.com/lagunaniguel)
+
+[Laguna Niguel](https://propertytrue.com/lagunaniguel)
+
+#### Homeowner Tools
+
+[Home Value Estimate](https://propertytrue.com/costamesa/mesa-verde/tools/home-value)
+
+[Monthly Equity Report](https://propertytrue.com/costamesa/mesa-verde/tools/equity-report)
+
+[Off-Market Buyers](https://propertytrue.com/costamesa/mesa-verde/tools/off-market)
+
+**©  Property True.** Operated by [LEGAL ENTITY NAME — TO CONFIRM]. Business address: [BUSINESS ADDRESS — TO CONFIRM].
+
+**No offer or solicitation.** This website is general information only. Nothing on this site is an offer to sell, or a solicitation of an offer to buy, any security or investment. There are no public offerings on this site. Any future private placement, if one is made, would be made only through confidential documents in a direct relationship, and only as permitted by applicable law.
+
+**Forward-looking statements.** Descriptions of plans, markets, concepts, or possible projects are forward-looking. They may not occur. Markets, costs, timing, and outcomes can differ from any discussion on this site.
+
+**No investment advice.** Nothing on this site is investment, legal, tax, or accounting advice. Real estate involves risk, including loss of principal. Read the [Disclosures](https://propertytrue.com/disclosures.html) and the draft [Terms of Use](https://propertytrue.com/terms.html).
+
+· [Privacy](https://propertytrue.com/privacy.html) · [Terms of Use](https://propertytrue.com/terms.html) · [Disclosures](https://propertytrue.com/disclosures.html) · [Do Not Sell or Share My Personal Information](https://propertytrue.com/privacy.html#do-not-sell) · [Accessibility](https://propertytrue.com/accessibility.html)
 
 [Equal Housing Opportunity](https://propertytrue.com/privacy.html)
 
@@ -394,13 +416,25 @@ Brand
 
 [Partners](https://propertytrue.com/partners.html)
 
+Local Markets
+
+[Costa Mesa](https://propertytrue.com/costamesa)
+
+[Irvine](https://propertytrue.com/irvine)
+
+[Newport Beach](https://propertytrue.com/newportbeach)
+
+Homeowner Tools
+
+[Home Value Estimate](https://propertytrue.com/costamesa/mesa-verde/tools/home-value)
+
+[Monthly Equity Report](https://propertytrue.com/costamesa/mesa-verde/tools/equity-report)
+
+[Off-Market Buyers](https://propertytrue.com/costamesa/mesa-verde/tools/off-market)
+
 TrueStorage
 
-[Menifee Offering](https://propertytrue.com/truestorage-menifee.html)
-
-[Investor Deck](https://propertytrue.com/truestorage-menifee-deck.html)
-
-[Returns Calculator](https://propertytrue.com/truestorage-returns-calculator.html)
+[Menifee Concept](https://propertytrue.com/truestorage-menifee.html)
 
 [Storage Plan](https://propertytrue.com/menifee-storage-plan.html)
 
@@ -410,14 +444,14 @@ TrueHold
 
 [Menifee Concept](https://propertytrue.com/truehold-menifee.html)
 
-[Concept Deck](https://propertytrue.com/truehold-menifee-deck.html)
-
-[Returns Calculator](https://propertytrue.com/truehold-returns-calculator.html)
-
 Operator
 
 [Contact Us](https://propertytrue.com/access.html)
 
 [Privacy](https://propertytrue.com/privacy.html)
+
+[Terms of Use](https://propertytrue.com/terms.html)
+
+[Disclosures](https://propertytrue.com/disclosures.html)
 
 Canonical URL: https://propertytrue.com/menifee-storage-plan.html

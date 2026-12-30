@@ -79,7 +79,7 @@ Recommended path when ready:
 1. Keep `propertytrue.com` as marketing/principal brand (this repo / Pages)
 2. Add `app.propertytrue.com` (or `/app`) for investor/operator logins
 3. Stack candidates: **Clerk or Supabase Auth** + Next.js/Vercel (or similar) for portal
-4. Portal features later: private materials, deal rooms, CRM-linked profiles — invitation only
+4. Portal features later: private materials, invitation-only workspaces, CRM-linked profiles
 5. No public marketplace board; login != open deal shopping
 
 v1 does **not** include auth, accounts, or document vaults. Form remains the only intake.

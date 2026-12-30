@@ -324,6 +324,10 @@ for (const pathname of sitemapPaths()) {
   ) {
     continue;
   }
+  // Community hubs live under /sites and are not root HTML files.
+  if (pathname !== "/" && !pathname.endsWith(".html")) {
+    continue;
+  }
   const file = fileForPath(pathname);
   const html = readFileSync(join(ROOT, file), "utf8");
   const pageUrl = pathname === "/" ? `${ORIGIN}/` : `${ORIGIN}${pathname}`;
@@ -333,13 +337,9 @@ for (const pathname of sitemapPaths()) {
 const otherValid = [
   "/index.html",
   "/404.html",
-  "/truestorage-returns-calculator.html",
   "/truehold-menifee.html",
-  "/truehold-menifee-deck.html",
-  "/truehold-returns-calculator.html",
   "/trustorage-menifee.html",
-  "/trustorage-menifee-deck.html",
-  "/trustorage-returns-calculator.html",
+  "/thanks.html",
 ];
 
 const markdown404 = `# Page not found

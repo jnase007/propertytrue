@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Request Access — Property True</title>
-  <meta name="description" content="Request a private conversation with Property True." />
+  <title>Request a Conversation — Property True</title>
+  <meta name="description" content="Request a general conversation with Property True." />
   <link rel="canonical" href="https://propertytrue.com/access.html" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Request Access — Property True" />
-  <meta property="og:description" content="Request a private conversation with Property True." />
+  <meta property="og:description" content="Request a general conversation with Property True." />
   <meta property="og:url" content="https://propertytrue.com/access.html" />
   <meta property="og:image" content="https://propertytrue.com/assets/hero-storage.jpg" />
   <script type="application/ld+json">
@@ -33,13 +33,6 @@
   <link rel="stylesheet" href="/styles.css?v=footer-1" />
 </head>
 <body>
-    <a class="latest-offering-bar" href="/truestorage-menifee.html">
-    <span class="latest-offering-inner container">
-      <span class="latest-offering-label"><span class="latest-offering-dot" aria-hidden="true"></span> Latest Offering</span>
-      <span class="latest-offering-title">TrueStorage Menifee — Self-Storage Co-Invest · Menifee / Inland Empire</span>
-      <span class="latest-offering-cta">View property <span aria-hidden="true">→</span></span>
-    </span>
-  </a>
 <header class="site-header">
     <div class="container nav-row">
       <a class="brand" href="/" aria-label="Property True">
@@ -52,7 +45,7 @@
         <a href="/thesis.html">Thesis</a>
         <a href="/about.html">About</a>
         <a href="/costamesa">Local Markets</a>
-        <a class="btn btn-outline" href="/truestorage-menifee.html">Latest Offering</a>
+        <a class="btn btn-outline" href="/truestorage-menifee.html">TrueStorage</a>
         <a class="btn btn-gold is-active" href="/access.html">Contact Us</a>
       </nav>
       <button id="menuBtn" class="menu-btn" aria-label="Open menu">☰</button>
@@ -64,7 +57,7 @@
       <div class="container reveal">
         <div class="kicker">Private Access</div>
         <h1>Request a conversation.</h1>
-        <p>Share a bit of context. If there is mutual fit, you will hear back directly. This form is not an investment application and not an offer of securities.</p>
+        <p>Share a bit of context. If there is mutual fit, you will hear back directly. This form is a general conversation request. It is not an investment application.</p>
       </div>
     </section>
     <section class="section section-soft">
@@ -85,10 +78,13 @@
           </div>
         </div>
 
-        <form id="accessForm" class="form-card reveal" action="https://formsubmit.co/ajax/justin@brandastic.com" method="POST">
-          <input type="hidden" name="_subject" value="PropertyTrue — private access request" />
+                <form id="accessForm" class="form-card reveal" data-conversation-form action="https://formsubmit.co/justin@brandastic.com" method="POST">
+          <input type="hidden" name="_subject" value="PropertyTrue — conversation request" />
           <input type="hidden" name="_template" value="table" />
-          <input type="hidden" name="_captcha" value="false" />
+          <input type="hidden" name="_next" id="formNext" value="https://propertytrue.com/thanks.html" />
+          <input type="hidden" name="consent_text_version" value="2026-12-30-v1" />
+          <input type="hidden" name="page" id="formPage" value="/access.html" />
+          <input type="hidden" name="consent_text" value="I agree that Property True may contact me about this request. See the Privacy Policy." />
           <input type="text" name="_honey" class="hidden" tabindex="-1" autocomplete="off" />
           <div class="form-grid two">
             <div>
@@ -104,49 +100,31 @@
               <input id="phone" name="phone" autocomplete="tel" placeholder="Optional" />
             </div>
             <div>
-              <label for="role">I am a… *</label>
+              <label for="role">Role *</label>
               <select id="role" required name="role">
                 <option value="">Select</option>
-                <option>Accredited Investor</option>
-                <option>Family Office / Principal</option>
-                <option>Operator / Sponsor Partner</option>
-                <option>Advisor / Other</option>
-              </select>
-            </div>
-            <div>
-              <label for="interest">Primary Interest</label>
-              <select id="interest" name="interest">
-                <option>Self-Storage</option>
-                <option>Multifamily</option>
-                <option>Capital Partnership Opportunities</option>
-                <option>Operator Collaboration</option>
-                <option>General Relationship</option>
-              </select>
-            </div>
-            <div>
-              <label for="check">Typical Check Size (if investor)</label>
-              <select id="check" name="check">
-                <option>Prefer not to say</option>
-                <option>$50k–$100k</option>
-                <option>$100k–$250k</option>
-                <option>$250k–$500k</option>
-                <option>$500k+</option>
-                <option>N/A — Operator / Partner</option>
+                <option>Operator</option>
+                <option>Advisor</option>
+                <option>Partner</option>
+                <option>Other</option>
               </select>
             </div>
           </div>
           <div style="margin-top:1rem;">
-            <label for="note">Note</label>
-            <textarea id="note" name="note" rows="4" placeholder="Optional context on goals, markets, or partnership interest"></textarea>
+            <label for="message">Message *</label>
+            <textarea id="message" required name="message" rows="4" placeholder="What would you like to discuss?"></textarea>
           </div>
           <label class="checkbox" style="margin-top:1rem;">
-            <input required type="checkbox" name="ack" value="yes" />
-            <span>i understand this is a private conversation request only — not an offer of securities.</span>
+            <input required type="checkbox" name="consent_contact" value="yes" />
+            <span>I agree that Property True may contact me about this request. See the <a href="/privacy.html">Privacy Policy</a>.</span>
+          </label>
+          <label class="checkbox" style="margin-top:0.75rem;">
+            <input type="checkbox" name="updates_opt_in" value="yes" />
+            <span>Optional: I would like occasional updates from Property True. This is not required to submit this request.</span>
           </label>
           <button type="submit" id="submitBtn" class="btn btn-gold" style="margin-top:1.2rem;">Submit Request</button>
-          <p id="formSuccess" class="form-msg ok hidden">Received. If there is mutual fit, you will hear back directly.</p>
           <p id="formError" class="form-msg err hidden">Something went wrong. Email justin@brandastic.com directly and we will follow up.</p>
-          <p class="fineprint" style="margin-top:1.1rem;">Prefer email? Write directly to justin@brandastic.com.</p>
+          <p class="fineprint" style="margin-top:1.1rem;">Prefer email? Write directly to justin@brandastic.com. This form is a general conversation request. It is not an investment application.</p>
         </form>
       </div>
     </section>
@@ -171,22 +149,20 @@
           </div>
           <div class="footer-col">
             <h4>TrueStorage</h4>
-            <a href="/truestorage-menifee.html">Menifee Offering</a>
-            <a href="/truestorage-menifee-deck.html">Investor Deck</a>
-            <a href="/truestorage-returns-calculator.html">Returns Calculator</a>
+            <a href="/truestorage-menifee.html">Menifee Concept</a>
             <a href="/menifee-storage-plan.html">Storage Plan</a>
             <a href="/ie-self-storage-market-report.html">IE Market Report</a>
           </div>
           <div class="footer-col">
             <h4>TrueHold</h4>
             <a href="/truehold-menifee.html">Menifee Concept</a>
-            <a href="/truehold-menifee-deck.html">Concept Deck</a>
-            <a href="/truehold-returns-calculator.html">Returns Calculator</a>
           </div>
           <div class="footer-col">
             <h4>Operator</h4>
             <a href="/access.html">Contact</a>
             <a href="/privacy.html">Privacy</a>
+            <a href="/terms.html">Terms of Use</a>
+            <a href="/disclosures.html">Disclosures</a>
           </div>
           <div class="footer-col">
             <h4>Local Markets</h4>
@@ -206,8 +182,13 @@
       </div>
       <div class="footer-bottom">
         <div>
-          <p class="legal-copy"><strong>© <span id="year"></span> Property True.</strong> General information only. Not an offer to sell securities. Private placements, if any, are made only through confidential documents to qualified investors. Real estate involves risk, including loss of principal. Not investment, legal, or tax advice.</p>
-          <p class="footer-admin-link"><a href="/admin">Admin</a> · <a href="/privacy.html">Privacy</a> · <a href="/privacy.html#do-not-sell">Do Not Sell or Share My Personal Information</a> · <a href="/accessibility.html">Accessibility</a></p>
+          <div class="footer-disclosures">
+          <p class="legal-copy"><strong>© <span id="year"></span> Property True.</strong> Operated by [LEGAL ENTITY NAME — TO CONFIRM]. Business address: [BUSINESS ADDRESS — TO CONFIRM].</p>
+          <p class="legal-copy"><strong>No offer or solicitation.</strong> This website is general information only. Nothing on this site is an offer to sell, or a solicitation of an offer to buy, any security or investment. There are no public offerings on this site. Any future private placement, if one is made, would be made only through confidential documents in a direct relationship, and only as permitted by applicable law.</p>
+          <p class="legal-copy"><strong>Forward-looking statements.</strong> Descriptions of plans, markets, concepts, or possible projects are forward-looking. They may not occur. Markets, costs, timing, and outcomes can differ from any discussion on this site.</p>
+          <p class="legal-copy"><strong>No investment advice.</strong> Nothing on this site is investment, legal, tax, or accounting advice. Real estate involves risk, including loss of principal. Read the <a href="/disclosures.html">Disclosures</a> and the draft <a href="/terms.html">Terms of Use</a>.</p>
+        </div>
+          <p class="footer-admin-link"><a href="/admin">Admin</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms of Use</a> · <a href="/disclosures.html">Disclosures</a> · <a href="/privacy.html#do-not-sell">Do Not Sell or Share My Personal Information</a> · <a href="/accessibility.html">Accessibility</a></p>
         </div>
         <a class="footer-eho" href="/privacy.html">
           <img src="/assets/equal-housing-opportunity.svg" alt="" width="32" height="32" />
@@ -236,21 +217,19 @@
         <a href="/costamesa/mesa-verde/tools/equity-report">Monthly Equity Report</a>
         <a href="/costamesa/mesa-verde/tools/off-market">Off-Market Buyers</a>
         <div class="mobile-cat-title">TrueStorage</div>
-        <a href="/truestorage-menifee.html">Menifee Offering</a>
-        <a href="/truestorage-menifee-deck.html">Investor Deck</a>
-        <a href="/truestorage-returns-calculator.html">Returns Calculator</a>
+        <a href="/truestorage-menifee.html">Menifee Concept</a>
         <a href="/menifee-storage-plan.html">Storage Plan</a>
         <a href="/ie-self-storage-market-report.html">IE Market Report</a>
         <div class="mobile-cat-title">TrueHold</div>
         <a href="/truehold-menifee.html">Menifee Concept</a>
-        <a href="/truehold-menifee-deck.html">Concept Deck</a>
-        <a href="/truehold-returns-calculator.html">Returns Calculator</a>
         <div class="mobile-cat-title">Operator</div>
         <a href="/access.html">Contact Us</a>
         <a href="/privacy.html">Privacy</a>
+        <a href="/terms.html">Terms of Use</a>
+        <a href="/disclosures.html">Disclosures</a>
       </div>
     </div>
 
-    <script src="/site.js?v=copy-clean-1"></script>
+    <script src="/site.js?v=compliance-1"></script>
 </body>
 </html>
