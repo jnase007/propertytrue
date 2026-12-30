@@ -24,6 +24,7 @@ import { LOS_ALAMITOS_AREAS, LOS_ALAMITOS_CITY } from "./los-alamitos.mjs";
 import { CYPRESS_AREAS, CYPRESS_CITY } from "./cypress.mjs";
 import { BUENA_PARK_AREAS, BUENA_PARK_CITY } from "./buena-park.mjs";
 import { FULLERTON_AREAS, FULLERTON_CITY } from "./fullerton.mjs";
+import { BREA_AREAS, BREA_CITY } from "./brea.mjs";
 
 const ACS = "U.S. Census Bureau, ACS 2020–2024 5-year estimates, table B25064, median gross rent. Checked Dec. 30, 2026.";
 const FEMA = "https://msc.fema.gov/portal/search";
@@ -761,6 +762,35 @@ export const CITIES = {
     lat: 33.8704,
     lon: -117.9242,
   },
+  brea: {
+    name: "Brea",
+    base: "/brea",
+    rent: "$2,397",
+    rentNote: "Brea city median gross rent, U.S. Census Bureau ACS 2020–2024 5-year estimates, table B25064. Margin of error ±$82. Checked Dec. 30, 2026.",
+    schools: "The City of Brea says Brea Olinda Unified serves most of the city. Students west of Puente Avenue to the Brea city limits are served by Fullerton Joint Union High School District and La Habra City School District for kindergarten through eighth grade. Some students south of Imperial Highway and east of Placentia Avenue are served by Placentia-Yorba Linda Unified. Confirm the district for the address. A city name does not assign a school.",
+    schoolLinks: [
+      ["City of Brea schools", "https://cityofbrea.gov/484/Brea-Schools"],
+      ["Brea Olinda Unified enrollment and school locator", "https://enrollment.bousd.us/"],
+    ],
+    hoa: "HOA status varies by tract. Confirm dues and rules for the parcel.",
+    mello: "No neighborhood Mello-Roos range is published here. Check the parcel tax bill.",
+    flood: "Flood zone is a parcel fact. Check the address on the FEMA flood map.",
+    fire: "Fire-hazard zone is a parcel fact. Check the CAL FIRE map for the address.",
+    insurance: "Insurance cost depends on the parcel and the policy. This page does not publish a premium.",
+    adu: "Confirm current Brea ADU standards with the city before designing a unit. This page does not restate a size cap that was not rechecked on the city site for this update.",
+    sb9: "Lot-split eligibility depends on the parcel and current city and state rules.",
+    str: "Brea Municipal Code chapter 5.32, added by Ordinance 1270 on January 20, 2026, authorizes a pilot short-term rental program that expires December 31, 2029. A short-term rental is a privately owned residential dwelling offered for 30 consecutive nights or less. The city licenses no more than 100 short-term rentals: 25 in the northwest sector, 50 in the southwest sector, and 25 in the east sector, issued by lottery within each sector. The applicant must be the owner. Accessory dwelling units, junior accessory dwelling units, and recreational vehicles are ineligible. A license requires a city business license, transient occupancy tax compliance, a building and fire inspection, and liability insurance of at least $1,000,000. The city lists a 10% transient occupancy tax. Chapter 20.71 still prohibits short-term residential rentals of less than 30 consecutive days. Confirm current license availability and any HOA rules with the city before renting.",
+    rulesLinks: [
+      ["City of Brea short-term rentals", "https://www.cityofbrea.gov/1844/Short-Term-Rental"],
+      ["Brea City Code chapter 5.32", "https://ecode360.com/48564143"],
+      ["Brea City Code chapter 20.71", "https://ecode360.com/47195797"],
+    ],
+    commute: "This page does not publish one drive time. Open directions for the address.",
+    pipeline: "No neighborhood-wide development count is published here. Check the Brea planning docket.",
+    priceNote: "Brea figures are the labeled medians already published on each page. Not live MLS data.",
+    lat: 33.9167,
+    lon: -117.9001,
+  },
 };
 
 const NOTES = {
@@ -991,6 +1021,7 @@ export function allPages() {
     ...marketPages("cypress", CYPRESS_AREAS, "cypress-path", CITIES.cypress),
     ...marketPages("buenapark", BUENA_PARK_AREAS, "buenapark-path", CITIES.buenapark),
     ...marketPages("fullerton", FULLERTON_AREAS, "fullerton-path", CITIES.fullerton),
+    ...marketPages("brea", BREA_AREAS, "brea-path", CITIES.brea),
   ];
 }
 
@@ -1025,6 +1056,7 @@ export function cityMedian(cityKey) {
     cypress: CYPRESS_CITY,
     buenapark: BUENA_PARK_CITY,
     fullerton: FULLERTON_CITY,
+    brea: BREA_CITY,
   };
   return map[cityKey] || null;
 }
