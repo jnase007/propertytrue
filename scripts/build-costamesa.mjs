@@ -842,7 +842,7 @@ writeFile("sites/costamesa-path/index.html", `<!DOCTYPE html>
     <section class="cm-section cm-section-soft" id="overview" data-section="Overview"><div class="cm-wrap cm-prose"><div class="cm-kicker">City overview</div><h2>Costa Mesa at a glance</h2><p>Costa Mesa is an Orange County city between Newport Beach, Santa Ana, Irvine, and Huntington Beach. The city history page says it incorporated in 1953. This hub groups the city into six submarkets used in Justin Nassie’s late-2026 research: Eastside, Mesa Verde, Westside, South Coast Metro, Central and SoBeCa, and College Park and Mesa del Mar.</p><p>All six neighborhood guides are live: Eastside, Mesa Verde, Westside, South Coast Metro, Central and SoBeCa, and College Park and Mesa del Mar. Market figures below are approximate list-price benchmarks, not live MLS data.</p><p>Source: <a href="https://www.costamesaca.gov/community/about/history">City of Costa Mesa history</a>. Price source: Justin Nassie neighborhood research, compiled Dec. 29, 2026.</p></div></section>
     <section class="cm-section cm-section-soft" id="market" data-section="Market"><div class="cm-wrap"><div class="cm-kicker">Market snapshot</div><h2>Costa Mesa submarkets, late 2026</h2>${marketTable()}</div></section>
     <section class="cm-section" id="submarkets" data-section="Submarkets"><div class="cm-wrap"><div class="cm-kicker">Neighborhoods</div><h2>Costa Mesa submarkets</h2><div class="cm-hood-grid">${NEIGHBORHOODS.map(hubCard).join("")}</div></div></section>
-    <section class="cm-section" id="siblings" data-section="Markets"><div class="cm-wrap"><div class="cm-kicker">Nearby markets</div><h2>Sibling markets</h2><div class="cm-related"><a href="/irvine">Irvine</a><span>Newport Beach, coming soon</span></div></div></section>
+    <section class="cm-section" id="siblings" data-section="Markets"><div class="cm-wrap"><div class="cm-kicker">Nearby markets</div><h2>Sibling markets</h2><div class="cm-related"><a href="/irvine">Irvine</a><a href="/newportbeach">Newport Beach</a></div></div></section>
     <section class="cm-section cm-section-soft" id="qa" data-section="Q&amp;A"><div class="cm-wrap"><h2>Costa Mesa questions</h2>${faqHtml(hubFaqsLive)}</div></section>
     <section class="cm-section cm-section-soft" id="tools" data-section="Tools"><div class="cm-wrap"><div class="cm-kicker">Tools</div><h2>Costa Mesa lead tools</h2><div class="cm-related"><a href="/costamesa/mesa-verde/tools/home-value">Instant home value</a><a href="/costamesa/mesa-verde/tools/equity-report">Monthly equity report</a><a href="/costamesa/mesa-verde/tools/off-market">Off-market buyer request</a></div></div></section>
     <section class="cm-section" id="alerts-bottom" data-section="Listing alerts"><div class="cm-wrap"><div class="cm-kicker">Listing alerts</div><h2>Get new listings</h2>${compactAlert("Costa Mesa")}</div></section>
@@ -864,7 +864,7 @@ writeFile("sites/costamesa-path/index.html", `<!DOCTYPE html>
           <h2>PropertyTrue</h2>
           <ul>
             <li><a href="/irvine">Irvine</a></li>
-            <li>Newport Beach, coming soon</li>
+            <li><a href="/newportbeach">Newport Beach</a></li>
             <li><a href="https://propertytrue.com/">Investor site</a></li>
             <li><a href="https://propertytrue.com/privacy.html">Privacy</a></li>
             <li><a href="mailto:justin@brandastic.com">justin@brandastic.com</a></li>

@@ -153,7 +153,7 @@ function chrome({ title, description, canonical, active, main, schema, base = "/
           <h2>Markets</h2>
           <ul>
             <li><a href="/costamesa">Costa Mesa</a></li>
-            <li>Newport Beach, coming soon</li>
+            <li><a href="/newportbeach">Newport Beach</a></li>
             <li><a href="https://propertytrue.com/">Investor site</a></li>
             <li><a href="https://propertytrue.com/privacy.html">Privacy</a></li>
           </ul>
@@ -374,7 +374,7 @@ const hubMain = `
     <section class="cm-section cm-section-soft" id="overview" data-section="Overview"><div class="cm-wrap cm-prose"><div class="cm-kicker">City overview</div><h2>Irvine at a glance</h2><p>Irvine is a planned Orange County city organized into villages, which the city also calls planning areas. This hub covers seven well-known villages: Woodbridge, Northwood, Turtle Rock, University Park, Great Park, Portola Springs, and Quail Hill.</p><p>Redfin’s Irvine page, checked Dec. 30, 2026, lists a median sale price of ${money(IRVINE_CITY.median)} for all home types over the three months ending November 2026, ${IRVINE_CITY.yoy} from a year earlier. Median price per square foot was ${money(IRVINE_CITY.ppsf)}. Homes sold in a median of ${IRVINE_CITY.dom} days. ${IRVINE_CITY.soldNovember} homes sold in November 2026. Sale-to-list was ${IRVINE_CITY.saleToList}.</p><p>Sources: <a href="https://www.redfin.com/city/9361/CA/Irvine/housing-market">Redfin Irvine housing market</a>. Village planning areas: <a href="https://gis.cityofirvine.org/pdf/Map%20Gallery/PlanningAreas_11x17_landscape_20190401.pdf">City of Irvine planning areas map</a>.</p></div></section>
     <section class="cm-section cm-section-soft" id="market" data-section="Market"><div class="cm-wrap"><div class="cm-kicker">Market snapshot</div><h2>Irvine villages, three months ending November 2026</h2>${marketTable()}</div></section>
     <section class="cm-section" id="submarkets" data-section="Submarkets"><div class="cm-wrap"><div class="cm-kicker">Villages</div><h2>Irvine submarkets</h2><div class="cm-hood-grid">${villageCards()}</div></div></section>
-    <section class="cm-section cm-section-soft" id="siblings" data-section="Markets"><div class="cm-wrap"><div class="cm-kicker">Nearby markets</div><h2>Sibling markets</h2><div class="cm-related"><a href="/costamesa">Costa Mesa</a><span>Newport Beach, coming soon</span></div></div></section>
+    <section class="cm-section cm-section-soft" id="siblings" data-section="Markets"><div class="cm-wrap"><div class="cm-kicker">Nearby markets</div><h2>Sibling markets</h2><div class="cm-related"><a href="/costamesa">Costa Mesa</a><a href="/newportbeach">Newport Beach</a></div></div></section>
     <section class="cm-section cm-section-soft" id="qa" data-section="Q&amp;A"><div class="cm-wrap"><h2>Irvine questions</h2>${faqHtml(hubFaqs)}</div></section>
     <section class="cm-section" id="tools" data-section="Tools"><div class="cm-wrap"><div class="cm-kicker">Tools</div><h2>Irvine lead tools</h2><div class="cm-related"><a href="/irvine/tools/home-value">Instant home value</a><a href="/irvine/tools/equity-report">Monthly equity report</a><a href="/irvine/tools/off-market">Off-market buyer request</a></div></div></section>
 `;
