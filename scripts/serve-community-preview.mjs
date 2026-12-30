@@ -91,6 +91,12 @@ function mapPath(pathname) {
     const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
     return `/sites/danapoint-path${clean}`;
   }
+  if (pathname === "/lakeforest" || pathname.startsWith("/lakeforest/")) {
+    const inner = pathname === "/lakeforest" || pathname === "/lakeforest/" ? "/" : pathname.slice("/lakeforest".length);
+    if (inner === "/") return "/sites/lakeforest-path/index.html";
+    const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
+    return `/sites/lakeforest-path${clean}`;
+  }
   if (pathname === "/missionviejo" || pathname.startsWith("/missionviejo/")) {
     const inner = pathname === "/missionviejo" || pathname === "/missionviejo/" ? "/" : pathname.slice("/missionviejo".length);
     if (inner === "/") return "/sites/missionviejo-path/index.html";
