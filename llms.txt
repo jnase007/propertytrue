@@ -36,6 +36,7 @@ Public pages are listed at https://propertytrue.com/sitemap.xml. Public pages ar
 - [Privacy](https://propertytrue.com/privacy.html): Privacy policy for PropertyTrue.com, including California privacy rights.
 - [Accessibility](https://propertytrue.com/accessibility.html): Accessibility statement for PropertyTrue.com and the Costa Mesa community sites.
 - [Costa Mesa](https://propertytrue.com/costamesa): Costa Mesa overview, labeled late-2026 submarket prices, and all six neighborhood guides.
+- [Irvine](https://propertytrue.com/irvine): Irvine overview, labeled Redfin village sale prices for the three months ending November 2026, and Irvine lead tools.
 - [Mesa Verde](https://propertytrue.com/costamesa/mesa-verde): Living in Mesa Verde, Costa Mesa, including homes, schools, micro-pockets, and sourced buyer and seller questions. Canonical neighborhood host, once connected: https://mesaverde.propertytrue.com/.
 - [Eastside Costa Mesa](https://propertytrue.com/costamesa/eastside): Living in Eastside Costa Mesa, including 17th Street, Back Bay, schools, and sourced buyer and seller questions.
 - [Westside Costa Mesa](https://propertytrue.com/costamesa/westside): Living in Westside Costa Mesa, including cottages, townhomes, Fairview Park, and sourced buyer and seller questions.
