@@ -17,6 +17,7 @@ import { RANCHO_SANTA_MARGARITA_AREAS, RANCHO_SANTA_MARGARITA_CITY } from "./ran
 import { SAN_JUAN_CAPISTRANO_AREAS, SAN_JUAN_CAPISTRANO_CITY } from "./san-juan-capistrano.mjs";
 import { ORANGE_AREAS, ORANGE_CITY } from "./orange.mjs";
 import { ANAHEIM_AREAS, ANAHEIM_CITY } from "./anaheim.mjs";
+import { YORBA_LINDA_AREAS, YORBA_LINDA_CITY } from "./yorba-linda.mjs";
 
 const ACS = "U.S. Census Bureau, ACS 2020–2024 5-year estimates, table B25064, median gross rent. Checked Dec. 30, 2026.";
 const FEMA = "https://msc.fema.gov/portal/search";
@@ -547,6 +548,35 @@ export const CITIES = {
     lat: 33.8353,
     lon: -117.9145,
   },
+  yorbalinda: {
+    name: "Yorba Linda",
+    base: "/yorbalinda",
+    rent: "$2,846",
+    rentNote: "Yorba Linda city median gross rent, U.S. Census Bureau ACS 2020–2024 5-year estimates, table B25064. Margin of error ±$149. Checked Dec. 30, 2026.",
+    schools: "Yorba Linda addresses can fall in more than one district. Placentia-Yorba Linda Unified publishes an address lookup. Orange Unified also serves a small part of the city. Use the locator for the address. A neighborhood name does not assign a school.",
+    schoolLinks: [
+      ["Placentia-Yorba Linda Unified Find Your School", "https://www2.pylusd.org/fys/schoollu.asp"],
+      ["Placentia-Yorba Linda Unified maps", "https://www.pylusd.org/apps/maps/"],
+      ["Orange Unified school locator", "https://www.orangeusd.org/our-schools/school-locator-maps"],
+    ],
+    hoa: "HOA status varies by tract. Confirm dues and rules for the parcel.",
+    mello: "No neighborhood Mello-Roos range is published here. Check the parcel tax bill.",
+    flood: "Flood zone is a parcel fact. Check the address on the FEMA flood map.",
+    fire: "Fire-hazard zone is a parcel fact. Check the CAL FIRE map for the address.",
+    insurance: "Insurance cost depends on the parcel and the policy. This page does not publish a premium.",
+    adu: "Confirm current Yorba Linda ADU standards with the city before designing a unit. This page does not restate a size cap that was not rechecked on the city site for this update.",
+    sb9: "Lot-split eligibility depends on the parcel and current city and state rules.",
+    str: "The City of Yorba Linda defines a short-term rental as a rental of a residential dwelling unit or accessory building for less than 30 consecutive days. Municipal Code chapter 5.50 prohibits short-term residential rentals in all residential areas, zones, and districts. Section 5.50.030 makes it unlawful to offer, rent, advertise, or occupy a dwelling, dwelling unit, or room for less than 30 consecutive days for compensation. Confirm the current rules and any HOA rules with the city before renting.",
+    rulesLinks: [
+      ["Yorba Linda short-term rentals", "https://www.yorbalindaca.gov/690/Short-Term-Rentals"],
+      ["Yorba Linda Municipal Code chapter 5.50", "https://ecode360.com/44325084"],
+    ],
+    commute: "This page does not publish one drive time. Open directions for the address.",
+    pipeline: "No neighborhood-wide development count is published here. Check the Yorba Linda planning docket.",
+    priceNote: "Yorba Linda figures are the labeled medians already published on each page. Not live MLS data.",
+    lat: 33.8886,
+    lon: -117.8131,
+  },
 };
 
 const NOTES = {
@@ -770,6 +800,7 @@ export function allPages() {
     ...marketPages("sanjuancapistrano", SAN_JUAN_CAPISTRANO_AREAS, "sanjuancapistrano-path", CITIES.sanjuancapistrano),
     ...marketPages("orange", ORANGE_AREAS, "orange-path", CITIES.orange),
     ...marketPages("anaheim", ANAHEIM_AREAS, "anaheim-path", CITIES.anaheim),
+    ...marketPages("yorbalinda", YORBA_LINDA_AREAS, "yorbalinda-path", CITIES.yorbalinda),
   ];
 }
 
@@ -797,6 +828,7 @@ export function cityMedian(cityKey) {
     sanjuancapistrano: SAN_JUAN_CAPISTRANO_CITY,
     orange: ORANGE_CITY,
     anaheim: ANAHEIM_CITY,
+    yorbalinda: YORBA_LINDA_CITY,
   };
   return map[cityKey] || null;
 }
