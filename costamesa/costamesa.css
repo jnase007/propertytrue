@@ -117,7 +117,6 @@ button, input, select, textarea { font: inherit; }
 .cm-nav a.is-active:focus-visible {
   color: #fff;
   background: var(--blue);
-  padding: 0.35rem 0.45rem;
 }
 .cm-nav .cm-btn,
 .cm-nav .cm-btn:hover,
@@ -1081,6 +1080,7 @@ textarea:focus-visible {
 .cm-hoods-btn[aria-expanded="true"] {
   color: #fff;
   background: #04183b;
+  padding: 10px 18px;
 }
 .cm-nav a:focus-visible,
 .cm-hoods-btn:focus-visible,
