@@ -28,7 +28,7 @@ function money(value) {
   return `$${Number(value).toLocaleString("en-US")}`;
 }
 
-const LIVE_LAGUNA_BEACH = new Set(["north-laguna", "south-laguna", "top-of-the-world", "temple-hills"]);
+const LIVE_LAGUNA_BEACH = new Set(["north-laguna", "south-laguna", "top-of-the-world", "temple-hills", "emerald-bay"]);
 
 function areaHref(slug) {
   return LIVE_LAGUNA_BEACH.has(slug) ? `/lagunabeach/${slug}` : null;
@@ -224,7 +224,7 @@ function marketTable() {
     return `<tr><td>${name}</td><td>${money(area.median)}</td><td>${area.ppsf ? money(area.ppsf) : "Not published"}</td><td>${esc(area.yoy)}</td><td>${esc(area.housing)}</td></tr>`;
   }).join("");
   return `<div class="cm-table-wrap"><table><thead><tr><th>Area</th><th>Median sale price</th><th>Median price per sq ft</th><th>Change vs. a year earlier</th><th>Primary housing</th></tr></thead><tbody>${rows}</tbody></table></div>
-  <p class="cm-fine">Sources checked Dec. 30, 2026. North Laguna, South Laguna Village, Top of the World, and Temple Hills are Redfin medians for all home types over the three months ending November 2026. Some of those figures are Redfin’s rounded amounts. Emerald Bay uses TEAMIRI’s CRMLS window from Jan. 1 through Nov. 17, 2026. Three Arch Bay uses the CRMLS window reported by Realatrends from Dec. 1, 2025 through Nov. 30, 2026. Each row’s label is on the area guide once that guide opens. Not live MLS data.</p>`;
+  <p class="cm-fine">Sources checked Dec. 30, 2026. North Laguna, South Laguna Village, Top of the World, and Temple Hills are Redfin medians for all home types over the three months ending November 2026. Some of those figures are Redfin’s rounded amounts. Emerald Bay uses TEAMIRI’s CRMLS window from Jan. 1 through Dec. 5, 2026, with the year-over-year change from the Realatrends 12-month table to Dec. 29, 2026. Three Arch Bay uses the CRMLS window reported by Realatrends for the 12 months through Dec. 28, 2026. Each row’s label is on the area guide once that guide opens. Not live MLS data.</p>`;
 }
 
 function areaCards() {
