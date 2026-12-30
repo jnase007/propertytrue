@@ -28,7 +28,7 @@ function money(value) {
   return `$${Number(value).toLocaleString("en-US")}`;
 }
 
-const LIVE_NEWPORT = new Set(["newport-coast", "corona-del-mar", "balboa"]);
+const LIVE_NEWPORT = new Set(["newport-coast", "corona-del-mar", "balboa", "newport-heights"]);
 
 function areaHref(slug) {
   return LIVE_NEWPORT.has(slug) ? `/newportbeach/${slug}` : null;

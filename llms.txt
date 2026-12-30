@@ -39,6 +39,7 @@ Public pages are listed at https://propertytrue.com/sitemap.xml. Public pages ar
 - [Newport Coast](https://propertytrue.com/newportbeach/newport-coast): Newport Coast guide with a labeled sale-price median and Newport Coast lead tools.
 - [Corona del Mar](https://propertytrue.com/newportbeach/corona-del-mar): Corona del Mar guide with a labeled sale-price median and Corona del Mar lead tools.
 - [Balboa Island and Peninsula](https://propertytrue.com/newportbeach/balboa): Balboa Island and Peninsula guide with labeled sale-price medians and lead tools.
+- [Newport Heights](https://propertytrue.com/newportbeach/newport-heights): Newport Heights guide with a labeled sale-price median and Newport Heights lead tools.
 - [Newport Beach](https://propertytrue.com/newportbeach): Newport Beach overview, labeled area sale prices, and Newport Beach lead tools.
 - [Irvine](https://propertytrue.com/irvine): Irvine overview, labeled Redfin village sale prices for the three months ending November 2026, and Irvine lead tools.
 - [Northwood](https://propertytrue.com/irvine/northwood): Northwood village guide with labeled Redfin sale prices and Northwood lead tools.
