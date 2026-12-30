@@ -273,6 +273,13 @@ export default function middleware(request: Request) {
         headers: { Vary: mergeVary("Accept-Encoding, Host") },
       });
     }
+    if (pathname === "/lagunaniguel" || pathname.startsWith("/lagunaniguel/")) {
+      const inner = pathname === "/lagunaniguel" ? "/" : pathname.slice("/lagunaniguel".length) || "/";
+      const file = inner === "/" ? "/sites/lagunaniguel-path/index.html" : `/sites/lagunaniguel-path${inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`}`;
+      return rewrite(new URL(file, request.url), {
+        headers: { Vary: mergeVary("Accept-Encoding, Host") },
+      });
+    }
     if (pathname === "/newportbeach" || pathname.startsWith("/newportbeach/")) {
       const inner = pathname === "/newportbeach" ? "/" : pathname.slice("/newportbeach".length) || "/";
       const file = inner === "/" ? "/sites/newportbeach-path/index.html" : `/sites/newportbeach-path${inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`}`;

@@ -35,6 +35,7 @@ Public pages are listed at https://propertytrue.com/sitemap.xml. Public pages ar
 - [Partners](https://propertytrue.com/partners.html): For operators and sponsors: capital relationships handled privately.
 - [Privacy](https://propertytrue.com/privacy.html): Privacy policy for PropertyTrue.com, including California privacy rights.
 - [Accessibility](https://propertytrue.com/accessibility.html): Accessibility statement for PropertyTrue.com and the Costa Mesa community sites.
+- [Laguna Niguel](https://propertytrue.com/lagunaniguel): Laguna Niguel overview, labeled area sale prices, and Laguna Niguel lead tools.
 - [Costa Mesa](https://propertytrue.com/costamesa): Costa Mesa overview, labeled late-2026 submarket prices, and all six neighborhood guides.
 - [Newport Coast](https://propertytrue.com/newportbeach/newport-coast): Newport Coast guide with a labeled sale-price median and Newport Coast lead tools.
 - [Corona del Mar](https://propertytrue.com/newportbeach/corona-del-mar): Corona del Mar guide with a labeled sale-price median and Corona del Mar lead tools.
