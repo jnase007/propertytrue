@@ -68,6 +68,12 @@ Public pages are listed at https://propertytrue.com/sitemap.xml. Public pages ar
 - [Pacific Hills](https://propertytrue.com/missionviejo/pacific-hills): Pacific Hills guide with a labeled sale-price median and lead tools.
 - [Deane](https://propertytrue.com/missionviejo/deane): Deane guide with a labeled sale-price median and lead tools.
 - [Mission Viejo](https://propertytrue.com/missionviejo): Mission Viejo overview, labeled area sale prices, and Mission Viejo lead tools.
+- [Lantern Village](https://propertytrue.com/danapoint/lantern-village): Lantern Village guide with a labeled sale-price median and lead tools.
+- [Capistrano Beach](https://propertytrue.com/danapoint/capistrano-beach): Capistrano Beach guide with a labeled sale-price median and lead tools.
+- [Dana Point](https://propertytrue.com/danapoint): Dana Point overview, labeled area sale prices, and Dana Point lead tools.
+- [Talega](https://propertytrue.com/sanclemente/talega): Talega guide with a labeled sale-price median and lead tools.
+- [Forster Ranch](https://propertytrue.com/sanclemente/forster-ranch): Forster Ranch guide with a labeled sale-price median and lead tools.
+- [San Clemente](https://propertytrue.com/sanclemente): San Clemente overview, labeled area sale prices, and San Clemente lead tools.
 - [Laguna Niguel](https://propertytrue.com/lagunaniguel): Laguna Niguel overview, labeled area sale prices, and Laguna Niguel lead tools.
 - [Costa Mesa](https://propertytrue.com/costamesa): Costa Mesa overview, labeled late-2026 submarket prices, and all six neighborhood guides.
 - [Newport Coast](https://propertytrue.com/newportbeach/newport-coast): Newport Coast guide with a labeled sale-price median and Newport Coast lead tools.

@@ -79,6 +79,18 @@ function mapPath(pathname) {
     const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
     return `/sites/newportbeach-path${clean}`;
   }
+  if (pathname === "/sanclemente" || pathname.startsWith("/sanclemente/")) {
+    const inner = pathname === "/sanclemente" || pathname === "/sanclemente/" ? "/" : pathname.slice("/sanclemente".length);
+    if (inner === "/") return "/sites/sanclemente-path/index.html";
+    const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
+    return `/sites/sanclemente-path${clean}`;
+  }
+  if (pathname === "/danapoint" || pathname.startsWith("/danapoint/")) {
+    const inner = pathname === "/danapoint" || pathname === "/danapoint/" ? "/" : pathname.slice("/danapoint".length);
+    if (inner === "/") return "/sites/danapoint-path/index.html";
+    const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
+    return `/sites/danapoint-path${clean}`;
+  }
   if (pathname === "/missionviejo" || pathname.startsWith("/missionviejo/")) {
     const inner = pathname === "/missionviejo" || pathname === "/missionviejo/" ? "/" : pathname.slice("/missionviejo".length);
     if (inner === "/") return "/sites/missionviejo-path/index.html";
