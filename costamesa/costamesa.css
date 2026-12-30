@@ -696,7 +696,8 @@ html { scroll-padding-bottom: 7.5rem; }
   .cm-grid-2 { grid-template-columns: 1fr 1fr; }
   .cm-grid-3, .cm-hood-grid { grid-template-columns: repeat(3, 1fr); }
   .cm-form-grid.two { grid-template-columns: 1fr 1fr; }
-  .cm-footer-grid { grid-template-columns: 1.3fr 1fr 1fr 1fr minmax(15rem, 1.15fr); }
+  .cm-footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cm-footer-grid > .cm-contact-card { grid-column: 1 / -1; }
 }
 .cm-hoods { position: relative; }
 .cm-hoods-btn {
@@ -829,26 +830,38 @@ html { scroll-padding-bottom: 7.5rem; }
 }
 .cm-here-section { color: var(--navy); font-weight: 600; }
 .cm-footer-grid { align-items: start; }
+.cm-footer-grid > * { min-width: 0; }
+.cm-footer a,
+.cm-footer p,
+.cm-footer li { overflow-wrap: anywhere; }
 .cm-guide-layout { display: grid; gap: 1.6rem; }
 .cm-footer .cm-contact-card { margin-left: 0; }
-.cm-contact-card span { white-space: nowrap; }
+.cm-contact-card span { white-space: normal; }
 
 .cm-contact-card {
   display: flex;
   gap: 0.9rem;
   align-items: center;
-  max-width: 22rem;
+  max-width: none;
+  min-width: 0;
   padding: 0.9rem 0 0;
 }
+.cm-contact-card picture,
 .cm-contact-card img {
-  width: 72px;
-  height: 72px;
+  width: 108px;
+  height: 108px;
+  min-width: 108px;
+  min-height: 108px;
+  flex: 0 0 108px;
+  flex-shrink: 0;
+}
+.cm-contact-card img {
   border-radius: 50%;
   object-fit: cover;
-  object-position: center 12%;
+  object-position: top;
   background: #fff;
-  flex: 0 0 auto;
 }
+.cm-contact-card > div { min-width: 0; }
 .cm-contact-card strong {
   display: block;
   color: #fff;
@@ -928,5 +941,12 @@ html { scroll-padding-bottom: 7.5rem; }
     margin: 0;
     background: transparent;
   }
-  .cm-footer .cm-contact-card { margin-left: auto; }
+  .cm-footer .cm-contact-card { margin-left: 0; }
+}
+@media (min-width: 1100px) {
+  .cm-footer-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); }
+  .cm-footer-grid > .cm-contact-card {
+    grid-column: auto;
+    min-width: 0;
+  }
 }
