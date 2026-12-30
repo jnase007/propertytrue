@@ -28,7 +28,7 @@ function money(value) {
   return `$${Number(value).toLocaleString("en-US")}`;
 }
 
-const LIVE_IRVINE = new Set();
+const LIVE_IRVINE = new Set(["woodbridge"]);
 
 function villageHref(slug) {
   return LIVE_IRVINE.has(slug) ? `/irvine/${slug}` : null;
@@ -58,14 +58,14 @@ function contactCard(place) {
         </aside>`;
 }
 
-function chrome({ title, description, canonical, active, main, schema }) {
+function chrome({ title, description, canonical, active, main, schema, base = "/irvine", place = "Irvine", section = "Overview" }) {
   const tools = {
-    overview: "/irvine",
-    qa: "/irvine#qa",
-    value: "/irvine/tools/home-value",
-    equity: "/irvine/tools/equity-report",
-    off: "/irvine/tools/off-market",
-    alerts: "/irvine#alerts",
+    overview: base,
+    qa: `${base}#qa`,
+    value: `${base}/tools/home-value`,
+    equity: `${base}/tools/equity-report`,
+    off: `${base}/tools/off-market`,
+    alerts: `${base}#alerts`,
   };
   const link = (href, label, key) =>
     `<a${active === key ? ' class="is-active"' : ""} href="${href}">${label}</a>`;
@@ -113,8 +113,8 @@ function chrome({ title, description, canonical, active, main, schema }) {
   </header>
   <div class="cm-here" data-here aria-label="You are here">
     <div class="cm-wrap cm-here-row">
-      <p class="cm-here-crumb"><strong>Irvine</strong></p>
-      <p class="cm-here-section" data-here-section data-here-place="Irvine">Overview</p>
+      <p class="cm-here-crumb"><strong>${esc(place)}</strong></p>
+      <p class="cm-here-section" data-here-section data-here-place="${esc(place)}">${esc(section)}</p>
     </div>
   </div>
   <div id="cmDrawer" class="cm-drawer">
@@ -175,8 +175,8 @@ function chrome({ title, description, canonical, active, main, schema }) {
     </div>
   </footer>
   <div class="cm-mobile-cta">
-    <a class="cm-cta-primary" href="/irvine/tools/home-value">Home value</a>
-    <a class="cm-cta-secondary" href="/irvine#alerts">Listing alerts</a>
+    <a class="cm-cta-primary" href="${base}/tools/home-value">Home value</a>
+    <a class="cm-cta-secondary" href="${base}#alerts">Listing alerts</a>
   </div>
   <script src="/costamesa/costamesa.js?v=cm-22"></script>
 </body>
@@ -203,7 +203,7 @@ function faqSchema(faqs, url) {
 }
 
 const hubFaqs = [
-  { q: "What is the Irvine hub?", a: "It is the PropertyTrue overview of Irvine and seven village guides: Woodbridge, Northwood, Turtle Rock, University Park, Great Park, Portola Springs, and Quail Hill. Village guides open after this hub." },
+  { q: "What is the Irvine hub?", a: "It is the PropertyTrue overview of Irvine and seven village guides: Woodbridge, Northwood, Turtle Rock, University Park, Great Park, Portola Springs, and Quail Hill. Open village guides are linked from this hub." },
   { q: "Which Irvine villages are covered?", a: "Woodbridge, Northwood, Turtle Rock, University Park, Great Park, Portola Springs, and Quail Hill. These are City of Irvine planning areas and well-known villages." },
   { q: "What was Irvine’s median sale price?", a: `Redfin’s Irvine housing market page, checked Dec. 30, 2026, lists a median sale price of ${money(IRVINE_CITY.median)} for all home types over the three months ending November 2026, down ${IRVINE_CITY.yoy.replace("−", "")} from a year earlier. Median price per square foot was ${money(IRVINE_CITY.ppsf)}.` },
   { q: "Are these prices live MLS listings?", a: "No. They are Redfin median sale prices for a dated three-month window. They are not a live MLS feed and not a price for any one home." },
@@ -258,26 +258,26 @@ function alertForm() {
   </form>`;
 }
 
-function villageOptions() {
+function villageOptions(selected = "irvine") {
   const options = [
     ["irvine", "Irvine, village not sure"],
     ...IRVINE_VILLAGES.map((village) => [village.slug, village.name]),
   ];
-  return options.map(([value, label]) => `<option value="${value}"${value === "irvine" ? " selected" : ""}>${label}</option>`).join("");
+  return options.map(([value, label]) => `<option value="${value}"${value === selected ? " selected" : ""}>${label}</option>`).join("");
 }
 
 function consent() {
   return `<p class="cm-consent">By submitting, you agree to be contacted by phone, text, or email about real estate. Consent is not required to buy. Message and data rates may apply. Reply STOP to opt out. See the <a href="https://propertytrue.com/privacy.html">privacy policy</a>.</p>`;
 }
 
-function homeValueForm() {
+function homeValueForm(selected = "irvine") {
   return `<form class="cm-form" data-tool="home-value" novalidate>
     <h3>See what your Irvine home is worth</h3>
     <p class="cm-fine">Enter the home first. Contact details unlock the automated range. Automated estimate, not an appraisal or broker price opinion. A local expert can give a full market analysis.</p>
     <div data-step="1">
       <div class="cm-form-grid two">
         <div style="grid-column:1/-1"><label>Street address *</label><input required name="address" autocomplete="street-address" /></div>
-        <div><label>Village *</label><select required name="neighborhood">${villageOptions()}</select></div>
+        <div><label>Village *</label><select required name="neighborhood">${villageOptions(selected)}</select></div>
         <div><label>Condition *</label><select required name="condition"><option value="needs-work">Needs work</option><option value="average" selected>Average</option><option value="updated">Updated</option><option value="renovated">Renovated</option></select></div>
         <div><label>Beds *</label><input required name="beds" type="number" min="0" step="1" /></div>
         <div><label>Baths *</label><input required name="baths" type="number" min="0" step="0.5" /></div>
@@ -302,13 +302,13 @@ function homeValueForm() {
   </form>`;
 }
 
-function equityForm() {
+function equityForm(selected = "irvine") {
   return `<form class="cm-form" data-tool="equity-report" novalidate>
     <h3>Free monthly home equity report</h3>
     <p class="cm-fine">Save the home details and purchase price. The report compares a labeled automated estimate with the purchase price. It is not an appraisal.</p>
     <div class="cm-form-grid two">
       <div style="grid-column:1/-1"><label>Street address *</label><input required name="address" autocomplete="street-address" /></div>
-      <div><label>Village *</label><select required name="neighborhood">${villageOptions()}</select></div>
+      <div><label>Village *</label><select required name="neighborhood">${villageOptions(selected)}</select></div>
       <div><label>Square feet *</label><input required name="sqft" type="number" min="400" /></div>
       <div><label>Beds</label><input name="beds" type="number" min="0" /></div>
       <div><label>Baths</label><input name="baths" type="number" min="0" step="0.5" /></div>
@@ -422,5 +422,118 @@ write(
   "agent-md/irvine.md",
   `# Irvine\n\nPropertyTrue Irvine hub. Seven villages: Woodbridge, Northwood, Turtle Rock, University Park, Great Park, Portola Springs, and Quail Hill. Redfin median sale price for Irvine, all home types, three months ending November 2026: ${money(IRVINE_CITY.median)}. Village guides are not open yet.\n`,
 );
+
+function villageFaqs(village) {
+  const price = money(village.median);
+  const ppsf = money(village.ppsf);
+  return [
+    { q: `What is ${village.name}?`, a: `${village.blurb} ${village.facts[0]}` },
+    { q: `What homes are typical in ${village.name}?`, a: `${village.housing}. ${village.facts[1]}` },
+    { q: `What was the ${village.name} median sale price?`, a: `Redfin’s ${village.name} housing-market page, checked Dec. 30, 2026, lists a median sale price of ${price} for all home types over the three months ending November 2026, ${village.yoy} from a year earlier.` },
+    { q: `What was the ${village.name} price per square foot?`, a: `Redfin lists ${ppsf} per square foot for ${village.name}, all home types, over the three months ending November 2026.` },
+    { q: `How many ${village.name} homes sold?`, a: `Redfin’s ${village.name} page shows ${village.sold} homes sold in November 2026. A small monthly count can move the median.` },
+    { q: `How long did ${village.name} homes take to sell?`, a: `Redfin lists a median of ${village.dom} days on market for ${village.name} over the three months ending November 2026.` },
+    { q: `Is the ${village.name} figure a live listing price?`, a: "No. It is a dated Redfin median sale price for all home types. It is not a live MLS feed and not a price for one home." },
+    { q: `How does ${village.name} compare with Irvine overall?`, a: `Irvine’s Redfin median sale price was ${money(IRVINE_CITY.median)} for the three months ending November 2026. ${village.name} was ${price} in the same window.` },
+    { q: `Are the homes on this page for sale?`, a: "No. The homes shown are labeled samples. They are not MLS listings and not claims that a specific home is available." },
+    { q: "Which school serves a home here?", a: "A village name does not assign a school. Confirm the attendance area with the school district for the specific address." },
+    { q: "Is Justin Nassie presented as a licensed agent?", a: "No. This site does not present him as a licensed agent or Realtor and does not publish a DRE number." },
+    { q: `How do I estimate a ${village.name} home value?`, a: "Use the instant home value tool. It is an automated estimate, not an appraisal." },
+    { q: "What is the monthly equity report?", a: "It compares a labeled automated estimate with the purchase price you enter. It is not an appraisal." },
+    { q: "What is the off-market request?", a: "It is a buyer request. It is not a listing and not a promise that a home is available." },
+    { q: "How do listing alerts work?", a: "The form records the village you want to watch. Live MLS search is not on this site yet." },
+    { q: `Where is ${village.name} in Irvine?`, a: village.facts[0] },
+    { q: `What should I check before buying in ${village.name}?`, a: `${village.facts[2]} Also confirm HOA dues, special taxes, and insurance for the specific address.` },
+    { q: "Do village medians include condos?", a: "Yes. Redfin’s figures on this page are for all home types, so attached and detached sales are combined." },
+    { q: "Why can the year-over-year change look large?", a: "Village medians move when the mix of homes that sold changes, especially when the monthly sale count is small." },
+    { q: "Is this an appraisal?", a: "No. Market figures and automated estimates on this site are not appraisals or broker price opinions." },
+    { q: "Can I rely on these figures without checking?", a: "No. Figures are deemed reliable but not guaranteed. Verify independently before acting." },
+    { q: `Does ${village.name} have an HOA?`, a: "Many Irvine villages have association dues. Confirm the current dues, rules, and any special tax for the specific home." },
+    { q: "Are short-term rentals allowed?", a: "Do not assume a rental rule from the village name. Check the city rules and any HOA rules for the address." },
+    { q: "What does Equal Housing Opportunity mean here?", a: "PropertyTrue presents these guides as informational pages and supports equal housing opportunity. The pages are not a brokerage listing service." },
+    { q: `How do I reach PropertyTrue about ${village.name}?`, a: "Email justin@brandastic.com or call (949) 892-8944. This site does not present Justin Nassie as a licensed agent." },
+    { q: `Where is the ${village.name} source for prices?`, a: `Redfin ${village.name} housing-market page, checked Dec. 30, 2026, for the three months ending November 2026.` },
+  ];
+}
+
+function sampleHomes(village) {
+  const samples = [
+    ["Sample A", Math.round(village.median * 0.92), 3, 2, 1500],
+    ["Sample B", village.median, 4, 3, 1900],
+    ["Sample C", Math.round(village.median * 1.12), 4, 3, 2300],
+  ];
+  return samples.map(([label, price, beds, baths, sqft]) => `<article class="cm-listing"><p class="cm-kicker">Sample home, not a listing</p><h3>${label}</h3><p>Sample price, not a sale: ${money(price)}</p><p>${beds} beds · ${baths} baths · ${sqft.toLocaleString("en-US")} sq ft, sample figures</p><p>${esc(village.name)}, Irvine</p></article>`).join("");
+}
+
+function writeVillage(village) {
+  const base = `/irvine/${village.slug}`;
+  const url = `https://propertytrue.com${base}`;
+  const faqs = villageFaqs(village);
+  const hero = village.slug;
+  const main = `
+    <section class="cm-hero-scroll" data-day-night-hero>
+      <div class="cm-hero-sticky">
+        <picture><source srcset="/costamesa/assets/heroes/${hero}-day.webp" type="image/webp" /><img class="cm-hero-layer cm-hero-day" src="/costamesa/assets/heroes/${hero}-day.jpg" alt="${esc(village.name)} sample home in daylight" width="1600" height="900" /></picture>
+        <picture><source srcset="/costamesa/assets/heroes/${hero}-night.webp" type="image/webp" /><img class="cm-hero-layer cm-hero-night" src="/costamesa/assets/heroes/${hero}-night.jpg" alt="${esc(village.name)} sample home after dark" width="1600" height="900" /></picture>
+        <div class="cm-hero-shade"></div>
+        <div class="cm-wrap cm-hero-copy">
+          <div class="cm-kicker">${esc(village.name)}, Irvine</div>
+          <h1>${esc(village.name)}</h1>
+          <p class="cm-lead">${esc(village.blurb)} Median sale price, all home types, 3 months ending Nov. 2026: ${money(village.median)}.</p>
+          <div class="cm-hero-actions">
+            <a class="cm-btn cm-hero-primary" href="${base}/tools/home-value">See what your home is worth</a>
+            <a class="cm-btn cm-hero-secondary" href="#alerts">Get new listings</a>
+          </div>
+          <p class="cm-hero-scroll-hint">Scroll to move from day to night</p>
+        </div>
+      </div>
+    </section>
+    <section class="cm-section" id="alerts" data-section="Listing alerts"><div class="cm-wrap" style="max-width:760px"><div class="cm-kicker">Listing alerts</div><h2>New-listing alerts</h2>${alertForm()}</div></section>
+    <section class="cm-section cm-section-soft" id="overview" data-section="Overview"><div class="cm-wrap cm-prose"><div class="cm-kicker">Village guide</div><h2>${esc(village.name)} at a glance</h2>${village.facts.map((fact) => `<p>${esc(fact)}</p>`).join("")}<p>Price source: Redfin ${esc(village.name)} housing-market page, checked Dec. 30, 2026. Planning areas: City of Irvine planning-areas map.</p></div></section>
+    <section class="cm-section" id="market" data-section="Market"><div class="cm-wrap"><div class="cm-kicker">Market snapshot</div><h2>${esc(village.name)} sales, three months ending November 2026</h2><div class="cm-table-wrap"><table><thead><tr><th>Figure</th><th>Value</th><th>Label</th></tr></thead><tbody><tr><td>Median sale price</td><td>${money(village.median)}</td><td>All home types, 3 months ending Nov. 2026</td></tr><tr><td>Median price per sq ft</td><td>${money(village.ppsf)}</td><td>Same window</td></tr><tr><td>Change vs. a year earlier</td><td>${esc(village.yoy)}</td><td>Median sale price</td></tr><tr><td>Homes sold in November 2026</td><td>${village.sold}</td><td>Redfin monthly count</td></tr><tr><td>Median days on market</td><td>${village.dom}</td><td>3 months ending Nov. 2026</td></tr></tbody></table></div><p class="cm-fine">Source: Redfin, checked Dec. 30, 2026. Not live MLS data.</p></div></section>
+    <section class="cm-section cm-section-soft" id="homes" data-section="Sample homes"><div class="cm-wrap"><div class="cm-kicker">Samples only</div><h2>Sample homes</h2><p class="cm-lead">These are labeled samples for illustration. They are not listings and not recent sales.</p><div class="cm-homes">${sampleHomes(village)}</div></div></section>
+    <section class="cm-section" id="tools" data-section="Tools"><div class="cm-wrap"><div class="cm-kicker">Tools</div><h2>${esc(village.name)} lead tools</h2><div class="cm-related"><a href="${base}/tools/home-value">Instant home value</a><a href="${base}/tools/equity-report">Monthly equity report</a><a href="${base}/tools/off-market">Off-market buyer request</a></div></div></section>
+    <section class="cm-section cm-section-soft" id="qa" data-section="Q&amp;A"><div class="cm-wrap"><h2>${esc(village.name)} questions</h2>${faqHtml(faqs)}</div></section>
+  `;
+  write(`sites/irvine-path/${village.slug}/index.html`, chrome({
+    title: `${village.name}, Irvine | PropertyTrue`,
+    description: `${village.name} guide with labeled Redfin sale prices for the three months ending November 2026.`,
+    canonical: url,
+    active: "overview",
+    base,
+    place: village.name,
+    schema: { "@context": "https://schema.org", "@graph": [
+      { "@type": "WebPage", name: village.name, url },
+      { "@type": "Place", name: `${village.name}, Irvine`, containedInPlace: { "@type": "City", name: "Irvine" } },
+      { "@type": "BreadcrumbList", itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Irvine", item: "https://propertytrue.com/irvine" },
+        { "@type": "ListItem", position: 2, name: village.name, item: url },
+      ] },
+      faqSchema(faqs, url),
+    ] },
+    main,
+  }));
+  for (const [slug, title, form] of [
+    ["home-value", "Instant home value", homeValueForm(village.slug)],
+    ["equity-report", "Monthly equity report", equityForm(village.slug)],
+    ["off-market", "Off-market buyer request", offMarketForm()],
+  ]) {
+    const toolUrl = `${url}/tools/${slug}`;
+    write(`sites/irvine-path/${village.slug}/tools/${slug}/index.html`, chrome({
+      title: `${title} | ${village.name}`,
+      description: `${title} for ${village.name}. Informational only.`,
+      canonical: toolUrl,
+      active: slug === "home-value" ? "value" : slug === "equity-report" ? "equity" : "off",
+      base,
+      place: village.name,
+      schema: { "@context": "https://schema.org", "@type": "WebPage", name: title, url: toolUrl },
+      main: `<section class="cm-section" data-section="${esc(title)}"><div class="cm-wrap" style="max-width:760px"><div class="cm-kicker">${esc(village.name)} tools</div><h1>${esc(title)}</h1>${form}<p class="cm-fine">Automated figures, when shown, are not an appraisal. Justin Nassie is not presented here as a licensed agent.</p></div></section>`,
+    }));
+  }
+}
+
+for (const village of IRVINE_VILLAGES) {
+  if (LIVE_IRVINE.has(village.slug)) writeVillage(village);
+}
 
 console.log("Wrote Irvine hub and tools.");

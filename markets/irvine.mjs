@@ -9,6 +9,11 @@ export const IRVINE_VILLAGES = [
     yoy: "+2.6%",
     sold: 27,
     dom: 43,
+    facts: [
+      "Woodbridge is Irvine planning area 15 on the City of Irvine planning-areas map.",
+      "Irvine Company village notes say Woodbridge was established in 1975 and is organized around North Lake and South Lake, with four quadrants and neighborhood parks.",
+      "The housing mix includes condos, townhomes, and detached homes, so the all-home median is not a detached-home price.",
+    ],
   },
   {
     slug: "northwood",
@@ -20,6 +25,11 @@ export const IRVINE_VILLAGES = [
     yoy: "−18.3%",
     sold: 35,
     dom: 60,
+    facts: [
+      "Northwood is Irvine planning area 8 on the City of Irvine planning-areas map.",
+      "Irvine Company village notes say Northwood was established in 1970 and is known for eucalyptus windrows, Hicks Canyon Trail, and Northwood Town Center.",
+      "Redfin’s Northwood page, checked Dec. 30, 2026, lists nearby schools as a reference only. A village name does not assign a school.",
+    ],
   },
   {
     slug: "turtle-rock",
@@ -31,6 +41,11 @@ export const IRVINE_VILLAGES = [
     yoy: "+4.1%",
     sold: 22,
     dom: 75,
+    facts: [
+      "Turtle Rock is Irvine planning area 21 on the City of Irvine planning-areas map.",
+      "Irvine Company village notes say Turtle Rock was established in 1967 and was Irvine’s first hillside community.",
+      "The village sits beside Bommer Canyon and Shady Canyon open space. Check slope, drainage, and fire-zone mapping for a specific address.",
+    ],
   },
   {
     slug: "university-park",
@@ -42,6 +57,11 @@ export const IRVINE_VILLAGES = [
     yoy: "−0.052%",
     sold: 16,
     dom: 47,
+    facts: [
+      "University Park is Irvine planning area 20 on the City of Irvine planning-areas map.",
+      "Irvine Company village notes say University Park was the first Irvine village, opening after UC Irvine.",
+      "The housing mix is mostly detached homes and townhomes near the university and a central greenbelt.",
+    ],
   },
   {
     slug: "great-park",
@@ -53,6 +73,11 @@ export const IRVINE_VILLAGES = [
     yoy: "−0.76%",
     sold: 82,
     dom: 70,
+    facts: [
+      "Great Park is Irvine planning area 51 on the City of Irvine planning-areas map.",
+      "The village is built around the Orange County Great Park, with newer attached and detached homes.",
+      "Redfin’s Great Park page, checked Dec. 30, 2026, shows 82 homes sold in November 2026, a larger sample than most Irvine villages.",
+    ],
   },
   {
     slug: "portola-springs",
@@ -64,6 +89,11 @@ export const IRVINE_VILLAGES = [
     yoy: "−17.8%",
     sold: 42,
     dom: 89,
+    facts: [
+      "Portola Springs is Irvine planning area 6 on the City of Irvine planning-areas map.",
+      "It is a northern foothill village with newer homes beside open space.",
+      "Redfin’s Portola Springs page, checked Dec. 30, 2026, rates wildfire risk as major for the neighborhood. Confirm the fire-zone map for a specific address.",
+    ],
   },
   {
     slug: "quail-hill",
@@ -75,6 +105,11 @@ export const IRVINE_VILLAGES = [
     yoy: "−8.2%",
     sold: 7,
     dom: 112,
+    facts: [
+      "Quail Hill is Irvine planning area 17, next to Quail Hill open space planning area 16, on the City of Irvine planning-areas map.",
+      "The village sits near the 405 and the Irvine Spectrum, with late-1990s and 2000s attached and detached homes and open-space trails.",
+      "Redfin’s Quail Hill page shows 7 homes sold in November 2026, so the median can move sharply.",
+    ],
   },
 ];
 
