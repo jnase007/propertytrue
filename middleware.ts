@@ -119,6 +119,8 @@ function isCostamesaStatic(pathname: string): boolean {
     pathname.startsWith("/costamesa/assets/") ||
     pathname === "/costamesa/costamesa.css" ||
     pathname === "/costamesa/costamesa.js" ||
+    pathname === "/costamesa/retention.css" ||
+    pathname === "/costamesa/retention.js" ||
     pathname === "/costamesa/README.md"
   );
 }

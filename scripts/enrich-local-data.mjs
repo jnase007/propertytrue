@@ -161,7 +161,7 @@ function fiveHtml(page, city, note) {
   const ppsf = page.ppsf || (cityMedian(page.city)?.ppsf ? `$${cityMedian(page.city).ppsf.toLocaleString("en-US")}` : "See market table");
   const schools = note ? "Confirm by address" : "District locator";
   const vibe = page.housing || note?.housing || page.blurb;
-  return `<p class="cm-five">${esc(page.blurb)}</p><div class="cm-five-stats"><div><span>Median price</span><strong>${esc(median)}</strong><em>Labeled on this page</em></div><div><span>Price per sq ft</span><strong>${esc(ppsf)}</strong><em>Labeled on this page</em></div><div><span>Schools</span><strong>${esc(schools)}</strong><em>Address assignment</em></div><div><span>Housing</span><strong>${esc(String(vibe).slice(0, 42))}</strong><em>Published housing note</em></div></div>`;
+  return `<p class="cm-five">${esc(page.blurb)}</p><div class="cm-five-stats"><div><span>Median price</span><strong>${esc(median)}</strong><em>Labeled on this page</em></div><div><span>Price per sq ft</span><strong>${esc(ppsf)}</strong><em>Labeled on this page</em></div><div><span>Schools</span><strong>${esc(schools)}</strong><em>Address assignment</em></div><div><span>Housing</span><strong>${esc(String(vibe))}</strong><em>Published housing note</em></div></div>`;
 }
 
 function jumpHtml() {
@@ -174,13 +174,12 @@ function enrich(html, page, siblings) {
   const note = noteFor(page);
   let out = html;
   if (!out.includes("retention.css")) {
-    out = out.replace("</head>", `  <link rel="stylesheet" href="/costamesa/retention.css?v=ld-1" />\n</head>`);
+    out = out.replace("</head>", `  <link rel="stylesheet" href="/costamesa/retention.css?v=ld-3" />\n</head>`);
   }
   if (!out.includes("retention.js")) {
-    out = out.replace("</body>", `  <script src="/costamesa/retention.js?v=ld-1"></script>\n</body>`);
+    out = out.replace("</body>", `  <script src="/costamesa/retention.js?v=ld-3"></script>\n</body>`);
   }
-  out = out.replace(/(<p class="cm-lead">[\s\S]*?<\/p>)/, (_, lead) => `${lead}\n        ${fiveHtml(page, city, note)}`);
-  out = out.replace(/(<section class="cm-hero-scroll"[\s\S]*?<\/section>)/, `$1\n    ${jumpHtml()}`);
+  out = out.replace(/(<section class="cm-hero-scroll"[\s\S]*?<\/section>)/, (_, hero) => `${hero}\n    ${jumpHtml()}\n    <section class="cm-hero-stats" id="hero-stats" data-section="Snapshot"><div class="cm-wrap">${fiveHtml(page, city, note).replace(/<p class="cm-five">[\s\S]*?<\/p>/, "")}</div></section>`);
   if (!out.includes('data-tool="home-value"')) {
     const toolRel = page.city === "costamesa" && page.hub
       ? "sites/mesaverde-path/tools/home-value/index.html"
@@ -221,8 +220,7 @@ function enrich(html, page, siblings) {
     }
   });
 
-  const cta = `<div class="cm-sticky-cta"><a class="cm-btn" href="${page.tool}">What’s my home worth?</a><a class="cm-btn cm-hero-secondary" href="#alerts">Listing alerts</a></div>
-  <aside class="cm-exit" data-exit hidden><p>Want the ${esc(page.name)} notes by email? The guide stays open.</p><p><a href="#report">Get the neighborhood report</a> · <button type="button" data-exit-close>Close</button></p></aside>`;
+  const cta = `<aside class="cm-exit" data-exit hidden><p>Want the ${esc(page.name)} notes by email? The guide stays open.</p><p><a href="#report">Get the neighborhood report</a> · <button type="button" data-exit-close>Close</button></p></aside>`;
   out = out.replace("</body>", `${cta}\n</body>`);
   out = out.replace("<body", '<body class="cm-has-sticky"');
   // The replace above can duplicate class if body already has class. Fix common case.
