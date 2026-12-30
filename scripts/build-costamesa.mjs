@@ -220,6 +220,8 @@ function nav(site, active) {
           ["/pockets", "Pockets"],
           ["/#qa", "Q&A"],
           ["/tools/home-value", "Home value"],
+          ["/tools/equity-report", "Equity report"],
+          ["/tools/off-market", "Off-market"],
           ["/news", "News"],
         ];
   return items
@@ -258,7 +260,7 @@ function chrome(site, { title, description, canonical, active, bodyClass, schema
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
-  <link rel="stylesheet" href="/costamesa/costamesa.css?v=cm-16" />
+  <link rel="stylesheet" href="/costamesa/costamesa.css?v=cm-18" />
 </head>
 <body class="${bodyClass || ""}" data-site="${site.id}">
   <a class="cm-skip" href="#main">Skip to content</a>
@@ -337,9 +339,9 @@ function chrome(site, { title, description, canonical, active, bodyClass, schema
   </footer>
   <div class="cm-mobile-cta">
     <a class="cm-cta-primary" href="/tools/home-value">Home value</a>
-    <a class="cm-cta-secondary" href="#alerts">Listing alerts</a>
+    <a class="cm-cta-secondary" href="/tools/listing-alerts">Listing alerts</a>
   </div>
-  <script src="/costamesa/costamesa.js?v=cm-16"></script>
+  <script src="/costamesa/costamesa.js?v=cm-18"></script>
 </body>
 </html>`;
 }
@@ -414,6 +416,111 @@ function formShell(subject, type, heading, note, fields) {
   </form>`;
 }
 
+function neighborhoodOptions(selected) {
+  const options = [
+    ["eastside", "Eastside Costa Mesa"],
+    ["mesa-verde", "Mesa Verde"],
+    ["westside", "Westside Costa Mesa"],
+    ["south-coast-metro", "South Coast Metro"],
+    ["sobeca", "SoBeCa"],
+    ["college-park", "College Park"],
+    ["mesa-del-mar", "Mesa del Mar"],
+    ["costa-mesa", "Costa Mesa, area not sure"],
+  ];
+  const aliases = {
+    "Eastside Costa Mesa": "eastside",
+    "Mesa Verde": "mesa-verde",
+    "Westside Costa Mesa": "westside",
+    "South Coast Metro": "south-coast-metro",
+    "Central Costa Mesa & SoBeCa": "sobeca",
+    "College Park & Mesa del Mar": "college-park",
+    "Costa Mesa": "costa-mesa",
+  };
+  const selectedValue = aliases[selected] || selected;
+  return options.map(([value, label]) => `<option value="${value}"${value === selectedValue ? " selected" : ""}>${label}</option>`).join("");
+}
+
+function consentLine() {
+  return `<p class="cm-consent">By submitting, you agree to be contacted by phone, text, or email about real estate. Consent is not required to buy. Message and data rates may apply. Reply STOP to opt out. See the <a href="https://propertytrue.com/privacy.html">privacy policy</a>.</p>`;
+}
+
+function homeValueTool(scope) {
+  return `<form class="cm-form" data-tool="home-value" novalidate>
+    <h3>See what your home is worth</h3>
+    <p class="cm-fine">Enter the home first. Contact details unlock the automated range. Automated estimate, not an appraisal or broker price opinion. A local expert can give a full market analysis.</p>
+    <div data-step="1">
+      <div class="cm-form-grid two">
+        <div style="grid-column:1/-1"><label>Street address *</label><input required name="address" autocomplete="street-address" /></div>
+        <div><label>Submarket *</label><select required name="neighborhood">${neighborhoodOptions(scope)}</select></div>
+        <div><label>Condition *</label><select required name="condition"><option value="needs-work">Needs work</option><option value="average" selected>Average</option><option value="updated">Updated</option><option value="renovated">Renovated</option></select></div>
+        <div><label>Beds *</label><input required name="beds" type="number" min="0" step="1" /></div>
+        <div><label>Baths *</label><input required name="baths" type="number" min="0" step="0.5" /></div>
+        <div><label>Square feet *</label><input required name="sqft" type="number" min="400" step="1" /></div>
+        <div><label>Lot square feet</label><input name="lot" type="number" min="0" step="1" /></div>
+      </div>
+      <fieldset class="cm-checks"><legend>Renovations</legend><label><input type="checkbox" name="renovations" value="kitchen" /> Kitchen</label><label><input type="checkbox" name="renovations" value="baths" /> Baths</label><label><input type="checkbox" name="renovations" value="systems" /> Roof, HVAC, or other systems</label></fieldset>
+      <button class="cm-btn" type="button" data-next>Continue</button>
+    </div>
+    <div data-step="2" hidden>
+      <div class="cm-form-grid two">
+        <div><label>Name *</label><input required name="name" autocomplete="name" /></div>
+        <div><label>Email *</label><input required type="email" name="email" autocomplete="email" /></div>
+        <div><label>Phone *</label><input required name="phone" type="tel" autocomplete="tel" /></div>
+      </div>
+      ${consentLine()}
+      <button class="cm-btn" type="submit">Show estimate</button>
+      <button class="cm-btn cm-btn-quiet" type="button" data-back>Back</button>
+    </div>
+    <div class="cm-estimate hidden" data-estimate></div>
+    <p class="cm-form-msg err hidden" data-cm-error>The estimate could not be completed. Email justin@brandastic.com.</p>
+  </form>`;
+}
+
+function equityTool(scope) {
+  return `<form class="cm-form" data-tool="equity-report" novalidate>
+    <h3>Free monthly home equity report</h3>
+    <p class="cm-fine">Save the home details and purchase price. The report compares a labeled automated estimate with the purchase price. It is not an appraisal.</p>
+    <div class="cm-form-grid two">
+      <div style="grid-column:1/-1"><label>Street address *</label><input required name="address" autocomplete="street-address" /></div>
+      <div><label>Submarket *</label><select required name="neighborhood">${neighborhoodOptions(scope)}</select></div>
+      <div><label>Square feet *</label><input required name="sqft" type="number" min="400" /></div>
+      <div><label>Beds</label><input name="beds" type="number" min="0" /></div>
+      <div><label>Baths</label><input name="baths" type="number" min="0" step="0.5" /></div>
+      <div><label>Purchase price *</label><input required name="purchasePrice" type="number" min="1" /></div>
+      <div><label>Purchase year *</label><input required name="purchaseYear" type="number" min="1900" max="2026" /></div>
+      <div><label>Name *</label><input required name="name" autocomplete="name" /></div>
+      <div><label>Email *</label><input required type="email" name="email" autocomplete="email" /></div>
+      <div><label>Phone</label><input name="phone" type="tel" autocomplete="tel" /></div>
+    </div>
+    ${consentLine()}
+    <button class="cm-btn" type="submit">Start monthly report</button>
+    <p class="cm-form-msg ok hidden" data-cm-success></p>
+    <p class="cm-form-msg err hidden" data-cm-error>The signup could not be saved. Email justin@brandastic.com.</p>
+  </form>`;
+}
+
+function offMarketTool() {
+  return `<form class="cm-form" data-tool="off-market" novalidate>
+    <h3>Tell us what you want and we'll look for homes before they hit the market.</h3>
+    <p class="cm-fine">This is a buyer request, not a promise that an off-market home is available. Justin Nassie is not presented here as a licensed agent.</p>
+    <div class="cm-form-grid two">
+      <div style="grid-column:1/-1"><label>Neighborhoods *</label><select required name="neighborhoods" multiple size="6">${neighborhoodOptions("")}</select></div>
+      <div><label>Price range *</label><input required name="priceRange" placeholder="$1,200,000–$1,600,000" /></div>
+      <div><label>Timeline *</label><select required name="timeline"><option>0–3 months</option><option>3–6 months</option><option>6–12 months</option><option>Just researching</option></select></div>
+      <div><label>Beds *</label><input required name="beds" type="number" min="0" /></div>
+      <div><label>Baths *</label><input required name="baths" type="number" min="0" step="0.5" /></div>
+      <div style="grid-column:1/-1"><label>Must-haves</label><textarea name="mustHaves" rows="3"></textarea></div>
+      <div><label>Name *</label><input required name="name" autocomplete="name" /></div>
+      <div><label>Email *</label><input required type="email" name="email" autocomplete="email" /></div>
+      <div><label>Phone *</label><input required name="phone" type="tel" autocomplete="tel" /></div>
+    </div>
+    ${consentLine()}
+    <button class="cm-btn" type="submit">Send buyer request</button>
+    <p class="cm-form-msg ok hidden" data-cm-success>Received. We will follow up by email.</p>
+    <p class="cm-form-msg err hidden" data-cm-error>The request could not be sent. Email justin@brandastic.com.</p>
+  </form>`;
+}
+
 function tools(scope) {
   const hood = scope || "Costa Mesa";
   return {
@@ -423,22 +530,9 @@ function tools(scope) {
       <div><label>Neighborhood</label><input name="neighborhood" value="${esc(hood)}" /></div>
       <div><label>Price range</label><select name="price_range"><option>Under $900,000</option><option>$900,000–$1,300,000</option><option>$1,300,000–$1,800,000</option><option>$1,800,000–$2,500,000</option><option>$2,500,000+</option></select></div>
       <div><label>Beds</label><select name="beds"><option>Any</option><option>2+</option><option>3+</option><option>4+</option></select></div>`),
-    worth: formShell(`PropertyTrue ${hood} — home worth`, "home_worth", "What is my home worth?", "This request may produce an automated estimate. It is not an appraisal or a broker price opinion.", `
-      <div><label>Name *</label><input required name="name" /></div>
-      <div><label>Email *</label><input required type="email" name="email" /></div>
-      <div><label>Street address *</label><input required name="address" /></div>
-      <div><label>Neighborhood</label><input name="neighborhood" value="${esc(hood)}" /></div>`),
-    equity: formShell(`PropertyTrue ${hood} — monthly equity report`, "equity_report", "Monthly equity report", "Request a monthly local equity note for a Costa Mesa address. This is not an automated appraisal and does not invent a value.", `
-      <div><label>Name *</label><input required name="name" /></div>
-      <div><label>Email *</label><input required type="email" name="email" /></div>
-      <div><label>Street address *</label><input required name="address" /></div>
-      <div><label>Neighborhood</label><input name="neighborhood" value="${esc(hood)}" /></div>`),
-    offmarket: formShell(`PropertyTrue ${hood} — off-market request`, "off_market", "Off-market request", "Ask to hear about off-market conversations. This form does not publish private listings.", `
-      <div><label>Name *</label><input required name="name" /></div>
-      <div><label>Email *</label><input required type="email" name="email" /></div>
-      <div><label>Neighborhood</label><input name="neighborhood" value="${esc(hood)}" /></div>
-      <div><label>Price range</label><input name="price_range" placeholder="$1.2M–$1.6M" /></div>
-      <div style="grid-column:1/-1"><label>What are you looking for?</label><textarea name="note" rows="3"></textarea></div>`),
+    worth: homeValueTool(hood),
+    equity: equityTool(hood),
+    offmarket: offMarketTool(),
   };
 }
 
@@ -533,7 +627,7 @@ for (const n of NEIGHBORHOODS) {
     <section class="cm-section cm-section-soft" id="guide" data-section="Guide"><div class="cm-wrap cm-guide-layout">${toc}<div class="cm-prose">${sections.map((s, i) => `<h2 id="${sectionId(s, i)}" data-section="${esc(shortSection(s.h))}">${esc(s.h)}</h2>${s.html}<p class="cm-top"><a href="#main">Back to top</a></p>`).join("")}<h2 id="pockets-list" data-section="Micro-pockets">Micro-pockets</h2><div class="cm-related">${pockets.map((p) => `<a href="/${p.slug}">${esc(p.name)}</a>`).join("")}</div><h2>Sources</h2><ul class="cm-list">${n.sources.map((s) => `<li>${s}</li>`).join("")}</ul></div></div></section>
     <section class="cm-section" id="news" data-section="News"><div class="cm-wrap"><h2>Local news</h2><div class="cm-news-list">${newsHtml(4)}</div></div></section>
     <section class="cm-section cm-section-soft" id="events" data-section="Events"><div class="cm-wrap"><h2>Events</h2><div class="cm-news-list">${eventsHtml(4)}</div></div></section>
-    <section class="cm-section" id="home-value" data-section="Home value"><div class="cm-wrap" style="max-width:760px"><div class="cm-kicker">Home value</div><h2>What is my ${esc(n.name)} home worth?</h2><p class="cm-lead">This request may produce an automated estimate. It is not an appraisal or a broker price opinion.</p>${tools(n.name).worth}</div></section>
+    <section class="cm-section" id="home-value" data-section="Home value"><div class="cm-wrap" style="max-width:760px"><div class="cm-kicker">Home value</div><h2>What is my ${esc(n.name)} home worth?</h2><p class="cm-lead">Automated estimate, not an appraisal or broker price opinion. A local expert can give a full market analysis.</p>${tools(n.name).worth}<p class="cm-related" style="margin-top:1.2rem"><a href="/tools/equity-report">Monthly equity report</a><a href="/tools/off-market">Off-market buyer request</a></p></div></section>
     <section class="cm-section cm-section-soft" id="qa" data-section="Q&amp;A"><div class="cm-wrap"><h2>${esc(n.name)} questions</h2>${faqHtml(faqs)}</div></section>
     <section class="cm-section" id="alerts-bottom" data-section="Listing alerts"><div class="cm-wrap"><div class="cm-kicker">Listing alerts</div><h2>Get new listings</h2>${compactAlert(n.name)}</div></section>
     <section class="cm-section cm-section-soft" id="other" data-section="Nearby"><div class="cm-wrap"><h2>Explore other submarkets</h2><p class="cm-lead">Each Costa Mesa submarket guide is linked from this page.</p><div class="cm-related">${siblingLinks(site.id)}<a href="/costamesa">Costa Mesa overview</a></div><p class="cm-top"><a href="#main">Back to top</a></p></div></section>`,
@@ -574,7 +668,7 @@ for (const n of NEIGHBORHOODS) {
       <h2>Schools, parks, and daily errands</h2><p>Use the parent ${esc(pocket.neighborhood)} guide for campus names, park addresses, and dining districts. Newport-Mesa USD assigns schools by home address. Nearby city parks are listed in the City of Costa Mesa park directory. Dining clusters named on this site include East 17th Street, SoBeCa with The LAB and The CAMP, and South Coast Plaza. None of those districts is a substitute for walking the specific block.</p>
       <h2>Commute notes</h2><p>Costa Mesa commuting centers on SR-55, I-405, and SR-73. John Wayne Airport is the closest commercial airport. OCTA Routes 43 and 55 serve Harbor Boulevard and the Santa Ana-to-Newport Beach corridor through Costa Mesa. Drive time from ${esc(pocket.name)} depends on the exact address and the hour.</p>
       <h2>Before you rely on a pocket name</h2><p>${esc(pocket.name)} is a local name used for orientation. It is not a city council district and not a school attendance boundary. Two houses that share the pocket name can still differ in lot size, HOA status, flood or coastal-zone status, and school assignment. Walk the street, read the parcel record, and confirm school assignment with Newport-Mesa USD. The sample homes on the parent neighborhood site are labeled samples, not listings in ${esc(pocket.name)}.</p>
-      <h2>More reading</h2><p><a href="/">Back to ${esc(n.name)}</a> · <a href="/guides/adu-sb9">ADU and SB 9 guide</a> · <a href="/guides/newport-mesa-schools">Schools guide</a> · <a href="/tools/home-value">Home value request</a></p>`;
+      <h2>More reading</h2><p><a href="/">Back to ${esc(n.name)}</a> · <a href="/guides/adu-sb9">ADU and SB 9 guide</a> · <a href="/guides/newport-mesa-schools">Schools guide</a> · <a href="/tools/home-value">Home value</a> · <a href="/tools/equity-report">Monthly equity report</a> · <a href="/tools/off-market">Off-market request</a></p>`;
     record(site.id, `/${pocket.slug}`, chrome(site, {
       title: `${pocket.name} | ${n.name}`,
       description: pocket.summary,
@@ -623,18 +717,18 @@ for (const site of Object.values(SITES)) {
   const t = tools(site.name);
   const toolPages = [
     ["listing-alerts", "Listing alerts", t.alerts],
-    ["home-value", "Home value", t.worth],
-    ["equity-report", "Monthly equity report", t.equity],
-    ["off-market", "Off-market request", t.offmarket],
+    ["home-value", "Home value", homeValueTool(site.name)],
+    ["equity-report", "Monthly equity report", equityTool(site.name)],
+    ["off-market", "Off-market request", offMarketTool()],
   ];
   for (const [slug, label, form] of toolPages) {
     record(site.id, `/tools/${slug}`, chrome(site, {
       title: `${label} | ${site.name}`,
       description: `${label} for ${site.name}. Informational request form.`,
       canonical: `${site.origin}/tools/${slug}`,
-      active: slug === "home-value" ? "/tools/home-value" : "",
+      active: `/tools/${slug}`,
       schema: { "@context": "https://schema.org", "@type": "WebPage", name: label, url: `${site.origin}/tools/${slug}` },
-      main: `<section class="cm-hero"><div class="cm-wrap"><h1>${esc(label)}</h1><p class="cm-lead">Scoped to ${esc(site.name)}. Forms go to the same PropertyTrue inbox used by the investor site.</p></div></section><section class="cm-section"><div class="cm-wrap" style="max-width:760px">${form}</div></section>`,
+      main: `<section class="cm-hero"><div class="cm-wrap"><h1>${esc(label)}</h1><p class="cm-lead">Scoped to ${esc(site.name)}. ${slug === "home-value" || slug === "equity-report" ? "Automated estimate, not an appraisal or broker price opinion." : "Informational request only."} Justin Nassie is not presented here as a licensed agent.</p></div></section><section class="cm-section"><div class="cm-wrap" style="max-width:760px">${form}</div></section>`,
     }));
   }
   writeSeo(site);
@@ -706,7 +800,7 @@ writeFile("sites/costamesa-path/index.html", `<!DOCTYPE html>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
-  <link rel="stylesheet" href="/costamesa/costamesa.css?v=cm-16" />
+  <link rel="stylesheet" href="/costamesa/costamesa.css?v=cm-18" />
 </head>
 <body data-site="re">
   <a class="cm-skip" href="#main">Skip to content</a>
@@ -720,6 +814,9 @@ writeFile("sites/costamesa-path/index.html", `<!DOCTYPE html>
         ${neighborhoodMenu({ id: "re" })}
         <a class="is-active" href="/costamesa">Overview</a>
         <a href="/costamesa#qa">Q&amp;A</a>
+        <a href="/costamesa/mesa-verde/tools/home-value">Home value</a>
+        <a href="/costamesa/mesa-verde/tools/equity-report">Equity report</a>
+        <a href="/costamesa/mesa-verde/tools/off-market">Off-market</a>
         <a class="cm-btn" href="/costamesa#alerts">Listing alerts</a>
       </nav>
       <button id="cmMenuBtn" class="cm-menu-btn" aria-label="Open menu" aria-expanded="false"><span></span></button>
@@ -734,6 +831,9 @@ writeFile("sites/costamesa-path/index.html", `<!DOCTYPE html>
     <details class="cm-hoods-mobile"><summary>Submarkets</summary><div class="cm-hoods-menu">${neighborhoodItems({ id: "re" })}</div></details>
     <a class="is-active" href="/costamesa">Overview</a>
     <a href="/costamesa#qa">Q&amp;A</a>
+    <a href="/costamesa/mesa-verde/tools/home-value">Home value</a>
+    <a href="/costamesa/mesa-verde/tools/equity-report">Equity report</a>
+    <a href="/costamesa/mesa-verde/tools/off-market">Off-market</a>
     <a href="/costamesa#alerts">Listing alerts</a>
   </div>
   <main id="main">
@@ -743,6 +843,7 @@ writeFile("sites/costamesa-path/index.html", `<!DOCTYPE html>
     <section class="cm-section cm-section-soft" id="market" data-section="Market"><div class="cm-wrap"><div class="cm-kicker">Market snapshot</div><h2>Costa Mesa submarkets, late 2026</h2>${marketTable()}</div></section>
     <section class="cm-section" id="submarkets" data-section="Submarkets"><div class="cm-wrap"><div class="cm-kicker">Neighborhoods</div><h2>Costa Mesa submarkets</h2><div class="cm-hood-grid">${NEIGHBORHOODS.map(hubCard).join("")}</div></div></section>
     <section class="cm-section cm-section-soft" id="qa" data-section="Q&amp;A"><div class="cm-wrap"><h2>Costa Mesa questions</h2>${faqHtml(hubFaqsLive)}</div></section>
+    <section class="cm-section cm-section-soft" id="tools" data-section="Tools"><div class="cm-wrap"><div class="cm-kicker">Tools</div><h2>Costa Mesa lead tools</h2><div class="cm-related"><a href="/costamesa/mesa-verde/tools/home-value">Instant home value</a><a href="/costamesa/mesa-verde/tools/equity-report">Monthly equity report</a><a href="/costamesa/mesa-verde/tools/off-market">Off-market buyer request</a></div></div></section>
     <section class="cm-section" id="alerts-bottom" data-section="Listing alerts"><div class="cm-wrap"><div class="cm-kicker">Listing alerts</div><h2>Get new listings</h2>${compactAlert("Costa Mesa")}</div></section>
   </main>
   <footer class="cm-footer">
@@ -787,7 +888,7 @@ writeFile("sites/costamesa-path/index.html", `<!DOCTYPE html>
     <a class="cm-cta-primary" href="/costamesa/mesa-verde/tools/home-value">Home value</a>
     <a class="cm-cta-secondary" href="#alerts">Listing alerts</a>
   </div>
-  <script src="/costamesa/costamesa.js?v=cm-16"></script>
+  <script src="/costamesa/costamesa.js?v=cm-18"></script>
 </body>
 </html>
 `);

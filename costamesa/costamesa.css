@@ -191,6 +191,23 @@ button, input, select, textarea { font: inherit; }
 }
 .cm-form .cm-btn:hover,
 .cm-form .cm-btn:focus-visible { background: var(--blue); border-color: var(--blue); color: #fff; }
+.cm-btn-quiet { margin-top: 0.7rem; background: #fff; color: var(--navy); }
+.cm-btn-quiet:hover,
+.cm-btn-quiet:focus-visible { background: var(--blue); border-color: var(--blue); color: #fff; }
+.cm-checks { border: 0; margin: 1rem 0; padding: 0; }
+.cm-checks legend { font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600; color: var(--navy); margin-bottom: 0.4rem; }
+.cm-form .cm-checks label { display: flex; align-items: center; gap: 0.55rem; min-height: 44px; text-transform: none; letter-spacing: 0; font-size: 0.95rem; }
+.cm-form .cm-checks input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  min-height: 20px;
+  padding: 0;
+  flex: 0 0 auto;
+}
+.cm-form select[multiple] { min-height: 12rem; }
+.cm-estimate { margin-top: 1.2rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+.cm-estimate-range { font-family: "Cormorant Garamond", Georgia, serif; font-size: 2.2rem; color: var(--navy); margin: 0.3rem 0 0.6rem; }
+.cm-form [hidden] { display: none; }
 
 .cm-hero-scroll {
   position: relative;

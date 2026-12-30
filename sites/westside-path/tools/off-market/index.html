@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
-  <link rel="stylesheet" href="/costamesa/costamesa.css?v=cm-16" />
+  <link rel="stylesheet" href="/costamesa/costamesa.css?v=cm-18" />
 </head>
 <body class="" data-site="westside">
   <a class="cm-skip" href="#main">Skip to content</a>
@@ -38,6 +38,8 @@
         <a href="/costamesa/westside/pockets">Pockets</a>
         <a href="/costamesa/westside/#qa">Q&A</a>
         <a href="/costamesa/westside/tools/home-value">Home value</a>
+        <a href="/costamesa/westside/tools/equity-report">Equity report</a>
+        <a class="is-active" href="/costamesa/westside/tools/off-market">Off-market</a>
         <a href="/costamesa/westside/news">News</a>
         <a class="cm-btn" href="/costamesa/westside/tools/listing-alerts">Listing alerts</a>
       </nav>
@@ -61,27 +63,29 @@
         <a href="/costamesa/westside/pockets">Pockets</a>
         <a href="/costamesa/westside/#qa">Q&A</a>
         <a href="/costamesa/westside/tools/home-value">Home value</a>
+        <a href="/costamesa/westside/tools/equity-report">Equity report</a>
+        <a class="is-active" href="/costamesa/westside/tools/off-market">Off-market</a>
         <a href="/costamesa/westside/news">News</a>
     <a href="/costamesa/westside/tools/listing-alerts">Listing alerts</a>
   </div>
-  <main id="main"><section class="cm-hero"><div class="cm-wrap"><h1>Off-market request</h1><p class="cm-lead">Scoped to Westside Costa Mesa. Forms go to the same PropertyTrue inbox used by the investor site.</p></div></section><section class="cm-section"><div class="cm-wrap" style="max-width:760px"><form class="cm-form" data-cm-form action="https://formsubmit.co/ajax/justin@brandastic.com" method="POST">
-    <input type="hidden" name="_subject" value="PropertyTrue Westside Costa Mesa — off-market request" />
-    <input type="hidden" name="_template" value="table" />
-    <input type="hidden" name="_captcha" value="false" />
-    <input type="hidden" name="form_type" value="off_market" />
-    <input type="text" name="_honey" class="hidden" tabindex="-1" autocomplete="off" />
-    <h3>Off-market request</h3>
-    <p class="cm-fine">Ask to hear about off-market conversations. This form does not publish private listings.</p>
+  <main id="main"><section class="cm-hero"><div class="cm-wrap"><h1>Off-market request</h1><p class="cm-lead">Scoped to Westside Costa Mesa. Informational request only. Justin Nassie is not presented here as a licensed agent.</p></div></section><section class="cm-section"><div class="cm-wrap" style="max-width:760px"><form class="cm-form" data-tool="off-market" novalidate>
+    <h3>Tell us what you want and we'll look for homes before they hit the market.</h3>
+    <p class="cm-fine">This is a buyer request, not a promise that an off-market home is available. Justin Nassie is not presented here as a licensed agent.</p>
     <div class="cm-form-grid two">
-      <div><label>Name *</label><input required name="name" /></div>
-      <div><label>Email *</label><input required type="email" name="email" /></div>
-      <div><label>Neighborhood</label><input name="neighborhood" value="Westside Costa Mesa" /></div>
-      <div><label>Price range</label><input name="price_range" placeholder="$1.2M–$1.6M" /></div>
-      <div style="grid-column:1/-1"><label>What are you looking for?</label><textarea name="note" rows="3"></textarea></div></div>
-    <button class="cm-btn" type="submit" style="margin-top:1rem;">Send request</button>
+      <div style="grid-column:1/-1"><label>Neighborhoods *</label><select required name="neighborhoods" multiple size="6"><option value="eastside">Eastside Costa Mesa</option><option value="mesa-verde">Mesa Verde</option><option value="westside">Westside Costa Mesa</option><option value="south-coast-metro">South Coast Metro</option><option value="sobeca">SoBeCa</option><option value="college-park">College Park</option><option value="mesa-del-mar">Mesa del Mar</option><option value="costa-mesa">Costa Mesa, area not sure</option></select></div>
+      <div><label>Price range *</label><input required name="priceRange" placeholder="$1,200,000–$1,600,000" /></div>
+      <div><label>Timeline *</label><select required name="timeline"><option>0–3 months</option><option>3–6 months</option><option>6–12 months</option><option>Just researching</option></select></div>
+      <div><label>Beds *</label><input required name="beds" type="number" min="0" /></div>
+      <div><label>Baths *</label><input required name="baths" type="number" min="0" step="0.5" /></div>
+      <div style="grid-column:1/-1"><label>Must-haves</label><textarea name="mustHaves" rows="3"></textarea></div>
+      <div><label>Name *</label><input required name="name" autocomplete="name" /></div>
+      <div><label>Email *</label><input required type="email" name="email" autocomplete="email" /></div>
+      <div><label>Phone *</label><input required name="phone" type="tel" autocomplete="tel" /></div>
+    </div>
     <p class="cm-consent">By submitting, you agree to be contacted by phone, text, or email about real estate. Consent is not required to buy. Message and data rates may apply. Reply STOP to opt out. See the <a href="https://propertytrue.com/privacy.html">privacy policy</a>.</p>
+    <button class="cm-btn" type="submit">Send buyer request</button>
     <p class="cm-form-msg ok hidden" data-cm-success>Received. We will follow up by email.</p>
-    <p class="cm-form-msg err hidden" data-cm-error>Something went wrong. Email justin@brandastic.com.</p>
+    <p class="cm-form-msg err hidden" data-cm-error>The request could not be sent. Email justin@brandastic.com.</p>
   </form></div></section></main>
   <footer class="cm-footer">
     <div class="cm-wrap">
@@ -149,8 +153,8 @@
   </footer>
   <div class="cm-mobile-cta">
     <a class="cm-cta-primary" href="/costamesa/westside/tools/home-value">Home value</a>
-    <a class="cm-cta-secondary" href="#alerts">Listing alerts</a>
+    <a class="cm-cta-secondary" href="/costamesa/westside/tools/listing-alerts">Listing alerts</a>
   </div>
-  <script src="/costamesa/costamesa.js?v=cm-16"></script>
+  <script src="/costamesa/costamesa.js?v=cm-18"></script>
 </body>
 </html>
