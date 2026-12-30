@@ -103,6 +103,12 @@ function mapPath(pathname) {
     const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
     return `/sites/tustin-path${clean}`;
   }
+  if (pathname === "/fountainvalley" || pathname.startsWith("/fountainvalley/")) {
+    const inner = pathname === "/fountainvalley" || pathname === "/fountainvalley/" ? "/" : pathname.slice("/fountainvalley".length);
+    if (inner === "/") return "/sites/fountainvalley-path/index.html";
+    const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
+    return `/sites/fountainvalley-path${clean}`;
+  }
   if (pathname === "/missionviejo" || pathname.startsWith("/missionviejo/")) {
     const inner = pathname === "/missionviejo" || pathname === "/missionviejo/" ? "/" : pathname.slice("/missionviejo".length);
     if (inner === "/") return "/sites/missionviejo-path/index.html";
