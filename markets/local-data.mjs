@@ -29,6 +29,7 @@ import { PLACENTIA_AREAS, PLACENTIA_CITY } from "./placentia.mjs";
 import { LA_HABRA_AREAS, LA_HABRA_CITY } from "./lahabra.mjs";
 import { GARDEN_GROVE_AREAS, GARDEN_GROVE_CITY } from "./garden-grove.mjs";
 import { WESTMINSTER_AREAS, WESTMINSTER_CITY } from "./westminster.mjs";
+import { SANTA_ANA_AREAS, SANTA_ANA_CITY } from "./santa-ana.mjs";
 
 const ACS = "U.S. Census Bureau, ACS 2020–2024 5-year estimates, table B25064, median gross rent. Checked Dec. 30, 2026.";
 const FEMA = "https://msc.fema.gov/portal/search";
@@ -921,6 +922,40 @@ export const CITIES = {
     lat: 33.7523,
     lon: -117.9939,
   },
+  santaana: {
+    name: "Santa Ana",
+    base: "/santaana",
+    rent: "$2,082",
+    rentNote: "Santa Ana city median gross rent, U.S. Census Bureau ACS 2020–2024 5-year estimates, table B25064. Margin of error ±$31. Checked Dec. 30, 2026.",
+    schools: "Santa Ana Unified School District publishes a residency locator and says an address that is not found may be outside Santa Ana Unified boundaries. Garden Grove Unified School District says it serves portions of Santa Ana and assigns a neighborhood school by home address. Orange Unified School District lists Fairhaven Elementary and Panorama Elementary in Santa Ana and publishes a school locator. Tustin Unified School District publishes a district map and lists schools with Santa Ana ZIP 92705 addresses. Confirm the district for the address. A city name does not assign a school.",
+    schoolLinks: [
+      ["Santa Ana Unified residency locator", "https://www.sausd.us/departments/educational-services/support-services/enrollment"],
+      ["Santa Ana Unified school boundaries", "https://www.sausd.us/departments/business-services/facilities"],
+      ["Garden Grove Unified school boundaries", "https://www.ggusd.us/schools/"],
+      ["Orange Unified school locator and maps", "https://www.orangeusd.org/our-schools/school-locator-maps"],
+      ["Tustin Unified district map", "https://www.tustin.k12.ca.us/about-us/district-map"],
+    ],
+    hoa: "HOA status varies by tract. Confirm dues and rules for the parcel.",
+    mello: "No neighborhood Mello-Roos range is published here. Check the parcel tax bill.",
+    flood: "Flood zone is a parcel fact. Check the address on the FEMA flood map.",
+    fire: "Fire-hazard zone is a parcel fact. Check the CAL FIRE map for the address.",
+    insurance: "Insurance cost depends on the parcel and the policy. This page does not publish a premium.",
+    adu: "The City of Santa Ana says ADUs and JADUs may not be used as a short-term vacation rental and can be rented for periods of 30 days or more. Confirm current Santa Ana ADU standards with the city before designing a unit.",
+    sb9: "Lot-split eligibility depends on the parcel and current city and state rules.",
+    str: "Santa Ana Municipal Code Article XXI of Chapter 8, sections 8-3400 through 8-3402, as published on Municode, makes it unlawful to offer, advertise, or rent a home-sharing rental or a short-term or vacation rental for less than 30 consecutive days. A home-sharing rental is a rental of less than 30 days while an owner lives on site. A short-term or vacation rental is a rental of less than 30 days without the owner concurrently occupying the home. The article cites Ordinances NS-3060, NS-3061, and NS-3072. On April 20, 2026, the Orange County Superior Court granted a writ in Santa Ana Short-Term Rental Alliance v. City of Santa Ana, Case No. 30-2024-01404861-CU-WM-CXC, and ordered the city to set aside the ordinance approvals. On December 15, 2026, the City Council adopted Ordinance NS-3107 on second reading, 6–0, to repeal Article XXI. Published city staff materials identified January 15, 2027, as the anticipated effective date. Section 41-190(a) says a building or land may not be used for any purpose other than one permitted in the district, and that uses not expressly permitted in any zoning district are prohibited. The city ADU page says ADUs and JADUs may not be used as short-term vacation rentals and may be rented for 30 days or more. Confirm the current rule for the address with the city before renting.",
+    rulesLinks: [
+      ["Santa Ana short-term rental ban notice", "https://santa-ana.gov/short-term-rentals-ban/"],
+      ["Santa Ana short-term rentals, Article XXI", "https://library.municode.com/ca/santa_ana/codes/code_of_ordinances?nodeId=PTIITHCO_CH8BUST_ARTXXISHRMRE"],
+      ["Santa Ana zoning general restrictions, section 41-190", "https://library.municode.com/ca/santa_ana/codes/code_of_ordinances?nodeId=PTIITHCO_CH41ZO_ARTIIUSDIENPR_S41-190GERE"],
+      ["Santa Ana ADU and JADU standards", "https://santa-ana.gov/adu-jadu-development-standards/"],
+      ["Santa Ana City Council, December 15, 2026", "https://sapulse.org/meeting-5163.html"],
+    ],
+    commute: "This page does not publish one drive time. Open directions for the address.",
+    pipeline: "No neighborhood-wide development count is published here. Check the Santa Ana planning docket.",
+    priceNote: "Santa Ana figures are the labeled medians already published on each page. Not live MLS data.",
+    lat: 33.7455,
+    lon: -117.8677,
+  },
 };
 
 const NOTES = {
@@ -1156,6 +1191,7 @@ export function allPages() {
     ...marketPages("lahabra", LA_HABRA_AREAS, "lahabra-path", CITIES.lahabra),
     ...marketPages("gardengrove", GARDEN_GROVE_AREAS, "gardengrove-path", CITIES.gardengrove),
     ...marketPages("westminster", WESTMINSTER_AREAS, "westminster-path", CITIES.westminster),
+    ...marketPages("santaana", SANTA_ANA_AREAS, "santaana-path", CITIES.santaana),
   ];
 }
 
@@ -1195,6 +1231,7 @@ export function cityMedian(cityKey) {
     lahabra: LA_HABRA_CITY,
     gardengrove: GARDEN_GROVE_CITY,
     westminster: WESTMINSTER_CITY,
+    santaana: SANTA_ANA_CITY,
   };
   return map[cityKey] || null;
 }

@@ -111,6 +111,9 @@ Public pages are listed at https://propertytrue.com/sitemap.xml. Public pages ar
 - [West Garden Grove](https://propertytrue.com/gardengrove/west-garden-grove): West Garden Grove guide with a labeled sale-price median and lead tools.
 - [Garden Grove](https://propertytrue.com/gardengrove): Garden Grove overview, labeled area sale prices, and Garden Grove lead tools.
 - [Westminster](https://propertytrue.com/westminster): Westminster overview, labeled city sale price, and Westminster lead tools.
+- [Downtown Santa Ana](https://propertytrue.com/santaana/downtown-santa-ana): Downtown Santa Ana guide with a labeled sale-price median and lead tools.
+- [Riverview West](https://propertytrue.com/santaana/riverview-west): Riverview West guide with a labeled sale-price median and lead tools.
+- [Santa Ana](https://propertytrue.com/santaana): Santa Ana overview, labeled area sale prices, and Santa Ana lead tools.
 - [Laguna Niguel](https://propertytrue.com/lagunaniguel): Laguna Niguel overview, labeled area sale prices, and Laguna Niguel lead tools.
 - [Costa Mesa](https://propertytrue.com/costamesa): Costa Mesa overview, labeled late-2026 submarket prices, and all six neighborhood guides.
 - [Newport Coast](https://propertytrue.com/newportbeach/newport-coast): Newport Coast guide with a labeled sale-price median and Newport Coast lead tools.
