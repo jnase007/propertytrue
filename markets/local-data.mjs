@@ -25,6 +25,7 @@ import { CYPRESS_AREAS, CYPRESS_CITY } from "./cypress.mjs";
 import { BUENA_PARK_AREAS, BUENA_PARK_CITY } from "./buena-park.mjs";
 import { FULLERTON_AREAS, FULLERTON_CITY } from "./fullerton.mjs";
 import { BREA_AREAS, BREA_CITY } from "./brea.mjs";
+import { PLACENTIA_AREAS, PLACENTIA_CITY } from "./placentia.mjs";
 
 const ACS = "U.S. Census Bureau, ACS 2020–2024 5-year estimates, table B25064, median gross rent. Checked Dec. 30, 2026.";
 const FEMA = "https://msc.fema.gov/portal/search";
@@ -791,6 +792,36 @@ export const CITIES = {
     lat: 33.9167,
     lon: -117.9001,
   },
+  placentia: {
+    name: "Placentia",
+    base: "/placentia",
+    rent: "$2,388",
+    rentNote: "Placentia city median gross rent, U.S. Census Bureau ACS 2020–2024 5-year estimates, table B25064. Margin of error ±$84. Checked Dec. 30, 2026.",
+    schools: "Placentia-Yorba Linda Unified publishes a find-your-school locator. The City of Placentia publishes a school-of-residence finder. Confirm the assignment for the address. A city name does not assign a school.",
+    schoolLinks: [
+      ["Placentia-Yorba Linda Unified find your school", "https://www2.pylusd.org/fys/schoollu.asp"],
+      ["City of Placentia school of residence finder", "https://experience.arcgis.com/experience/ebc354da658d46b6ab4847dae3b8fde1"],
+    ],
+    hoa: "HOA status varies by tract. Confirm dues and rules for the parcel.",
+    mello: "No neighborhood Mello-Roos range is published here. Check the parcel tax bill.",
+    flood: "Flood zone is a parcel fact. Check the address on the FEMA flood map.",
+    fire: "Fire-hazard zone is a parcel fact. Check the CAL FIRE map for the address.",
+    insurance: "Insurance cost depends on the parcel and the policy. This page does not publish a premium.",
+    adu: "Confirm current Placentia ADU standards with the city before designing a unit. This page does not restate a size cap that was not rechecked on the city site for this update.",
+    sb9: "Lot-split eligibility depends on the parcel and current city and state rules.",
+    str: "Placentia Municipal Code chapter 6.45 requires a short-term residential rental operating permit and a city business license. Ordinance O-2026-04, adopted May 5, 2026, caps operating permits at about 0.5% of city housing units and bars short-term rentals in apartment buildings or developments where units are not individually owned. The city page says a short-term rental is a rental of 29 consecutive days or less, the minimum stay is two consecutive nights, occupancy is limited to two persons per bedroom with children under six exempt and not more than ten occupants, and a 300-foot separation applies. The city page also says short-term rentals are not permitted on a property with an ADU or JADU. The city page, checked Dec. 30, 2026, still says a temporary moratorium on new permits lasts until Ordinance O-2026-04 takes effect, and that applications were to begin June 8, 2026, subject to permit availability. Confirm current permit intake with the city. Section 5.08.500, checked Dec. 30, 2026, lists a 10% transient occupancy tax. The December 15, 2026 election certification says Measure L was approved as Ordinance O-2026-11 and takes effect January 1, 2027, setting the rate at 14%. Confirm the current rate with the city before renting.",
+    rulesLinks: [
+      ["City of Placentia short-term residential rentals", "https://placentia.org/881/Short-Term-Rentals"],
+      ["Placentia Municipal Code chapter 6.45", "https://ecode360.com/42698885"],
+      ["Placentia Ordinance O-2026-04", "https://www.placentia.org/DocumentCenter/View/16656/Short-Term-Rental-Ordinance-No-O-2026-04"],
+      ["Placentia transient occupancy tax, section 5.08.500", "https://ecode360.com/42698125"],
+    ],
+    commute: "This page does not publish one drive time. Open directions for the address.",
+    pipeline: "No neighborhood-wide development count is published here. Check the Placentia planning docket.",
+    priceNote: "Placentia figures are the labeled medians already published on each page. Not live MLS data.",
+    lat: 33.8722,
+    lon: -117.8703,
+  },
 };
 
 const NOTES = {
@@ -1022,6 +1053,7 @@ export function allPages() {
     ...marketPages("buenapark", BUENA_PARK_AREAS, "buenapark-path", CITIES.buenapark),
     ...marketPages("fullerton", FULLERTON_AREAS, "fullerton-path", CITIES.fullerton),
     ...marketPages("brea", BREA_AREAS, "brea-path", CITIES.brea),
+    ...marketPages("placentia", PLACENTIA_AREAS, "placentia-path", CITIES.placentia),
   ];
 }
 
@@ -1057,6 +1089,7 @@ export function cityMedian(cityKey) {
     buenapark: BUENA_PARK_CITY,
     fullerton: FULLERTON_CITY,
     brea: BREA_CITY,
+    placentia: PLACENTIA_CITY,
   };
   return map[cityKey] || null;
 }
