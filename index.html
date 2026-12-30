@@ -62,8 +62,7 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png?v=logo-vector-1" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=logo-vector-1" />
   <link rel="stylesheet" href="/styles.css?v=nav-room-1" />
-  <link rel="stylesheet" href="/home.css?v=home-2" />
-  <link rel="preload" as="image" href="/assets/home/house-day-1600.webp" type="image/webp" />
+  <link rel="stylesheet" href="/home.css?v=home-4" />
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-XVB77V9250"></script>
 <script>
@@ -119,40 +118,94 @@
 </header>
 
   <main>
-    <section class="home-hero" aria-label="Orange County home, day to night">
+    <section class="home-hero" aria-labelledby="hero-title">
       <div class="home-hero-pin">
-        <div class="home-hero-media">
-          <picture>
-            <source srcset="/assets/home/house-day-900.webp" media="(max-width: 700px)" type="image/webp" />
-            <source srcset="/assets/home/house-day-1600.webp" type="image/webp" />
-            <img class="home-hero-day" src="/assets/home/house-day-1600.jpg" alt="A single-story Orange County house in Mesa Verde, Costa Mesa, photographed in daylight" width="1600" height="900" />
-          </picture>
-          <picture>
-            <source srcset="/assets/home/house-night-900.webp" media="(max-width: 700px)" type="image/webp" />
-            <source srcset="/assets/home/house-night-1600.webp" type="image/webp" />
-            <img class="home-hero-night" src="/assets/home/house-night-1600.jpg" alt="" width="1600" height="900" decoding="async" />
-          </picture>
-          <div class="home-hero-scrim" aria-hidden="true"></div>
-        </div>
-        <div class="home-hero-copy">
-          <p class="home-hero-kicker"><span class="eyebrow-dot"></span> Private Capital · By Invitation</p>
-          <h1>
-            <span class="reveal-line">Precision capital.</span><br />
-            <span class="reveal-line"><em>Private relationships.</em></span><br />
-            <span class="reveal-line">Enduring real assets.</span>
-          </h1>
-          <p class="home-hero-lead">A private real estate capital brand for operators and investors — direct relationships.</p>
-          <div class="hero-actions">
-            <a class="btn btn-gold" href="/truestorage-menifee.html">Enter TrueStorage</a>
-            <a class="btn btn-ghost-light" href="/track-record.html">View Marks</a>
+        <canvas class="mf-sky" aria-hidden="true"></canvas>
+        <div class="mf-glass" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="mf-layout">
+          <div class="home-hero-copy">
+            <p class="home-hero-kicker"><span class="eyebrow-dot"></span> Orange County real estate</p>
+            <h1 id="hero-title">
+              <span class="reveal-line">Invest alongside</span><br />
+              <span class="reveal-line"><em>PropertyTrue.</em></span>
+            </h1>
+            <p class="home-hero-lead">PropertyTrue raises capital from investors to invest in houses, apartment communities, and self-storage.</p>
+            <div class="hero-actions">
+              <a class="btn btn-gold" href="/truestorage-menifee.html">Enter TrueStorage</a>
+              <a class="btn btn-ghost-light" href="/track-record.html">View Marks</a>
+            </div>
+          </div>
+          <div class="mf-stage">
+            <div class="mf-tower" aria-hidden="true">
+              <div class="mf-crown">
+                <span class="mf-rail"></span>
+                <span class="mf-deck-glow"></span>
+              </div>
+              <div class="mf-floor" data-floor="8" data-kind="penthouse">
+                <span class="mf-win"></span><span class="mf-win"></span><span class="mf-win"></span><span class="mf-win"></span>
+              </div>
+              <div class="mf-floor" data-floor="7" data-kind="two">
+                <span class="mf-win"></span><span class="mf-win"></span><span class="mf-win"></span><span class="mf-win"></span><span class="mf-win"></span><span class="mf-win"></span>
+              </div>
+              <div class="mf-floor" data-floor="6" data-kind="one">
+                <span class="mf-win"></span><span class="mf-win"></span><span class="mf-win"></span><span class="mf-win"></span><span class="mf-win"></span><span class="mf-win"></span>
+              </div>
+              <div class="mf-floor" data-floor="5" data-kind="studio">
+                <span class="mf-win"></span><span class="mf-win"></span><span class="mf-win"></span><span class="mf-win"></span><span class="mf-win"></span><span class="mf-win"></span><span class="mf-win"></span><span class="mf-win"></span>
+              </div>
+              <div class="mf-floor" data-floor="4" data-kind="lounge">
+                <span class="mf-win mf-win-wide"></span><span class="mf-win mf-win-wide"></span><span class="mf-win mf-win-wide"></span>
+              </div>
+              <div class="mf-floor" data-floor="3" data-kind="fitness">
+                <span class="mf-win"></span><span class="mf-win"></span><span class="mf-win"></span><span class="mf-win"></span><span class="mf-win"></span>
+              </div>
+              <div class="mf-floor mf-floor-pool" data-floor="2" data-kind="pool">
+                <span class="mf-pool"></span>
+              </div>
+              <div class="mf-floor mf-floor-park" data-floor="1" data-kind="parking">
+                <span class="mf-bay"></span><span class="mf-bay"></span><span class="mf-bay"></span><span class="mf-bay"></span>
+              </div>
+              <div class="mf-plinth"></div>
+            </div>
+            <div class="mf-callout">
+              <p class="mf-callout-kicker">Now lit</p>
+              <p class="mf-callout-name" id="mfFloorName">Parking</p>
+              <p class="mf-callout-note" id="mfFloorNote">Ground level, under the residences.</p>
+            </div>
+            <ol class="mf-floor-list">
+              <li data-floor="1">Parking</li>
+              <li data-floor="2">Pool courtyard</li>
+              <li data-floor="3">Fitness</li>
+              <li data-floor="4">Coworking lounge</li>
+              <li data-floor="5">Studio</li>
+              <li data-floor="6">1 bedroom</li>
+              <li data-floor="7">2 bedroom</li>
+              <li data-floor="8">Penthouse</li>
+              <li data-floor="9">Rooftop deck</li>
+            </ol>
           </div>
         </div>
-        <div class="home-hero-arrive">
-          <p class="home-hero-kicker">Mesa Verde · Costa Mesa</p>
-          <h2>The house holds the day.<br />Then the lights come on.</h2>
+        <div class="mf-assets" id="mfAssets">
+          <p class="mf-assets-kicker">Three ways the capital is invested</p>
+          <ul>
+            <li>Single-family homes</li>
+            <li>Apartment communities</li>
+            <li>Self-storage</li>
+          </ul>
         </div>
-        <p class="home-scroll-cue">Scroll to move from day to night</p>
+        <p class="home-scroll-cue">Scroll to raise the building</p>
         <div class="home-hero-progress" aria-hidden="true"><span></span></div>
+      </div>
+    </section>
+
+    <section class="home-asset-strip" aria-labelledby="asset-strip-title">
+      <div class="container">
+        <p class="kicker" id="asset-strip-title">What PropertyTrue invests in</p>
+        <ul>
+          <li>Single-family homes</li>
+          <li>Apartment communities</li>
+          <li>Self-storage</li>
+        </ul>
       </div>
     </section>
 
@@ -286,19 +339,8 @@
     </section>
 
     <section class="section">
-      <div class="container split">
+      <div class="container">
         <div class="reveal">
-          <div class="home-principal-mark">
-            <div class="kicker">Principal</div>
-            <h3>Justin Nassie</h3>
-            <p>Active commercial real estate investor since 2007 — including office properties he owns. Helped raise capital across ~$100M in deals for ~15 U.S. syndicators over the past six years, with partnered outcomes historically spanning an approximate 8–30% IRR range (deal-dependent; not a guarantee). Sperry Van Ness portfolio marketing (~$100M), private equity finance background, and founder of Brandastic.</p>
-            <div class="hero-actions" style="margin-top:1.1rem;">
-              <a class="btn btn-outline" href="/about.html">About Justin</a>
-              <a class="btn btn-gold" href="/access.html">Contact Us</a>
-            </div>
-          </div>
-        </div>
-        <div class="reveal reveal-delay-1">
           <div class="kicker">The Standard</div>
           <h2 style="font-size:clamp(2.1rem,4vw,3.15rem);line-height:1.04;letter-spacing:-0.02em;">Operator-aware capital.<br /><em style="font-style:italic;color:var(--gold-deep);">Principal standards.</em></h2>
           <div class="divider-gold"></div>
@@ -592,6 +634,6 @@
     <script src="/vendor/ScrollTrigger.min.js"></script>
     <script src="/vendor/lenis.min.js"></script>
     <script src="/site.js?v=lead-2"></script>
-    <script src="/home.js?v=home-2"></script>
+    <script src="/home.js?v=home-4"></script>
 </body>
 </html>
