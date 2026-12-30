@@ -192,7 +192,7 @@
         const isCta = href.includes("access");
         if (isCta) {
           a.classList.add("mobile-cta-link");
-          a.textContent = "Request Private Access";
+          a.textContent = "Contact us";
         } else {
           const num = document.createElement("span");
           num.className = "nav-num";
@@ -235,7 +235,7 @@
   if (!isAccess && !document.querySelector(".mobile-cta")) {
     const bar = document.createElement("div");
     bar.className = "mobile-cta";
-    bar.innerHTML = '<a class="btn btn-gold" href="/access.html">Request Private Access</a>';
+    bar.innerHTML = '<a class="btn btn-gold" href="/access.html">Contact us</a>';
     document.body.appendChild(bar);
     document.body.classList.add("has-mobile-cta");
 

@@ -1,4 +1,4 @@
-[Latest Offering TrueStorage Menifee — Self-Storage Co-Invest · Menifee / Inland Empire View property](https://propertytrue.com/truestorage-menifee.html)
+[Latest Offering TrueStorage Menifee — Self-Storage Co-Invest · Menifee / Inland Empire See TrueStorage](https://propertytrue.com/truestorage-menifee.html)
 
 [Property True](https://propertytrue.com/)
 
@@ -20,9 +20,9 @@ Private Capital · By Invitation
 
 A private real estate capital brand for operators and investors — direct relationships.
 
-[Enter TrueStorage](https://propertytrue.com/truestorage-menifee.html)
+[Invest](https://propertytrue.com/truestorage-menifee.html)
 
-[View Marks](https://propertytrue.com/track-record.html)
+[Learn more](https://propertytrue.com/about.html)
 
 Posture
 
@@ -40,59 +40,7 @@ Process
 
 Direct · private
 
-Enter the room
 
-## Four doors. One private standard.
-
-Whether you invest, operate, or want the principal behind the brand — pick a lane and go deeper.
-
-01 · Live
-
-### TrueStorage Menifee
-
-First self-storage co-invest chapter: land + ~10,000 sq ft ground-up — named concept, design language, private process.
-
-Open the deal room →
-
-[TrueStorage Menifee](https://propertytrue.com/truestorage-menifee.html)
-
-02
-
-### Track Record
-
-Capital raised and partnership marks with operator-sponsors — stated precisely.
-
-View marks →
-
-[Track Record](https://propertytrue.com/track-record.html)
-
-03
-
-### IE Market Brief
-
-Educational Inland Empire self-storage brief — growth, metro signals, site-selection frame, private follow-up.
-
-Read brief →
-
-[IE Market Brief](https://propertytrue.com/ie-self-storage-market-report.html)
-
-04
-
-### Private Access
-
-Share context for a direct conversation. If there is mutual fit, you hear back personally.
-
-Request access →
-
-[Private Access](https://propertytrue.com/access.html)
-
-05
-
-### The Principal
-
-Justin Nassie — operator-aware capital, precise language, private process.
-
-About Justin →
 
 [The Principal](https://propertytrue.com/about.html)
 
@@ -138,13 +86,13 @@ Partnered experience is stated as partnered experience. Precise language only.
 
 Opportunities move through private rooms and direct dialogue.
 
-[Explore Approach](https://propertytrue.com/approach.html)
+[Our approach](https://propertytrue.com/approach.html)
 
 Track Record
 
 ## Partnered marks. Precisely stated.
 
-[Full track record →](https://propertytrue.com/track-record.html)
+[See the track record](https://propertytrue.com/track-record.html)
 
 Westminster Square townhouse community exterior in Westminster, Orange County
 
@@ -248,11 +196,11 @@ Role
 
 Principal · Co-Invest
 
-[Enter Deal Room](https://propertytrue.com/truestorage-menifee.html)
+[See TrueStorage](https://propertytrue.com/truestorage-menifee.html)
 
-[Pitch Deck](https://propertytrue.com/truestorage-menifee-deck.html)
+[See the pitch deck](https://propertytrue.com/truestorage-menifee-deck.html)
 
-[Read Thesis](https://propertytrue.com/thesis.html)
+[Read our thesis](https://propertytrue.com/thesis.html)
 
 Planning overview only. Not an offer of securities. No public returns, equity targets, or invest button.
 
@@ -266,7 +214,7 @@ TrueStorage
 
 Design language, development path, and co-invest framing for a compact Inland Empire storage asset.
 
-Open full plan →
+See TrueStorage →
 
 [https://propertytrue.com/truestorage-menifee.html](https://propertytrue.com/truestorage-menifee.html)
 

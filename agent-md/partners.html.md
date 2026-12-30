@@ -1,4 +1,4 @@
-[Latest Offering TrueStorage Menifee — Self-Storage Co-Invest · Menifee / Inland Empire View property](https://propertytrue.com/truestorage-menifee.html)
+[Latest Offering TrueStorage Menifee — Self-Storage Co-Invest · Menifee / Inland Empire See TrueStorage](https://propertytrue.com/truestorage-menifee.html)
 
 [Property True](https://propertytrue.com/)
 
@@ -34,7 +34,7 @@ Defined partnership economics. Clean role language. No free capital harvesting. 
 
 If you are an operator exploring a co-sponsor or capital partnership conversation, request access and note your role as Operator / Sponsor Partner.
 
-[Talk With Property True](https://propertytrue.com/access.html)
+[Contact us](https://propertytrue.com/access.html)
 
 Property True
 

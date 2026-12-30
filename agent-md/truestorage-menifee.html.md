@@ -1,4 +1,4 @@
-[Latest Offering TrueStorage Menifee — Self-Storage Co-Invest · Menifee / Inland Empire View property](https://propertytrue.com/truestorage-menifee.html)
+[Latest Offering TrueStorage Menifee — Self-Storage Co-Invest · Menifee / Inland Empire See TrueStorage](https://propertytrue.com/truestorage-menifee.html)
 
 [Property True](https://propertytrue.com/)
 
@@ -30,9 +30,9 @@ Returns + charts
 
 Timeline
 
-[Start here](https://propertytrue.com/truestorage-menifee.html#overview)
+[See the overview](https://propertytrue.com/truestorage-menifee.html#overview)
 
-[Jump to returns](https://propertytrue.com/truestorage-menifee.html#projections)
+[See projected returns](https://propertytrue.com/truestorage-menifee.html#projections)
 
 [Contact](https://propertytrue.com/truestorage-menifee.html#next)
 
@@ -190,7 +190,7 @@ We do not lead with “CBRE says #1 market” or citywide undersupply without a 
 
 Matthews Real Estate Investment Services, California Self-Storage Market Report 2026 (Yardi Matrix / RCA cited therein); U.S. Census / ACS population figures for Menifee. Full brief remains available as a downloadable-style page if needed — but the investor-facing story lives here.
 
-[Open full market brief page](https://propertytrue.com/ie-self-storage-market-report.html)
+[See the market brief](https://propertytrue.com/ie-self-storage-market-report.html)
 
 Design Language
 
@@ -262,7 +262,7 @@ Development risk is real: basis, entitlement, lease-up, rates. The model is inte
 
 [See project timeline](https://propertytrue.com/truestorage-menifee.html#timeline)
 
-[Open fullscreen deck](https://propertytrue.com/truestorage-menifee-deck.html)
+[See the pitch deck](https://propertytrue.com/truestorage-menifee-deck.html)
 
 Illustrative planning model
 
@@ -374,7 +374,7 @@ How to use this page
 
 Scroll the sticky tabs: market context → pitch summary → charted returns → interactive calculator → timeline → contact. No separate page required for the investor walkthrough.
 
-[Open calculator below](https://propertytrue.com/truestorage-menifee.html#calculator)
+[See the calculator](https://propertytrue.com/truestorage-menifee.html#calculator)
 
 [Contact](https://propertytrue.com/truestorage-menifee.html#next)
 

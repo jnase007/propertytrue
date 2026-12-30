@@ -1,4 +1,4 @@
-[Latest Offering TrueStorage Menifee — Self-Storage Co-Invest · Menifee / Inland Empire View property](https://propertytrue.com/truestorage-menifee.html)
+[Latest Offering TrueStorage Menifee — Self-Storage Co-Invest · Menifee / Inland Empire See TrueStorage](https://propertytrue.com/truestorage-menifee.html)
 
 [Property True](https://propertytrue.com/)
 
@@ -26,7 +26,7 @@ Updated July 2026
 
 Focus: Menifee / west Riverside corridor
 
-[Request Full Brief](https://propertytrue.com/ie-self-storage-market-report.html#request-brief)
+[Request the brief](https://propertytrue.com/ie-self-storage-market-report.html#request-brief)
 
 [TrueStorage Menifee](https://propertytrue.com/truestorage-menifee.html)
 
@@ -202,9 +202,9 @@ TrueStorage
 
 TrueStorage is Property True’s multi-site self-storage brand. First chapter: **TrueStorage Menifee** — land + ~10,000 sq ft ground-up posture, elevated modern-industrial design, digital-first operations intent, private co-invest process.
 
-[View Property Page](https://propertytrue.com/truestorage-menifee.html)
+[See TrueStorage](https://propertytrue.com/truestorage-menifee.html)
 
-[Pitch Deck](https://propertytrue.com/truestorage-menifee-deck.html)
+[See the pitch deck](https://propertytrue.com/truestorage-menifee-deck.html)
 
 TrueStorage Menifee concept
 
@@ -216,7 +216,7 @@ Latest Offering
 
 Partner-safe property page — design, timeline, and private next step.
 
-Open property →
+See TrueStorage →
 
 [https://propertytrue.com/truestorage-menifee.html](https://propertytrue.com/truestorage-menifee.html)
 
@@ -246,7 +246,7 @@ I am a… *
 
 What would you like next? *
 
-[General Contact](https://propertytrue.com/access.html)
+[Contact us](https://propertytrue.com/access.html)
 
 Educational / relationship request only. No securities are offered through this form. Past performance and third-party market data are not guarantees of future results.
 
