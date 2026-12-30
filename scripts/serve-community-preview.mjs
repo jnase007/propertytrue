@@ -121,6 +121,12 @@ function mapPath(pathname) {
     const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
     return `/sites/alisoviejo-path${clean}`;
   }
+  if (pathname === "/ranchosantamargarita" || pathname.startsWith("/ranchosantamargarita/")) {
+    const inner = pathname === "/ranchosantamargarita" || pathname === "/ranchosantamargarita/" ? "/" : pathname.slice("/ranchosantamargarita".length);
+    if (inner === "/") return "/sites/ranchosantamargarita-path/index.html";
+    const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
+    return `/sites/ranchosantamargarita-path${clean}`;
+  }
   if (pathname === "/missionviejo" || pathname.startsWith("/missionviejo/")) {
     const inner = pathname === "/missionviejo" || pathname === "/missionviejo/" ? "/" : pathname.slice("/missionviejo".length);
     if (inner === "/") return "/sites/missionviejo-path/index.html";
