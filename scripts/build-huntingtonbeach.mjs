@@ -28,7 +28,7 @@ function money(value) {
   return `$${Number(value).toLocaleString("en-US")}`;
 }
 
-const LIVE_HUNTINGTON_BEACH = new Set(["downtown", "huntington-harbour"]);
+const LIVE_HUNTINGTON_BEACH = new Set(["downtown", "huntington-harbour", "seacliff"]);
 
 function areaHref(slug) {
   return LIVE_HUNTINGTON_BEACH.has(slug) ? `/huntingtonbeach/${slug}` : null;
