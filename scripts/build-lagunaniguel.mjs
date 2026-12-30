@@ -28,7 +28,7 @@ function money(value) {
   return `$${Number(value).toLocaleString("en-US")}`;
 }
 
-const LIVE_LAGUNA_NIGUEL = new Set(["bear-brand", "ocean-ranch", "kite-hill", "niguel-summit", "crown-valley-highlands"]);
+const LIVE_LAGUNA_NIGUEL = new Set(["bear-brand", "ocean-ranch", "kite-hill", "niguel-summit", "crown-valley-highlands", "rancho-niguel"]);
 
 function areaHref(slug) {
   return LIVE_LAGUNA_NIGUEL.has(slug) ? `/lagunaniguel/${slug}` : null;
