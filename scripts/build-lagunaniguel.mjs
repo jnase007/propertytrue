@@ -28,7 +28,7 @@ function money(value) {
   return `$${Number(value).toLocaleString("en-US")}`;
 }
 
-const LIVE_LAGUNA_NIGUEL = new Set();
+const LIVE_LAGUNA_NIGUEL = new Set(["bear-brand"]);
 
 function areaHref(slug) {
   return LIVE_LAGUNA_NIGUEL.has(slug) ? `/lagunaniguel/${slug}` : null;
@@ -426,7 +426,7 @@ write(
 
 function areaFaqs(area) {
   const price = money(area.median);
-  const ppsf = money(area.ppsf);
+  const ppsf = area.ppsf ? money(area.ppsf) : "Not published";
   return [
     { q: `What is ${area.name}?`, a: `${area.blurb} ${area.facts[0]}` },
     { q: `What homes are typical in ${area.name}?`, a: `${area.housing}. ${area.facts[1]}` },
@@ -491,7 +491,7 @@ function writeArea(area) {
     </section>
     <section class="cm-section" id="alerts" data-section="Listing alerts"><div class="cm-wrap" style="max-width:760px"><div class="cm-kicker">Listing alerts</div><h2>New-listing alerts</h2>${alertForm()}</div></section>
     <section class="cm-section cm-section-soft" id="overview" data-section="Overview"><div class="cm-wrap cm-prose"><div class="cm-kicker">Area guide</div><h2>${esc(area.name)} at a glance</h2>${area.facts.map((fact) => `<p>${esc(fact)}</p>`).join("")}<p>Price source: ${esc(area.priceLabel)}. Checked Dec. 30, 2026.</p></div></section>
-    <section class="cm-section" id="market" data-section="Market"><div class="cm-wrap"><div class="cm-kicker">Market snapshot</div><h2>${esc(area.name)} sales</h2><div class="cm-table-wrap"><table><thead><tr><th>Figure</th><th>Value</th><th>Label</th></tr></thead><tbody><tr><td>Median sale price</td><td>${money(area.median)}</td><td>${esc(area.priceLabel)}</td></tr><tr><td>Median price per sq ft</td><td>${money(area.ppsf)}</td><td>${esc(area.priceLabel)}</td></tr><tr><td>Change vs. a year earlier</td><td>${esc(area.yoy)}</td><td>Median sale price</td></tr><tr><td>Homes sold</td><td>${area.sold}</td><td>Count in the labeled source</td></tr><tr><td>Median days on market</td><td>${area.dom}</td><td>Labeled source</td></tr></tbody></table></div><p class="cm-fine">Checked Dec. 30, 2026. Not live MLS data.</p></div></section>
+    <section class="cm-section" id="market" data-section="Market"><div class="cm-wrap"><div class="cm-kicker">Market snapshot</div><h2>${esc(area.name)} sales</h2><div class="cm-table-wrap"><table><thead><tr><th>Figure</th><th>Value</th><th>Label</th></tr></thead><tbody><tr><td>Median sale price</td><td>${money(area.median)}</td><td>${esc(area.priceLabel)}</td></tr><tr><td>Median price per sq ft</td><td>${area.ppsf ? money(area.ppsf) : "Not published"}</td><td>${esc(area.priceLabel)}</td></tr><tr><td>Change vs. a year earlier</td><td>${esc(area.yoy)}</td><td>Median sale price</td></tr><tr><td>Homes sold</td><td>${area.sold}</td><td>Count in the labeled source</td></tr><tr><td>Median days on market</td><td>${area.dom}</td><td>Labeled source</td></tr></tbody></table></div><p class="cm-fine">Checked Dec. 30, 2026. Not live MLS data.</p></div></section>
     <section class="cm-section cm-section-soft" id="homes" data-section="Sample homes"><div class="cm-wrap"><div class="cm-kicker">Samples only</div><h2>Sample homes</h2><p class="cm-lead">These are labeled samples for illustration. They are not listings and not recent sales.</p><div class="cm-homes">${sampleHomes(area)}</div></div></section>
     <section class="cm-section" id="tools" data-section="Tools"><div class="cm-wrap"><div class="cm-kicker">Tools</div><h2>${esc(area.name)} lead tools</h2><div class="cm-related"><a href="${base}/tools/home-value">Instant home value</a><a href="${base}/tools/equity-report">Monthly equity report</a><a href="${base}/tools/off-market">Off-market buyer request</a></div></div></section>
     <section class="cm-section cm-section-soft" id="qa" data-section="Q&amp;A"><div class="cm-wrap"><h2>${esc(area.name)} questions</h2>${faqHtml(faqs)}</div></section>
