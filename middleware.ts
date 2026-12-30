@@ -380,6 +380,13 @@ export default function middleware(request: Request) {
         headers: { Vary: mergeVary("Accept-Encoding, Host") },
       });
     }
+    if (pathname === "/anaheim" || pathname.startsWith("/anaheim/")) {
+      const inner = pathname === "/anaheim" ? "/" : pathname.slice("/anaheim".length) || "/";
+      const file = inner === "/" ? "/sites/anaheim-path/index.html" : `/sites/anaheim-path${inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`}`;
+      return rewrite(new URL(file, request.url), {
+        headers: { Vary: mergeVary("Accept-Encoding, Host") },
+      });
+    }
     if (pathname === "/missionviejo" || pathname.startsWith("/missionviejo/")) {
       const inner = pathname === "/missionviejo" ? "/" : pathname.slice("/missionviejo".length) || "/";
       const file = inner === "/" ? "/sites/missionviejo-path/index.html" : `/sites/missionviejo-path${inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`}`;

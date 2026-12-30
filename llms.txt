@@ -88,6 +88,9 @@ Public pages are listed at https://propertytrue.com/sitemap.xml. Public pages ar
 - [Old Towne](https://propertytrue.com/orange/old-towne): Old Towne guide with a labeled sale-price median and lead tools.
 - [Orange Park Acres](https://propertytrue.com/orange/orange-park-acres): Orange Park Acres guide with a labeled sale-price median and lead tools.
 - [Orange](https://propertytrue.com/orange): Orange overview, labeled area sale prices, and Orange lead tools.
+- [Anaheim Hills](https://propertytrue.com/anaheim/anaheim-hills): Anaheim Hills guide with a labeled sale-price median and lead tools.
+- [The Colony](https://propertytrue.com/anaheim/the-colony): The Colony guide with a labeled sale-price median and lead tools.
+- [Anaheim](https://propertytrue.com/anaheim): Anaheim overview, labeled area sale prices, and Anaheim lead tools.
 - [Laguna Niguel](https://propertytrue.com/lagunaniguel): Laguna Niguel overview, labeled area sale prices, and Laguna Niguel lead tools.
 - [Costa Mesa](https://propertytrue.com/costamesa): Costa Mesa overview, labeled late-2026 submarket prices, and all six neighborhood guides.
 - [Newport Coast](https://propertytrue.com/newportbeach/newport-coast): Newport Coast guide with a labeled sale-price median and Newport Coast lead tools.
