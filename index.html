@@ -119,6 +119,15 @@
   <main>
     <section class="hero hero-simple hero-club">
       <div class="hero-stage" aria-hidden="true">
+        <!--
+          Hero loop swap: replace /assets/hero-multifamily.mp4 and /assets/hero-multifamily.jpg,
+          then bump the ?v= query on both URLs below. Keep the video muted, H.264, and under ~6MB.
+          Temporary stock tour, Pexels License (free for commercial use, no attribution required):
+          drone approach https://www.pexels.com/video/38235767/
+          pool and courtyard https://www.pexels.com/video/20256712/
+          apartment amenity interior https://www.pexels.com/video/35689680/
+          unit interior https://www.pexels.com/video/5824189/
+        -->
         <video
           class="hero-media hero-video"
           autoplay
@@ -126,11 +135,11 @@
           loop
           playsinline
           preload="metadata"
-          poster="/assets/hero-storage.jpg"
+          poster="/assets/hero-multifamily.jpg?v=tour-1"
         >
-          <source src="/assets/hero-storage.mp4" type="video/mp4" />
+          <source src="/assets/hero-multifamily.mp4?v=tour-1" type="video/mp4" />
         </video>
-        <img class="hero-media hero-fallback" src="/assets/hero-storage.jpg" alt="" />
+        <img class="hero-media hero-fallback" src="/assets/hero-multifamily.jpg?v=tour-1" alt="" />
       </div>
       <div class="bg-type bg-type-hero" aria-hidden="true"></div>
       <div class="hero-inner">
