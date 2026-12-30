@@ -157,6 +157,12 @@ function mapPath(pathname) {
     const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
     return `/sites/villapark-path${clean}`;
   }
+  if (pathname === "/sealbeach" || pathname.startsWith("/sealbeach/")) {
+    const inner = pathname === "/sealbeach" || pathname === "/sealbeach/" ? "/" : pathname.slice("/sealbeach".length);
+    if (inner === "/") return "/sites/sealbeach-path/index.html";
+    const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
+    return `/sites/sealbeach-path${clean}`;
+  }
   if (pathname === "/missionviejo" || pathname.startsWith("/missionviejo/")) {
     const inner = pathname === "/missionviejo" || pathname === "/missionviejo/" ? "/" : pathname.slice("/missionviejo".length);
     if (inner === "/") return "/sites/missionviejo-path/index.html";
