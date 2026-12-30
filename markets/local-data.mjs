@@ -31,6 +31,7 @@ import { GARDEN_GROVE_AREAS, GARDEN_GROVE_CITY } from "./garden-grove.mjs";
 import { WESTMINSTER_AREAS, WESTMINSTER_CITY } from "./westminster.mjs";
 import { SANTA_ANA_AREAS, SANTA_ANA_CITY } from "./santa-ana.mjs";
 import { STANTON_AREAS, STANTON_CITY } from "./stanton.mjs";
+import { LA_PALMA_AREAS, LA_PALMA_CITY } from "./lapalma.mjs";
 
 const ACS = "U.S. Census Bureau, ACS 2020–2024 5-year estimates, table B25064, median gross rent. Checked Dec. 30, 2026.";
 const FEMA = "https://msc.fema.gov/portal/search";
@@ -990,6 +991,40 @@ export const CITIES = {
     lat: 33.8025,
     lon: -117.9931,
   },
+  lapalma: {
+    name: "La Palma",
+    base: "/lapalma",
+    rent: "$2,262",
+    rentNote: "La Palma city median gross rent, U.S. Census Bureau ACS 2020–2024 5-year estimates, table B25064. Margin of error ±$113. Checked Dec. 30, 2026.",
+    schools: "The City of La Palma says residents are served by five school districts: Centralia School District, Cypress School District, Buena Park School District, Anaheim Union High School District, and Fullerton Joint Union High School District. Centralia School District publishes a school attendance boundary map. Cypress School District says it serves portions of La Palma and publishes a school locator. Buena Park School District publishes a school locator. Anaheim Union High School District publishes an address finder. Fullerton Joint Union High School District publishes a school-of-residence tool. Confirm the district for the address. A city name does not assign a school.",
+    schoolLinks: [
+      ["City of La Palma schools", "https://www.lapalmaca.gov/737/Schools-and-Other-Public-Agencies"],
+      ["Centralia School District boundary map", "https://www.cesd.us/apps/pages/index.jsp?pREC_ID=1083781&termREC_ID=&type=d&uREC_ID=501640"],
+      ["Cypress School District enrollment and school locator", "https://www.cypsd.org/enrollment"],
+      ["Buena Park School District enrollment and school locator", "https://www.bpsd.us/resources/enrollment-registration"],
+      ["Anaheim Union High School District find my school", "https://findmyschool.auhsd.us/"],
+      ["Fullerton Joint Union school of residence", "https://www.fjuhsd.org/school-of-residence-information"],
+    ],
+    hoa: "HOA status varies by tract. Confirm dues and rules for the parcel.",
+    mello: "No neighborhood Mello-Roos range is published here. Check the parcel tax bill.",
+    flood: "Flood zone is a parcel fact. Check the address on the FEMA flood map.",
+    fire: "Fire-hazard zone is a parcel fact. Check the CAL FIRE map for the address.",
+    insurance: "Insurance cost depends on the parcel and the policy. This page does not publish a premium.",
+    adu: "La Palma Municipal Code section 44-111 says an ADU cannot be used for short-term rentals, defined there as terms of 30 days or less. Confirm current La Palma ADU standards with the city before designing a unit.",
+    sb9: "Lot-split eligibility depends on the parcel and current city and state rules.",
+    str: "La Palma Municipal Code section 44-10 defines a short-term rental as a residential dwelling unit, or portion of one, in a residential zone leased for 30 or fewer consecutive calendar days, or a home-sharing property. Section 44-951 requires a short-term rental special business permit, a transient occupancy registration certificate, and a city business license before advertising, offering, or operating a short-term rental. The permit may be issued only to an owner and only for a dwelling unit at a fixed address. Hosted and non-hosted short-term rentals are allowed with that permit in the R-1 single-family residential district. Non-hosted short-term rentals are prohibited in all other zoning districts. No person or entity may hold more than two short-term rental permits in the city. Accessory dwelling units and junior accessory dwelling units are prohibited from use as short-term rentals under section 44-111. Section 44-112 sets occupancy, parking, and transient occupancy tax standards for a permitted short-term rental. Confirm the current rule for the address with the city before renting.",
+    rulesLinks: [
+      ["La Palma short-term rentals, section 44-112", "https://library.municode.com/ca/la_palma/codes/code_of_ordinances?nodeId=COOR_CH44ZO_ARTIIZODIALLAUS_DIV3RESUDEST_S44-112SHRMRE"],
+      ["La Palma special permits, including section 44-951", "https://library.municode.com/ca/la_palma/codes/code_of_ordinances?nodeId=COOR_CH44ZO_ARTVPEPLCE_DIV8SPPE"],
+      ["La Palma definitions, section 44-10", "https://library.municode.com/ca/la_palma/codes/code_of_ordinances?nodeId=COOR_CH44ZO_ARTIINGE_S44-10DE"],
+      ["La Palma ADU rules, section 44-111", "https://library.municode.com/ca/la_palma/codes/code_of_ordinances?nodeId=COOR_CH44ZO_ARTIIZODIALLAUS_DIV3RESUDEST_S44-111ACDWUNAD"],
+    ],
+    commute: "This page does not publish one drive time. Open directions for the address.",
+    pipeline: "No neighborhood-wide development count is published here. Check the La Palma planning docket.",
+    priceNote: "La Palma figures are the labeled medians already published on each page. Not live MLS data.",
+    lat: 33.8464,
+    lon: -118.0467,
+  },
 };
 
 const NOTES = {
@@ -1227,6 +1262,7 @@ export function allPages() {
     ...marketPages("westminster", WESTMINSTER_AREAS, "westminster-path", CITIES.westminster),
     ...marketPages("santaana", SANTA_ANA_AREAS, "santaana-path", CITIES.santaana),
     ...marketPages("stanton", STANTON_AREAS, "stanton-path", CITIES.stanton),
+    ...marketPages("lapalma", LA_PALMA_AREAS, "lapalma-path", CITIES.lapalma),
   ];
 }
 
@@ -1268,6 +1304,7 @@ export function cityMedian(cityKey) {
     westminster: WESTMINSTER_CITY,
     santaana: SANTA_ANA_CITY,
     stanton: STANTON_CITY,
+    lapalma: LA_PALMA_CITY,
   };
   return map[cityKey] || null;
 }

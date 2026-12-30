@@ -229,6 +229,12 @@ function mapPath(pathname) {
     const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
     return `/sites/stanton-path${clean}`;
   }
+  if (pathname === "/lapalma" || pathname.startsWith("/lapalma/")) {
+    const inner = pathname === "/lapalma" || pathname === "/lapalma/" ? "/" : pathname.slice("/lapalma".length);
+    if (inner === "/") return "/sites/lapalma-path/index.html";
+    const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
+    return `/sites/lapalma-path${clean}`;
+  }
   if (pathname === "/missionviejo" || pathname.startsWith("/missionviejo/")) {
     const inner = pathname === "/missionviejo" || pathname === "/missionviejo/" ? "/" : pathname.slice("/missionviejo".length);
     if (inner === "/") return "/sites/missionviejo-path/index.html";
