@@ -77,7 +77,7 @@ export const LAGUNA_BEACH_AREAS = [
     yoy: "+17.6%",
     sold: 9,
     dom: 26,
-    priceLabel: "TEAMIRI CRMLS window for Emerald Bay, Jan. 1 through Dec. 5, 2026: 9 closed sales, median $9,700,000, $2,703 per sq ft, median 26 days on market. Realatrends lists the same median and a 17.6% rise versus the 12 months before, for the 12 months to Dec. 29, 2026.",
+    priceLabel: "TEAMIRI CRMLS window for Emerald Bay, Jan. 1 through Dec. 5, 2026. Realatrends lists the same median and a 17.6% rise for the 12 months to Dec. 29, 2026",
     facts: [
       "Emerald Bay is a guard-gated community on the North Laguna coast, in unincorporated Orange County rather than inside the Laguna Beach city limits.",
       "Homeowners share a private beach. Confirm gate, dues, and beach rules for a specific home.",
@@ -94,7 +94,7 @@ export const LAGUNA_BEACH_AREAS = [
     yoy: "+42.6%",
     sold: 8,
     dom: "Not published",
-    priceLabel: "CRMLS window reported by Realatrends for Three Arch Bay, 12 months through Dec. 28, 2026: 8 home sales, median $8,500,000, $2,562 per sq ft. The Laguna Beach market table lists a 42.6% rise versus the 12 months before. Days on market for that 12-month window were not published.",
+    priceLabel: "CRMLS window reported by Realatrends for Three Arch Bay, 12 months through Dec. 28, 2026",
     facts: [
       "Three Arch Bay is a guard-gated beach community in South Laguna.",
       "The private beach is for homeowners. Confirm gate access and association rules for a specific home.",
