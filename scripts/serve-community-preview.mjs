@@ -199,6 +199,12 @@ function mapPath(pathname) {
     const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
     return `/sites/placentia-path${clean}`;
   }
+  if (pathname === "/lahabra" || pathname.startsWith("/lahabra/")) {
+    const inner = pathname === "/lahabra" || pathname === "/lahabra/" ? "/" : pathname.slice("/lahabra".length);
+    if (inner === "/") return "/sites/lahabra-path/index.html";
+    const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
+    return `/sites/lahabra-path${clean}`;
+  }
   if (pathname === "/missionviejo" || pathname.startsWith("/missionviejo/")) {
     const inner = pathname === "/missionviejo" || pathname === "/missionviejo/" ? "/" : pathname.slice("/missionviejo".length);
     if (inner === "/") return "/sites/missionviejo-path/index.html";

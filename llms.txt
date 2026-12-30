@@ -107,6 +107,7 @@ Public pages are listed at https://propertytrue.com/sitemap.xml. Public pages ar
 - [Fullerton](https://propertytrue.com/fullerton): Fullerton overview, labeled area sale prices, and Fullerton lead tools.
 - [Brea](https://propertytrue.com/brea): Brea overview, labeled city sale price, and Brea lead tools.
 - [Placentia](https://propertytrue.com/placentia): Placentia overview, labeled city sale price, and Placentia lead tools.
+- [La Habra](https://propertytrue.com/lahabra): La Habra overview, labeled city sale price, and La Habra lead tools.
 - [Laguna Niguel](https://propertytrue.com/lagunaniguel): Laguna Niguel overview, labeled area sale prices, and Laguna Niguel lead tools.
 - [Costa Mesa](https://propertytrue.com/costamesa): Costa Mesa overview, labeled late-2026 submarket prices, and all six neighborhood guides.
 - [Newport Coast](https://propertytrue.com/newportbeach/newport-coast): Newport Coast guide with a labeled sale-price median and Newport Coast lead tools.
