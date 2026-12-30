@@ -47,6 +47,12 @@ function mapPath(pathname) {
   if (pathname === "/costamesa" || pathname === "/costamesa/") {
     return "/sites/costamesa-path/index.html";
   }
+  if (pathname === "/huntingtonbeach" || pathname.startsWith("/huntingtonbeach/")) {
+    const inner = pathname === "/huntingtonbeach" || pathname === "/huntingtonbeach/" ? "/" : pathname.slice("/huntingtonbeach".length);
+    if (inner === "/") return "/sites/huntingtonbeach-path/index.html";
+    const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
+    return `/sites/huntingtonbeach-path${clean}`;
+  }
   if (pathname === "/coronadelmar" || pathname.startsWith("/coronadelmar/")) {
     const inner = pathname === "/coronadelmar" || pathname === "/coronadelmar/" ? "/" : pathname.slice("/coronadelmar".length);
     if (inner === "/") return "/sites/coronadelmar-path/index.html";

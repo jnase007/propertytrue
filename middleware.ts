@@ -273,6 +273,13 @@ export default function middleware(request: Request) {
         headers: { Vary: mergeVary("Accept-Encoding, Host") },
       });
     }
+    if (pathname === "/huntingtonbeach" || pathname.startsWith("/huntingtonbeach/")) {
+      const inner = pathname === "/huntingtonbeach" ? "/" : pathname.slice("/huntingtonbeach".length) || "/";
+      const file = inner === "/" ? "/sites/huntingtonbeach-path/index.html" : `/sites/huntingtonbeach-path${inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`}`;
+      return rewrite(new URL(file, request.url), {
+        headers: { Vary: mergeVary("Accept-Encoding, Host") },
+      });
+    }
     if (pathname === "/coronadelmar" || pathname.startsWith("/coronadelmar/")) {
       const inner = pathname === "/coronadelmar" ? "/" : pathname.slice("/coronadelmar".length) || "/";
       const file = inner === "/" ? "/sites/coronadelmar-path/index.html" : `/sites/coronadelmar-path${inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`}`;

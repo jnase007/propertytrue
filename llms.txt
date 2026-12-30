@@ -55,6 +55,7 @@ Public pages are listed at https://propertytrue.com/sitemap.xml. Public pages ar
 - [Emerald Bay](https://propertytrue.com/lagunabeach/emerald-bay): Emerald Bay guide with a labeled sale-price median and lead tools.
 - [Three Arch Bay](https://propertytrue.com/lagunabeach/three-arch-bay): Three Arch Bay guide with a labeled sale-price median and lead tools.
 - [Laguna Beach](https://propertytrue.com/lagunabeach): Laguna Beach overview, labeled area sale prices, and Laguna Beach lead tools.
+- [Huntington Beach](https://propertytrue.com/huntingtonbeach): Huntington Beach overview, labeled area sale prices, and Huntington Beach lead tools.
 - [Laguna Niguel](https://propertytrue.com/lagunaniguel): Laguna Niguel overview, labeled area sale prices, and Laguna Niguel lead tools.
 - [Costa Mesa](https://propertytrue.com/costamesa): Costa Mesa overview, labeled late-2026 submarket prices, and all six neighborhood guides.
 - [Newport Coast](https://propertytrue.com/newportbeach/newport-coast): Newport Coast guide with a labeled sale-price median and Newport Coast lead tools.
