@@ -42,6 +42,7 @@ Public pages are listed at https://propertytrue.com/sitemap.xml. Public pages ar
 - [University Park](https://propertytrue.com/irvine/university-park): University Park village guide with labeled Redfin sale prices and University Park lead tools.
 - [Great Park](https://propertytrue.com/irvine/great-park): Great Park village guide with labeled Redfin sale prices and Great Park lead tools.
 - [Portola Springs](https://propertytrue.com/irvine/portola-springs): Portola Springs village guide with labeled Redfin sale prices and Portola Springs lead tools.
+- [Quail Hill](https://propertytrue.com/irvine/quail-hill): Quail Hill village guide with labeled Redfin sale prices and Quail Hill lead tools.
 - [Woodbridge](https://propertytrue.com/irvine/woodbridge): Woodbridge village guide with labeled Redfin sale prices and Woodbridge lead tools.
 - [Mesa Verde](https://propertytrue.com/costamesa/mesa-verde): Living in Mesa Verde, Costa Mesa, including homes, schools, micro-pockets, and sourced buyer and seller questions. Canonical neighborhood host, once connected: https://mesaverde.propertytrue.com/.
 - [Eastside Costa Mesa](https://propertytrue.com/costamesa/eastside): Living in Eastside Costa Mesa, including 17th Street, Back Bay, schools, and sourced buyer and seller questions.
