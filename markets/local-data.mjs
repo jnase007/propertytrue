@@ -23,6 +23,7 @@ import { SEAL_BEACH_AREAS, SEAL_BEACH_CITY } from "./seal-beach.mjs";
 import { LOS_ALAMITOS_AREAS, LOS_ALAMITOS_CITY } from "./los-alamitos.mjs";
 import { CYPRESS_AREAS, CYPRESS_CITY } from "./cypress.mjs";
 import { BUENA_PARK_AREAS, BUENA_PARK_CITY } from "./buena-park.mjs";
+import { FULLERTON_AREAS, FULLERTON_CITY } from "./fullerton.mjs";
 
 const ACS = "U.S. Census Bureau, ACS 2020–2024 5-year estimates, table B25064, median gross rent. Checked Dec. 30, 2026.";
 const FEMA = "https://msc.fema.gov/portal/search";
@@ -731,6 +732,35 @@ export const CITIES = {
     lat: 33.8675,
     lon: -117.9981,
   },
+  fullerton: {
+    name: "Fullerton",
+    base: "/fullerton",
+    rent: "$2,194",
+    rentNote: "Fullerton city median gross rent, U.S. Census Bureau ACS 2020–2024 5-year estimates, table B25064. Margin of error ±$37. Checked Dec. 30, 2026.",
+    schools: "Fullerton School District says attendance is by address and publishes a school locator. Fullerton Joint Union High School District publishes a school-of-residence lookup. Confirm both districts for the address. A city name does not assign a school.",
+    schoolLinks: [
+      ["Fullerton School District school locator", "https://www.fullertonsd.org/departments/human-resources-homepage/child-welfare-and-attendance/about-child-welfare-and-attendance/finding-your-local-school"],
+      ["Fullerton Joint Union school of residence", "https://www.fjuhsd.org/school-of-residence-information"],
+    ],
+    hoa: "HOA status varies by tract. Confirm dues and rules for the parcel.",
+    mello: "No neighborhood Mello-Roos range is published here. Check the parcel tax bill.",
+    flood: "Flood zone is a parcel fact. Check the address on the FEMA flood map.",
+    fire: "Fire-hazard zone is a parcel fact. Check the CAL FIRE map for the address.",
+    insurance: "Insurance cost depends on the parcel and the policy. This page does not publish a premium.",
+    adu: "Confirm current Fullerton ADU standards with the city before designing a unit. This page does not restate a size cap that was not rechecked on the city site for this update.",
+    sb9: "Lot-split eligibility depends on the parcel and current city and state rules.",
+    str: "Fullerton Municipal Code section 15.55.020(F) requires a short-term rental permit, business registration, and transient occupancy tax instruction before renting or advertising a short-term rental. A permit is valid for three years unless revoked. A whole-house rental is a short-term rental where the owner does not reside in the dwelling. The code says no more than one whole-house short-term rental permit may be within 300 feet of another whole-house permit. City Council Resolution 2021-30 sets a maximum of 100 whole-house short-term rentals. Chapter 4.92 defines a short-term rental unit as lodging for fewer than 30 consecutive days and imposes a 10% transient occupancy tax. The city says approved permits are non-transferable and void when ownership transfers. July 15, 2025 City Council minutes record adoption of Ordinance 3346, extending a moratorium on short-term rentals for 22 months and 15 days. Confirm current permit intake and any HOA rules with the city before renting.",
+    rulesLinks: [
+      ["Fullerton short-term vacation rentals", "https://www.cityoffullerton.com/government/departments/community-and-economic-development/code-enforcement/short-term-vacation-rentals"],
+      ["Fullerton transient occupancy tax, chapter 4.92", "https://codelibrary.amlegal.com/codes/fullerton/latest/fullerton_ca/0-0-0-4156"],
+      ["Fullerton July 15, 2025 council file on the short-term rental moratorium", "https://fullerton.legistar.com/LegislationDetail.aspx?GUID=A4AE22DB-D101-4F8F-8957-201B5F62DC98&ID=7478289"],
+    ],
+    commute: "This page does not publish one drive time. Open directions for the address.",
+    pipeline: "No neighborhood-wide development count is published here. Check the Fullerton planning docket.",
+    priceNote: "Fullerton figures are the labeled medians already published on each page. Not live MLS data.",
+    lat: 33.8704,
+    lon: -117.9242,
+  },
 };
 
 const NOTES = {
@@ -960,6 +990,7 @@ export function allPages() {
     ...marketPages("losalamitos", LOS_ALAMITOS_AREAS, "losalamitos-path", CITIES.losalamitos),
     ...marketPages("cypress", CYPRESS_AREAS, "cypress-path", CITIES.cypress),
     ...marketPages("buenapark", BUENA_PARK_AREAS, "buenapark-path", CITIES.buenapark),
+    ...marketPages("fullerton", FULLERTON_AREAS, "fullerton-path", CITIES.fullerton),
   ];
 }
 
@@ -993,6 +1024,7 @@ export function cityMedian(cityKey) {
     losalamitos: LOS_ALAMITOS_CITY,
     cypress: CYPRESS_CITY,
     buenapark: BUENA_PARK_CITY,
+    fullerton: FULLERTON_CITY,
   };
   return map[cityKey] || null;
 }

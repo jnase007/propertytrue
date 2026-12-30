@@ -181,6 +181,12 @@ function mapPath(pathname) {
     const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
     return `/sites/buenapark-path${clean}`;
   }
+  if (pathname === "/fullerton" || pathname.startsWith("/fullerton/")) {
+    const inner = pathname === "/fullerton" || pathname === "/fullerton/" ? "/" : pathname.slice("/fullerton".length);
+    if (inner === "/") return "/sites/fullerton-path/index.html";
+    const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
+    return `/sites/fullerton-path${clean}`;
+  }
   if (pathname === "/missionviejo" || pathname.startsWith("/missionviejo/")) {
     const inner = pathname === "/missionviejo" || pathname === "/missionviejo/" ? "/" : pathname.slice("/missionviejo".length);
     if (inner === "/") return "/sites/missionviejo-path/index.html";
