@@ -47,6 +47,12 @@ function mapPath(pathname) {
   if (pathname === "/costamesa" || pathname === "/costamesa/") {
     return "/sites/costamesa-path/index.html";
   }
+  if (pathname === "/lagunabeach" || pathname.startsWith("/lagunabeach/")) {
+    const inner = pathname === "/lagunabeach" || pathname === "/lagunabeach/" ? "/" : pathname.slice("/lagunabeach".length);
+    if (inner === "/") return "/sites/lagunabeach-path/index.html";
+    const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
+    return `/sites/lagunabeach-path${clean}`;
+  }
   if (pathname === "/lagunaniguel" || pathname.startsWith("/lagunaniguel/")) {
     const inner = pathname === "/lagunaniguel" || pathname === "/lagunaniguel/" ? "/" : pathname.slice("/lagunaniguel".length);
     if (inner === "/") return "/sites/lagunaniguel-path/index.html";
