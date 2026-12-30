@@ -62,6 +62,12 @@ Public pages are listed at https://propertytrue.com/sitemap.xml. Public pages ar
 - [Bolsa Chica-Heil](https://propertytrue.com/huntingtonbeach/bolsa-chica-heil): Bolsa Chica-Heil guide with a labeled sale-price median and lead tools.
 - [Northwest Huntington Beach](https://propertytrue.com/huntingtonbeach/northwest): Northwest Huntington Beach guide with a labeled sale-price median and lead tools.
 - [Huntington Beach](https://propertytrue.com/huntingtonbeach): Huntington Beach overview, labeled area sale prices, and Huntington Beach lead tools.
+- [Mission Viejo Central](https://propertytrue.com/missionviejo/mission-viejo-central): Mission Viejo Central guide with a labeled sale-price median and lead tools.
+- [Casta del Sol](https://propertytrue.com/missionviejo/casta-del-sol): Casta del Sol guide with a labeled sale-price median and lead tools.
+- [Palmia](https://propertytrue.com/missionviejo/palmia): Palmia guide with a labeled sale-price median and lead tools.
+- [Pacific Hills](https://propertytrue.com/missionviejo/pacific-hills): Pacific Hills guide with a labeled sale-price median and lead tools.
+- [Deane](https://propertytrue.com/missionviejo/deane): Deane guide with a labeled sale-price median and lead tools.
+- [Mission Viejo](https://propertytrue.com/missionviejo): Mission Viejo overview, labeled area sale prices, and Mission Viejo lead tools.
 - [Laguna Niguel](https://propertytrue.com/lagunaniguel): Laguna Niguel overview, labeled area sale prices, and Laguna Niguel lead tools.
 - [Costa Mesa](https://propertytrue.com/costamesa): Costa Mesa overview, labeled late-2026 submarket prices, and all six neighborhood guides.
 - [Newport Coast](https://propertytrue.com/newportbeach/newport-coast): Newport Coast guide with a labeled sale-price median and Newport Coast lead tools.
