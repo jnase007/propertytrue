@@ -408,6 +408,13 @@ export default function middleware(request: Request) {
         headers: { Vary: mergeVary("Accept-Encoding, Host") },
       });
     }
+    if (pathname === "/losalamitos" || pathname.startsWith("/losalamitos/")) {
+      const inner = pathname === "/losalamitos" ? "/" : pathname.slice("/losalamitos".length) || "/";
+      const file = inner === "/" ? "/sites/losalamitos-path/index.html" : `/sites/losalamitos-path${inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`}`;
+      return rewrite(new URL(file, request.url), {
+        headers: { Vary: mergeVary("Accept-Encoding, Host") },
+      });
+    }
     if (pathname === "/missionviejo" || pathname.startsWith("/missionviejo/")) {
       const inner = pathname === "/missionviejo" ? "/" : pathname.slice("/missionviejo".length) || "/";
       const file = inner === "/" ? "/sites/missionviejo-path/index.html" : `/sites/missionviejo-path${inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`}`;

@@ -20,6 +20,7 @@ import { ANAHEIM_AREAS, ANAHEIM_CITY } from "./anaheim.mjs";
 import { YORBA_LINDA_AREAS, YORBA_LINDA_CITY } from "./yorba-linda.mjs";
 import { VILLA_PARK_AREAS, VILLA_PARK_CITY } from "./villa-park.mjs";
 import { SEAL_BEACH_AREAS, SEAL_BEACH_CITY } from "./seal-beach.mjs";
+import { LOS_ALAMITOS_AREAS, LOS_ALAMITOS_CITY } from "./los-alamitos.mjs";
 
 const ACS = "U.S. Census Bureau, ACS 2020–2024 5-year estimates, table B25064, median gross rent. Checked Dec. 30, 2026.";
 const FEMA = "https://msc.fema.gov/portal/search";
@@ -636,6 +637,36 @@ export const CITIES = {
     lat: 33.7414,
     lon: -118.1048,
   },
+  losalamitos: {
+    name: "Los Alamitos",
+    base: "/losalamitos",
+    rent: "$2,365",
+    rentNote: "Los Alamitos city median gross rent, U.S. Census Bureau ACS 2020–2024 5-year estimates, table B25064. Margin of error ±$80. Checked Dec. 30, 2026.",
+    schools: "Los Alamitos Unified School District says it serves Los Alamitos and that the home school is set by residential address. Use the district attendance-boundary page. A city name does not assign a school.",
+    schoolLinks: [
+      ["Los Alamitos Unified attendance boundaries", "https://www.losal.org/our-district/district-attendance-boundaries"],
+      ["Los Alamitos Unified schools", "https://www.losal.org/our-district/schools"],
+    ],
+    hoa: "HOA status varies by tract. Confirm dues and rules for the parcel.",
+    mello: "No neighborhood Mello-Roos range is published here. Check the parcel tax bill.",
+    flood: "Flood zone is a parcel fact. Check the address on the FEMA flood map.",
+    fire: "Fire-hazard zone is a parcel fact. Check the CAL FIRE map for the address.",
+    insurance: "Insurance cost depends on the parcel and the policy. This page does not publish a premium.",
+    adu: "Confirm current Los Alamitos ADU standards with the city before designing a unit. This page does not restate a size cap that was not rechecked on the city site for this update.",
+    sb9: "Lot-split eligibility depends on the parcel and current city and state rules.",
+    str: "Los Alamitos Municipal Code section 17.74 defines a short-term residential rental as part of the Hotel and Motel lodging use: a dwelling unit shared, in whole or in part, for transient occupancy of up to 30 consecutive days. Table 2-02 does not list Hotel and Motel as an allowed use in the R-1, R-2, R-3, R-4, or M-H residential zones. Section 17.08.020(F) says a land use that is not listed in Table 2-02, and is not found substantially similar to a listed use, is prohibited. Section 17.28.020 says an accessory dwelling unit that is rented must be rented for longer than 30 days, and that a short-term rental of 30 days or less is prohibited. Hotel and Motel is listed in the commercial and Town Center use tables. Confirm the current rules and any HOA rules with the city before renting.",
+    rulesLinks: [
+      ["Los Alamitos residential zones, section 17.08.020", "https://ecode360.com/42856282"],
+      ["Los Alamitos zoning definitions", "https://ecode360.com/42858794"],
+      ["Los Alamitos accessory dwelling units, section 17.28.020", "https://ecode360.com/42857140"],
+      ["Los Alamitos hotel tax measure", "https://www.cityoflosalamitos.org/789/Los-Alamitos-Hotel-Tax-TOT-Measure"],
+    ],
+    commute: "This page does not publish one drive time. Open directions for the address.",
+    pipeline: "No neighborhood-wide development count is published here. Check the Los Alamitos planning docket.",
+    priceNote: "Los Alamitos figures are the labeled medians already published on each page. Not live MLS data.",
+    lat: 33.8031,
+    lon: -118.0726,
+  },
 };
 
 const NOTES = {
@@ -862,6 +893,7 @@ export function allPages() {
     ...marketPages("yorbalinda", YORBA_LINDA_AREAS, "yorbalinda-path", CITIES.yorbalinda),
     ...marketPages("villapark", VILLA_PARK_AREAS, "villapark-path", CITIES.villapark),
     ...marketPages("sealbeach", SEAL_BEACH_AREAS, "sealbeach-path", CITIES.sealbeach),
+    ...marketPages("losalamitos", LOS_ALAMITOS_AREAS, "losalamitos-path", CITIES.losalamitos),
   ];
 }
 
@@ -892,6 +924,7 @@ export function cityMedian(cityKey) {
     yorbalinda: YORBA_LINDA_CITY,
     villapark: VILLA_PARK_CITY,
     sealbeach: SEAL_BEACH_CITY,
+    losalamitos: LOS_ALAMITOS_CITY,
   };
   return map[cityKey] || null;
 }
