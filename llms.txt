@@ -97,6 +97,9 @@ Public pages are listed at https://propertytrue.com/sitemap.xml. Public pages ar
 - [Bryant Ranch](https://propertytrue.com/yorbalinda/bryant-ranch): Bryant Ranch guide with a labeled sale-price median and lead tools.
 - [Yorba Linda](https://propertytrue.com/yorbalinda): Yorba Linda overview, labeled area sale prices, and Yorba Linda lead tools.
 - [Villa Park](https://propertytrue.com/villapark): Villa Park overview, labeled city sale price, and Villa Park lead tools.
+- [Leisure World](https://propertytrue.com/sealbeach/leisure-world): Leisure World guide with a labeled sale-price median and lead tools.
+- [College Park East](https://propertytrue.com/sealbeach/college-park-east): College Park East guide with a labeled sale-price median and lead tools.
+- [Seal Beach](https://propertytrue.com/sealbeach): Seal Beach overview, labeled area sale prices, and Seal Beach lead tools.
 - [Laguna Niguel](https://propertytrue.com/lagunaniguel): Laguna Niguel overview, labeled area sale prices, and Laguna Niguel lead tools.
 - [Costa Mesa](https://propertytrue.com/costamesa): Costa Mesa overview, labeled late-2026 submarket prices, and all six neighborhood guides.
 - [Newport Coast](https://propertytrue.com/newportbeach/newport-coast): Newport Coast guide with a labeled sale-price median and Newport Coast lead tools.

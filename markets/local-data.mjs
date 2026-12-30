@@ -19,6 +19,7 @@ import { ORANGE_AREAS, ORANGE_CITY } from "./orange.mjs";
 import { ANAHEIM_AREAS, ANAHEIM_CITY } from "./anaheim.mjs";
 import { YORBA_LINDA_AREAS, YORBA_LINDA_CITY } from "./yorba-linda.mjs";
 import { VILLA_PARK_AREAS, VILLA_PARK_CITY } from "./villa-park.mjs";
+import { SEAL_BEACH_AREAS, SEAL_BEACH_CITY } from "./seal-beach.mjs";
 
 const ACS = "U.S. Census Bureau, ACS 2020–2024 5-year estimates, table B25064, median gross rent. Checked Dec. 30, 2026.";
 const FEMA = "https://msc.fema.gov/portal/search";
@@ -606,6 +607,35 @@ export const CITIES = {
     lat: 33.8145,
     lon: -117.8131,
   },
+  sealbeach: {
+    name: "Seal Beach",
+    base: "/sealbeach",
+    rent: "$2,649",
+    rentNote: "Seal Beach city median gross rent, U.S. Census Bureau ACS 2020–2024 5-year estimates, table B25064. Margin of error ±$138. Checked Dec. 30, 2026.",
+    schools: "The City of Seal Beach says the city is part of the Los Alamitos Unified School District. The district says assignment is by address. Use the district attendance-boundary page. A neighborhood name does not assign a school.",
+    schoolLinks: [
+      ["City of Seal Beach education", "https://sealbeachca.gov/about-us/education/"],
+      ["Los Alamitos Unified attendance boundaries", "https://www.losal.org/our-district/district-attendance-boundaries"],
+    ],
+    hoa: "HOA status varies by tract. Confirm dues and rules for the parcel.",
+    mello: "No neighborhood Mello-Roos range is published here. Check the parcel tax bill.",
+    flood: "Flood zone is a parcel fact. Check the address on the FEMA flood map.",
+    fire: "Fire-hazard zone is a parcel fact. Check the CAL FIRE map for the address.",
+    insurance: "Insurance cost depends on the parcel and the policy. This page does not publish a premium.",
+    adu: "Confirm current Seal Beach ADU standards with the city before designing a unit. This page does not restate a size cap that was not rechecked on the city site for this update.",
+    sb9: "Lot-split eligibility depends on the parcel and current city and state rules.",
+    str: "Seal Beach Municipal Code section 11.4.05.135, as amended by Ordinance 1701, defines a short-term rental as a residential dwelling unit offered for 29 or fewer consecutive nights. A city permit is required. The ordinance says a short-term rental must be in the Coastal Zone, and that permits plus existing conditional-use vacation rentals may not exceed 1% of residential units in the Coastal Zone. The city’s short-term rental FAQ, updated Oct. 25, 2023, says the city was not accepting applications for new permits and that owners could join a waiting list. Confirm the current rules and any HOA rules with the city before renting.",
+    rulesLinks: [
+      ["Seal Beach short-term rentals", "https://sealbeachca.gov/departments/community-development/planning-development/short-term-rentals/"],
+      ["Seal Beach Ordinance 1701", "https://sealbeachca.gov/wp-content/uploads/2026/04/CC-Ord-1701-2023-01-23.pdf"],
+      ["Seal Beach short-term rental FAQ", "https://sealbeachca.gov/wp-content/uploads/2026/04/Short-Term-Rentals-Frequently-Asked-Questions-Updated-10.25.2023.pdf"],
+    ],
+    commute: "This page does not publish one drive time. Open directions for the address.",
+    pipeline: "No neighborhood-wide development count is published here. Check the Seal Beach planning docket.",
+    priceNote: "Seal Beach figures are the labeled medians already published on each page. Not live MLS data.",
+    lat: 33.7414,
+    lon: -118.1048,
+  },
 };
 
 const NOTES = {
@@ -831,6 +861,7 @@ export function allPages() {
     ...marketPages("anaheim", ANAHEIM_AREAS, "anaheim-path", CITIES.anaheim),
     ...marketPages("yorbalinda", YORBA_LINDA_AREAS, "yorbalinda-path", CITIES.yorbalinda),
     ...marketPages("villapark", VILLA_PARK_AREAS, "villapark-path", CITIES.villapark),
+    ...marketPages("sealbeach", SEAL_BEACH_AREAS, "sealbeach-path", CITIES.sealbeach),
   ];
 }
 
@@ -860,6 +891,7 @@ export function cityMedian(cityKey) {
     anaheim: ANAHEIM_CITY,
     yorbalinda: YORBA_LINDA_CITY,
     villapark: VILLA_PARK_CITY,
+    sealbeach: SEAL_BEACH_CITY,
   };
   return map[cityKey] || null;
 }
