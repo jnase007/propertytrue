@@ -28,7 +28,7 @@ function money(value) {
   return `$${Number(value).toLocaleString("en-US")}`;
 }
 
-const LIVE_CORONA_DEL_MAR = new Set(["flower-streets", "shore-cliffs", "cameo-shores", "cameo-highlands", "harbor-view"]);
+const LIVE_CORONA_DEL_MAR = new Set(["flower-streets", "shore-cliffs", "cameo-shores", "cameo-highlands", "harbor-view", "spyglass-hill"]);
 
 function areaHref(slug) {
   return LIVE_CORONA_DEL_MAR.has(slug) ? `/coronadelmar/${slug}` : null;
@@ -216,7 +216,7 @@ const hubFaqs = [
   { q: "Is Justin Nassie presented as a licensed agent?", a: "No. This site does not present him as a licensed agent or Realtor and does not publish a DRE number." },
   { q: "How do I get a home-value estimate?", a: "Use the instant home value tool. It is an automated estimate, not an appraisal." },
   { q: "Where is Corona del Mar?", a: "Corona del Mar is the coastal village at the south end of Newport Beach, mostly in ZIP code 92625." },
-  { q: "Are the area guides open?", a: "Not yet. This hub lists the six areas and marks each guide coming soon until that guide ships." },
+  { q: "Are the area guides open?", a: "Yes. Flower Streets and Village, Shore Cliffs, Cameo Shores, Cameo Highlands, Harbor View Hills, and Spyglass Hill are open." },
 ];
 
 function marketTable() {
@@ -424,7 +424,7 @@ toolPage("off-market", "Off-market buyer request", offMarketForm());
 
 write(
   "agent-md/coronadelmar.md",
-  `# Corona del Mar\n\nPropertyTrue Corona del Mar market hub. Six areas: Flower Streets and Village, Shore Cliffs, Cameo Shores, Cameo Highlands, Harbor View Hills, and Spyglass Hill. Redfin ZIP 92625 median sale price, all home types, three months ending November 2026: ${money(CORONA_DEL_MAR_CITY.median)}. The shorter Newport Beach page remains at https://propertytrue.com/newportbeach/corona-del-mar. Area guides are not open yet.\n`,
+  `# Corona del Mar\n\nPropertyTrue Corona del Mar market hub. Six areas: Flower Streets and Village, Shore Cliffs, Cameo Shores, Cameo Highlands, Harbor View Hills, and Spyglass Hill. Redfin ZIP 92625 median sale price, all home types, three months ending November 2026: ${money(CORONA_DEL_MAR_CITY.median)}. The shorter Newport Beach page remains at https://propertytrue.com/newportbeach/corona-del-mar. All six area guides are open.\n`,
 );
 
 function areaFaqs(area) {
