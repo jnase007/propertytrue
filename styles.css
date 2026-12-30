@@ -354,6 +354,13 @@ body.is-scrolled .site-header .brand-name .word-true {
   color: rgba(15, 17, 20, 0.88);
 }
 .nav-desktop a:hover { color: var(--gold-deep); }
+.nav-desktop a[href="/costamesa"]:hover,
+.nav-desktop a[href="/costamesa"]:focus-visible {
+  color: #fff;
+  background: #2159d3;
+  padding-left: 0.4rem;
+  padding-right: 0.4rem;
+}
 .nav-desktop a.is-active { color: var(--gold-deep); }
 .nav-desktop a.is-active::after {
   content: "";
@@ -3376,6 +3383,11 @@ body.is-scrolled .site-header .nav-desktop a:not(.btn) {
 body.is-scrolled .site-header .nav-desktop a.is-active {
   color: #9ec0ff;
 }
+body.is-scrolled .site-header .nav-desktop a[href="/costamesa"]:hover,
+body.is-scrolled .site-header .nav-desktop a[href="/costamesa"]:focus-visible {
+  color: #fff;
+  background: #2159d3;
+}
 body.is-scrolled .site-header .menu-btn {
   color: #fff;
   border-color: rgba(255,255,255,0.2);
@@ -4256,7 +4268,7 @@ main { z-index: 0 !important; }
 }
 .footer-dirs {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1.25rem 1.5rem;
 }
 @media (max-width: 920px) {
@@ -4284,10 +4296,14 @@ main { z-index: 0 !important; }
   text-decoration: none;
   font-size: 0.92rem;
   line-height: 1.4;
-  transition: color 0.2s ease;
+  padding: 0.2rem 0.35rem;
+  margin-left: -0.35rem;
+  transition: color 0.2s ease, background 0.2s ease;
 }
-.footer-col a:hover {
-  color: #eef3fb;
+.footer-col a:hover,
+.footer-col a:focus-visible {
+  color: #fff;
+  background: #2159d3;
 }
 .footer-bottom {
   margin-top: 2.2rem;
