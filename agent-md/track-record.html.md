@@ -1,4 +1,4 @@
-[Latest Offering TrueStorage Menifee — Self-Storage Co-Invest · Menifee / Inland Empire View property](https://propertytrue.com/truestorage-menifee.html)
+[Latest Offering TrueStorage Menifee — Self-Storage Co-Invest · Menifee / Inland Empire See TrueStorage](https://propertytrue.com/truestorage-menifee.html)
 
 [Property True](https://propertytrue.com/)
 
@@ -196,7 +196,7 @@ Status
 
 Planning / Site Search
 
-Open property page →
+See TrueStorage →
 
 [https://propertytrue.com/truestorage-menifee.html](https://propertytrue.com/truestorage-menifee.html)
 

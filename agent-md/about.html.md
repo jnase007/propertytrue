@@ -1,4 +1,4 @@
-[Latest Offering TrueStorage Menifee — Self-Storage Co-Invest · Menifee / Inland Empire View property](https://propertytrue.com/truestorage-menifee.html)
+[Latest Offering TrueStorage Menifee — Self-Storage Co-Invest · Menifee / Inland Empire See TrueStorage](https://propertytrue.com/truestorage-menifee.html)
 
 [Property True](https://propertytrue.com/)
 
@@ -78,7 +78,7 @@ That combination — owned real assets, capital formation at scale, institutiona
 
 [Contact Us](https://propertytrue.com/access.html)
 
-[View Track Record](https://propertytrue.com/track-record.html)
+[See the track record](https://propertytrue.com/track-record.html)
 
 Private capital relationship setting
 
