@@ -163,6 +163,12 @@ function mapPath(pathname) {
     const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
     return `/sites/sealbeach-path${clean}`;
   }
+  if (pathname === "/losalamitos" || pathname.startsWith("/losalamitos/")) {
+    const inner = pathname === "/losalamitos" || pathname === "/losalamitos/" ? "/" : pathname.slice("/losalamitos".length);
+    if (inner === "/") return "/sites/losalamitos-path/index.html";
+    const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
+    return `/sites/losalamitos-path${clean}`;
+  }
   if (pathname === "/missionviejo" || pathname.startsWith("/missionviejo/")) {
     const inner = pathname === "/missionviejo" || pathname === "/missionviejo/" ? "/" : pathname.slice("/missionviejo".length);
     if (inner === "/") return "/sites/missionviejo-path/index.html";
