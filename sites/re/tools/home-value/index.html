@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
-  <link rel="stylesheet" href="/costamesa/costamesa.css?v=cm-16" />
+  <link rel="stylesheet" href="/costamesa/costamesa.css?v=cm-18" />
 </head>
 <body class="" data-site="re">
   <a class="cm-skip" href="#main">Skip to content</a>
@@ -58,23 +58,34 @@
         <a href="/news">News</a>
     <a href="/costamesa#alerts">Listing alerts</a>
   </div>
-  <main id="main"><section class="cm-hero"><div class="cm-wrap"><h1>Home value</h1><p class="cm-lead">Scoped to Costa Mesa. Forms go to the same PropertyTrue inbox used by the investor site.</p></div></section><section class="cm-section"><div class="cm-wrap" style="max-width:760px"><form class="cm-form" data-cm-form action="https://formsubmit.co/ajax/justin@brandastic.com" method="POST">
-    <input type="hidden" name="_subject" value="PropertyTrue Costa Mesa — home worth" />
-    <input type="hidden" name="_template" value="table" />
-    <input type="hidden" name="_captcha" value="false" />
-    <input type="hidden" name="form_type" value="home_worth" />
-    <input type="text" name="_honey" class="hidden" tabindex="-1" autocomplete="off" />
-    <h3>What is my home worth?</h3>
-    <p class="cm-fine">This request may produce an automated estimate. It is not an appraisal or a broker price opinion.</p>
-    <div class="cm-form-grid two">
-      <div><label>Name *</label><input required name="name" /></div>
-      <div><label>Email *</label><input required type="email" name="email" /></div>
-      <div><label>Street address *</label><input required name="address" /></div>
-      <div><label>Neighborhood</label><input name="neighborhood" value="Costa Mesa" /></div></div>
-    <button class="cm-btn" type="submit" style="margin-top:1rem;">Send request</button>
-    <p class="cm-consent">By submitting, you agree to be contacted by phone, text, or email about real estate. Consent is not required to buy. Message and data rates may apply. Reply STOP to opt out. See the <a href="https://propertytrue.com/privacy.html">privacy policy</a>.</p>
-    <p class="cm-form-msg ok hidden" data-cm-success>Received. We will follow up by email.</p>
-    <p class="cm-form-msg err hidden" data-cm-error>Something went wrong. Email justin@brandastic.com.</p>
+  <main id="main"><section class="cm-hero"><div class="cm-wrap"><h1>Home value</h1><p class="cm-lead">Scoped to Costa Mesa. Automated estimate, not an appraisal or broker price opinion. Justin Nassie is not presented here as a licensed agent.</p></div></section><section class="cm-section"><div class="cm-wrap" style="max-width:760px"><form class="cm-form" data-tool="home-value" novalidate>
+    <h3>See what your home is worth</h3>
+    <p class="cm-fine">Enter the home first. Contact details unlock the automated range. Automated estimate, not an appraisal or broker price opinion. A local expert can give a full market analysis.</p>
+    <div data-step="1">
+      <div class="cm-form-grid two">
+        <div style="grid-column:1/-1"><label>Street address *</label><input required name="address" autocomplete="street-address" /></div>
+        <div><label>Submarket *</label><select required name="neighborhood"><option value="eastside">Eastside Costa Mesa</option><option value="mesa-verde">Mesa Verde</option><option value="westside">Westside Costa Mesa</option><option value="south-coast-metro">South Coast Metro</option><option value="sobeca">SoBeCa</option><option value="college-park">College Park</option><option value="mesa-del-mar">Mesa del Mar</option><option value="costa-mesa" selected>Costa Mesa, area not sure</option></select></div>
+        <div><label>Condition *</label><select required name="condition"><option value="needs-work">Needs work</option><option value="average" selected>Average</option><option value="updated">Updated</option><option value="renovated">Renovated</option></select></div>
+        <div><label>Beds *</label><input required name="beds" type="number" min="0" step="1" /></div>
+        <div><label>Baths *</label><input required name="baths" type="number" min="0" step="0.5" /></div>
+        <div><label>Square feet *</label><input required name="sqft" type="number" min="400" step="1" /></div>
+        <div><label>Lot square feet</label><input name="lot" type="number" min="0" step="1" /></div>
+      </div>
+      <fieldset class="cm-checks"><legend>Renovations</legend><label><input type="checkbox" name="renovations" value="kitchen" /> Kitchen</label><label><input type="checkbox" name="renovations" value="baths" /> Baths</label><label><input type="checkbox" name="renovations" value="systems" /> Roof, HVAC, or other systems</label></fieldset>
+      <button class="cm-btn" type="button" data-next>Continue</button>
+    </div>
+    <div data-step="2" hidden>
+      <div class="cm-form-grid two">
+        <div><label>Name *</label><input required name="name" autocomplete="name" /></div>
+        <div><label>Email *</label><input required type="email" name="email" autocomplete="email" /></div>
+        <div><label>Phone *</label><input required name="phone" type="tel" autocomplete="tel" /></div>
+      </div>
+      <p class="cm-consent">By submitting, you agree to be contacted by phone, text, or email about real estate. Consent is not required to buy. Message and data rates may apply. Reply STOP to opt out. See the <a href="https://propertytrue.com/privacy.html">privacy policy</a>.</p>
+      <button class="cm-btn" type="submit">Show estimate</button>
+      <button class="cm-btn cm-btn-quiet" type="button" data-back>Back</button>
+    </div>
+    <div class="cm-estimate hidden" data-estimate></div>
+    <p class="cm-form-msg err hidden" data-cm-error>The estimate could not be completed. Email justin@brandastic.com.</p>
   </form></div></section></main>
   <footer class="cm-footer">
     <div class="cm-wrap">
@@ -142,8 +153,8 @@
   </footer>
   <div class="cm-mobile-cta">
     <a class="cm-cta-primary" href="/tools/home-value">Home value</a>
-    <a class="cm-cta-secondary" href="#alerts">Listing alerts</a>
+    <a class="cm-cta-secondary" href="/tools/listing-alerts">Listing alerts</a>
   </div>
-  <script src="/costamesa/costamesa.js?v=cm-16"></script>
+  <script src="/costamesa/costamesa.js?v=cm-18"></script>
 </body>
 </html>

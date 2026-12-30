@@ -2,6 +2,15 @@
 import { createServer } from "node:http";
 import { readFileSync, existsSync, statSync } from "node:fs";
 import { extname, join } from "node:path";
+import { createRequire } from "node:module";
+
+const require = createRequire(import.meta.url);
+const apiHandlers = {
+  "/api/costamesa-home-value": require("../api/costamesa-home-value.js"),
+  "/api/costamesa-equity-report": require("../api/costamesa-equity-report.js"),
+  "/api/costamesa-off-market": require("../api/costamesa-off-market.js"),
+  "/api/costamesa-unsubscribe": require("../api/costamesa-unsubscribe.js"),
+};
 
 const ROOT = join(new URL("..", import.meta.url).pathname);
 const PORT = Number(process.env.PORT || 4177);
@@ -68,6 +77,13 @@ function mapPath(pathname) {
 createServer((req, res) => {
   const host = req.headers.host || "localhost";
   const url = new URL(req.url || "/", `http://${host}`);
+  if (apiHandlers[url.pathname]) {
+    Promise.resolve(apiHandlers[url.pathname](req, res)).catch(() => {
+      res.writeHead(500, { "content-type": "application/json" });
+      res.end(JSON.stringify({ error: "Request failed" }));
+    });
+    return;
+  }
   const mapped = mapPath(url.pathname);
   const file = resolveFile(mapped);
   if (!file) {

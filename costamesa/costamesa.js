@@ -184,6 +184,92 @@
     window.addEventListener("resize", paint);
   }
 
+  const money = (value) => "$" + Math.round(Number(value) || 0).toLocaleString("en-US");
+  document.querySelectorAll("form[data-tool]").forEach((form) => {
+    const errorEl = form.querySelector("[data-cm-error]");
+    const success = form.querySelector("[data-cm-success]");
+    const showError = (message) => {
+      if (!errorEl) return;
+      errorEl.textContent = message || "Something went wrong. Email justin@brandastic.com.";
+      errorEl.classList.remove("hidden");
+    };
+    const step1 = form.querySelector('[data-step="1"]');
+    const step2 = form.querySelector('[data-step="2"]');
+    const nextBtn = form.querySelector("[data-next]");
+    const backBtn = form.querySelector("[data-back]");
+    if (nextBtn && step1 && step2) {
+      nextBtn.addEventListener("click", () => {
+        const required = Array.from(step1.querySelectorAll("[required]"));
+        const missing = required.find((field) => !String(field.value || "").trim());
+        if (missing) {
+          missing.focus();
+          showError("Fill in the home details before continuing.");
+          return;
+        }
+        if (errorEl) errorEl.classList.add("hidden");
+        step1.hidden = true;
+        step2.hidden = false;
+      });
+    }
+    if (backBtn && step1 && step2) {
+      backBtn.addEventListener("click", () => {
+        step2.hidden = true;
+        step1.hidden = false;
+      });
+    }
+    form.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      if (errorEl) errorEl.classList.add("hidden");
+      if (success) success.classList.add("hidden");
+      const data = new FormData(form);
+      const payload = Object.fromEntries(data.entries());
+      payload.renovations = data.getAll("renovations");
+      if (form.dataset.tool === "off-market") {
+        payload.neighborhoods = data.getAll("neighborhoods");
+      }
+      const endpoint = form.dataset.tool === "home-value"
+        ? "/api/costamesa-home-value"
+        : form.dataset.tool === "equity-report"
+          ? "/api/costamesa-equity-report"
+          : "/api/costamesa-off-market";
+      const submitBtn = form.querySelector("button[type='submit']");
+      if (submitBtn) submitBtn.disabled = true;
+      try {
+        const res = await fetch(endpoint, {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify(payload),
+        });
+        const result = await res.json();
+        if (!res.ok) throw new Error(result.error || "bad status");
+        const lead = new FormData();
+        lead.set("_subject", "PropertyTrue Costa Mesa — " + form.dataset.tool);
+        lead.set("_template", "table");
+        lead.set("_captcha", "false");
+        lead.set("form_type", form.dataset.tool);
+        Object.entries(payload).forEach(([key, value]) => lead.set(key, Array.isArray(value) ? value.join(", ") : String(value ?? "")));
+        fetch("https://formsubmit.co/ajax/justin@brandastic.com", { method: "POST", body: lead, headers: { Accept: "application/json" } }).catch(() => {});
+        if (form.dataset.tool === "home-value") {
+          const box = form.querySelector("[data-estimate]");
+          const comps = (result.comps || []).map((comp) => `<li>${comp.beds ?? "—"} beds · ${comp.baths ?? "—"} baths · ${comp.sqft ?? "—"} sq ft · ${comp.price ? money(comp.price) : "price not listed"}${comp.distance != null ? " · " + comp.distance + " mi" : ""}</li>`).join("");
+          box.innerHTML = `<p class="cm-kicker">${result.sourceLabel || "Automated estimate"}</p><p class="cm-estimate-range">${money(result.low)} to ${money(result.high)}</p><p>Midpoint ${money(result.mid)}. ${result.summary || ""}</p>${comps ? `<ul class="cm-list">${comps}</ul>` : ""}<p class="cm-fine">${result.disclaimer || ""}</p>`;
+          box.classList.remove("hidden");
+          if (step2) step2.hidden = true;
+        } else if (success) {
+          success.textContent = form.dataset.tool === "equity-report"
+            ? (result.emailed ? "Signup saved. Check your email for the first report." : "Signup saved and sent to Justin. The monthly chart email starts after email sending is connected.")
+            : "Received. We will follow up by email.";
+          success.classList.remove("hidden");
+          form.reset();
+        }
+      } catch (err) {
+        showError(err.message);
+      } finally {
+        if (submitBtn) submitBtn.disabled = false;
+      }
+    });
+  });
+
   document.querySelectorAll("form[data-cm-form]").forEach((form) => {
     const success = form.querySelector("[data-cm-success]");
     const errorEl = form.querySelector("[data-cm-error]");
