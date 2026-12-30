@@ -79,6 +79,12 @@ function mapPath(pathname) {
     const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
     return `/sites/newportbeach-path${clean}`;
   }
+  if (pathname === "/missionviejo" || pathname.startsWith("/missionviejo/")) {
+    const inner = pathname === "/missionviejo" || pathname === "/missionviejo/" ? "/" : pathname.slice("/missionviejo".length);
+    if (inner === "/") return "/sites/missionviejo-path/index.html";
+    const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
+    return `/sites/missionviejo-path${clean}`;
+  }
   if (pathname === "/irvine" || pathname.startsWith("/irvine/")) {
     const inner = pathname === "/irvine" || pathname === "/irvine/" ? "/" : pathname.slice("/irvine".length);
     if (inner === "/") return "/sites/irvine-path/index.html";

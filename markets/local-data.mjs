@@ -5,6 +5,7 @@ import { CORONA_DEL_MAR_AREAS, CORONA_DEL_MAR_CITY } from "./corona-del-mar.mjs"
 import { LAGUNA_BEACH_AREAS, LAGUNA_BEACH_CITY } from "./laguna-beach.mjs";
 import { LAGUNA_NIGUEL_AREAS, LAGUNA_NIGUEL_CITY } from "./laguna-niguel.mjs";
 import { HUNTINGTON_BEACH_AREAS, HUNTINGTON_BEACH_CITY } from "./huntington-beach.mjs";
+import { MISSION_VIEJO_AREAS, MISSION_VIEJO_CITY } from "./mission-viejo.mjs";
 
 const ACS = "U.S. Census Bureau, ACS 2020–2024 5-year estimates, table B25064, median gross rent. Checked Dec. 30, 2026.";
 const FEMA = "https://msc.fema.gov/portal/search";
@@ -209,6 +210,33 @@ export const CITIES = {
     lat: 33.6595,
     lon: -117.9988,
   },
+  missionviejo: {
+    name: "Mission Viejo",
+    base: "/missionviejo",
+    rent: "$2,839",
+    rentNote: "Mission Viejo city median gross rent, U.S. Census Bureau QuickFacts, ACS 2020–2024 5-year estimates. Checked Dec. 30, 2026.",
+    schools: "Saddleback Valley Unified School District assigns schools by home address. Use the district school locator. A neighborhood name does not assign a school.",
+    schoolLinks: [
+      ["SVUSD school locator", "https://www.svusd.org/i-want-to/find-my-childs-school"],
+      ["SVUSD schools", "https://www.svusd.org/schools"],
+    ],
+    hoa: "HOA status varies by tract. Casta del Sol has an association and age-restricted occupancy rules. Confirm dues and rules for the parcel.",
+    mello: "No neighborhood Mello-Roos range is published here. Check the parcel tax bill.",
+    flood: "Flood zone is a parcel fact. Check the address on the FEMA flood map.",
+    fire: "Fire-hazard zone is a parcel fact. Check the CAL FIRE map for the address.",
+    insurance: "Insurance cost depends on the parcel and the policy. This page does not publish a premium.",
+    adu: "Confirm current Mission Viejo ADU standards with the city before designing a unit. This page does not restate a size cap that was not rechecked on the city site for this update.",
+    sb9: "Lot-split eligibility depends on the parcel and current city and state rules.",
+    str: "Mission Viejo requires short-term rental operators to collect an 8% transient occupancy tax on stays of 30 consecutive calendar days or less, and to register through the city’s short-term rental portal. Confirm current rules with the city before renting.",
+    rulesLinks: [
+      ["Mission Viejo transient occupancy tax", "https://www.missionviejo.gov/departments/finance/transient-occupancy-tax"],
+    ],
+    commute: "This page does not publish one drive time. Open directions for the address.",
+    pipeline: "No neighborhood-wide development count is published here. Check the Mission Viejo planning docket.",
+    priceNote: "Mission Viejo figures are the labeled medians already published on each page. Not live MLS data.",
+    lat: 33.6000,
+    lon: -117.6720,
+  },
 };
 
 const NOTES = {
@@ -382,7 +410,7 @@ function marketPages(cityKey, areas, folder, city) {
       name: area.name,
       href: `/${folder.replace("-path", "")}/${area.slug}`,
       file: `sites/${folder}/${area.slug}/index.html`,
-      median: money(area.median),
+      median: area.medianLabel || money(area.median),
       medianNum: area.median || null,
       ppsf: area.ppsf ? money(area.ppsf) : "Not published",
       housing: area.housing,
@@ -420,6 +448,7 @@ export function allPages() {
     ...marketPages("lagunabeach", LAGUNA_BEACH_AREAS, "lagunabeach-path", CITIES.lagunabeach),
     ...marketPages("lagunaniguel", LAGUNA_NIGUEL_AREAS, "lagunaniguel-path", CITIES.lagunaniguel),
     ...marketPages("huntingtonbeach", HUNTINGTON_BEACH_AREAS, "huntingtonbeach-path", CITIES.huntingtonbeach),
+    ...marketPages("missionviejo", MISSION_VIEJO_AREAS, "missionviejo-path", CITIES.missionviejo),
   ];
 }
 
@@ -435,6 +464,7 @@ export function cityMedian(cityKey) {
     lagunabeach: LAGUNA_BEACH_CITY,
     lagunaniguel: LAGUNA_NIGUEL_CITY,
     huntingtonbeach: HUNTINGTON_BEACH_CITY,
+    missionviejo: MISSION_VIEJO_CITY,
   };
   return map[cityKey] || null;
 }
