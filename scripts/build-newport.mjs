@@ -1,0 +1,539 @@
+#!/usr/bin/env node
+/**
+ * Generate Newport Beach market pages.
+ * Run: node scripts/build-markets.mjs
+ */
+import { mkdirSync, writeFileSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+import { NEWPORT_CITY, NEWPORT_AREAS } from "../markets/newport.mjs";
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
+
+function write(rel, contents) {
+  const full = join(ROOT, rel);
+  mkdirSync(dirname(full), { recursive: true });
+  writeFileSync(full, contents);
+}
+
+function esc(value) {
+  return String(value)
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;");
+}
+
+function money(value) {
+  return `$${Number(value).toLocaleString("en-US")}`;
+}
+
+const LIVE_NEWPORT = new Set();
+
+function areaHref(slug) {
+  return LIVE_NEWPORT.has(slug) ? `/newportbeach/${slug}` : null;
+}
+
+function hoodMenu() {
+  return NEWPORT_AREAS.map((area) => {
+    const href = areaHref(area.slug);
+    return href
+      ? `<a href="${href}">${esc(area.name)}</a>`
+      : `<span class="cm-soon">${esc(area.name)}<small>Coming soon</small></span>`;
+  }).join("");
+}
+
+function contactCard(place) {
+  return `<aside class="cm-contact-card">
+          <picture>
+            <source srcset="/assets/justin-nassie.webp" type="image/webp" />
+            <img src="/assets/justin-nassie.jpg" alt="Justin Nassie" width="72" height="72" loading="lazy" />
+          </picture>
+          <div>
+            <strong>Justin Nassie</strong>
+            <span>PropertyTrue · ${esc(place)}</span>
+            <a href="mailto:justin@brandastic.com">justin@brandastic.com</a>
+            <a href="tel:+19498928944">(949) 892-8944</a>
+          </div>
+        </aside>`;
+}
+
+function chrome({ title, description, canonical, active, main, schema, base = "/newportbeach", place = "Newport Beach", section = "Overview" }) {
+  const tools = {
+    overview: base,
+    qa: `${base}#qa`,
+    value: `${base}/tools/home-value`,
+    equity: `${base}/tools/equity-report`,
+    off: `${base}/tools/off-market`,
+    alerts: `${base}#alerts`,
+  };
+  const link = (href, label, key) =>
+    `<a${active === key ? ' class="is-active"' : ""} href="${href}">${label}</a>`;
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>${esc(title)}</title>
+  <meta name="description" content="${esc(description)}" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="${canonical}" />
+  <meta property="og:title" content="${esc(title)}" />
+  <meta property="og:url" content="${canonical}" />
+  <meta property="og:image" content="https://propertytrue.com/costamesa/assets/heroes/newportbeach-hub-day.jpg" />
+  <script type="application/ld+json">${JSON.stringify(schema)}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="stylesheet" href="/costamesa/costamesa.css?v=cm-22" />
+</head>
+<body data-site="newportbeach">
+  <a class="cm-skip" href="#main">Skip to content</a>
+  <header class="cm-header">
+    <div class="cm-wrap cm-header-row">
+      <a class="cm-brand" href="/newportbeach" aria-label="PropertyTrue Newport Beach">
+        <span class="cm-wordmark">PROPERTY<span class="true">TRUE</span></span>
+        <span class="cm-brand-sub">Newport Beach</span>
+      </a>
+      <nav class="cm-nav" aria-label="Newport Beach">
+        <div class="cm-hoods">
+          <button type="button" class="cm-hoods-btn" aria-expanded="false" aria-controls="cmHoodsMenu">Submarkets</button>
+          <div id="cmHoodsMenu" class="cm-hoods-menu" hidden>${hoodMenu()}</div>
+        </div>
+        ${link(tools.overview, "Overview", "overview")}
+        ${link(tools.qa, "Q&amp;A", "qa")}
+        ${link(tools.value, "Home value", "value")}
+        ${link(tools.equity, "Equity report", "equity")}
+        ${link(tools.off, "Off-market", "off")}
+        <a class="cm-btn" href="${tools.alerts}">Listing alerts</a>
+      </nav>
+      <button id="cmMenuBtn" class="cm-menu-btn" aria-label="Open menu" aria-expanded="false"><span></span></button>
+    </div>
+  </header>
+  <div class="cm-here" data-here aria-label="You are here">
+    <div class="cm-wrap cm-here-row">
+      <p class="cm-here-crumb"><strong>${esc(place)}</strong></p>
+      <p class="cm-here-section" data-here-section data-here-place="${esc(place)}">${esc(section)}</p>
+    </div>
+  </div>
+  <div id="cmDrawer" class="cm-drawer">
+    <div class="cm-drawer-top">
+      <a class="cm-brand" href="/newportbeach"><span class="cm-wordmark">PROPERTY<span class="true">TRUE</span></span><span class="cm-brand-sub">Newport Beach</span></a>
+      <button id="cmDrawerClose" class="cm-drawer-close" aria-label="Close menu">×</button>
+    </div>
+    <details class="cm-hoods-mobile"><summary>Submarkets</summary><div class="cm-hoods-menu">${hoodMenu()}</div></details>
+    ${link(tools.overview, "Overview", "overview")}
+    ${link(tools.qa, "Q&amp;A", "qa")}
+    ${link(tools.value, "Home value", "value")}
+    ${link(tools.equity, "Equity report", "equity")}
+    ${link(tools.off, "Off-market", "off")}
+    <a href="${tools.alerts}">Listing alerts</a>
+  </div>
+  <main id="main">
+    ${main}
+  </main>
+  <footer class="cm-footer">
+    <div class="cm-wrap">
+      <div class="cm-footer-grid">
+        <div>
+          <div class="cm-wordmark" style="color:#fff">PROPERTY<span class="true">TRUE</span></div>
+          <p>Newport Beach area guides from PropertyTrue. Notes by Justin Nassie. Informational only. Not a brokerage listing service.</p>
+        </div>
+        <div>
+          <h2>Areas</h2>
+          <ul>
+            ${NEWPORT_AREAS.map((area) => {
+              const href = areaHref(area.slug);
+              return href ? `<li><a href="${href}">${esc(area.name)}</a></li>` : `<li>${esc(area.name)}, coming soon</li>`;
+            }).join("\n            ")}
+          </ul>
+        </div>
+        <div>
+          <h2>Markets</h2>
+          <ul>
+            <li><a href="/costamesa">Costa Mesa</a></li>
+            <li><a href="/irvine">Irvine</a></li>
+            <li><a href="https://propertytrue.com/">Investor site</a></li>
+            <li><a href="https://propertytrue.com/privacy.html">Privacy</a></li>
+          </ul>
+        </div>
+        ${contactCard("Newport Beach")}
+      </div>
+      <div class="cm-footer-bottom">
+        <div class="cm-footer-legal">
+          <p>Market figures come from public sources and are dated on each page. They are deemed reliable but not guaranteed. Verify independently.</p>
+          <p>Not intended to solicit properties currently listed with another broker.</p>
+          <p><a href="https://propertytrue.com/privacy.html">Privacy</a> · <a href="https://propertytrue.com/privacy.html#do-not-sell">Do Not Sell or Share My Personal Information</a> · <a href="https://propertytrue.com/accessibility.html">Accessibility</a></p>
+          <p>© <span id="year"></span> PropertyTrue. Informational only.</p>
+        </div>
+        <div class="cm-eho">
+          <img class="cm-eho-logo" src="/costamesa/assets/equal-housing-opportunity.svg" alt="Equal Housing Opportunity" width="36" height="36" />
+          <span>Equal Housing Opportunity</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <div class="cm-mobile-cta">
+    <a class="cm-cta-primary" href="${base}/tools/home-value">Home value</a>
+    <a class="cm-cta-secondary" href="${base}#alerts">Listing alerts</a>
+  </div>
+  <script src="/costamesa/costamesa.js?v=cm-22"></script>
+</body>
+</html>
+`;
+}
+
+function faqHtml(faqs) {
+  return `<div class="cm-faq">${faqs
+    .map((item) => `<details><summary>${esc(item.q)}</summary><p>${esc(item.a)}</p></details>`)
+    .join("")}</div>`;
+}
+
+function faqSchema(faqs, url) {
+  return {
+    "@type": "FAQPage",
+    "@id": `${url}#faq`,
+    mainEntity: faqs.map((item) => ({
+      "@type": "Question",
+      name: item.q,
+      acceptedAnswer: { "@type": "Answer", text: item.a },
+    })),
+  };
+}
+
+const hubFaqs = [
+  { q: "What is the Newport Beach hub?", a: "It is the PropertyTrue overview of Newport Beach and six area guides: Newport Coast, Corona del Mar, Balboa Island and Peninsula, Newport Heights, Eastbluff and Back Bay, and Westcliff. Area guides open after this hub." },
+  { q: "Which Newport Beach areas are covered?", a: "Newport Coast, Corona del Mar, Balboa Island and Peninsula, Newport Heights, Eastbluff and Back Bay, and Westcliff." },
+  { q: "What was Newport Beach’s median sale price?", a: `Redfin’s Newport Beach housing market page, checked Dec. 30, 2026, lists a median sale price of ${money(NEWPORT_CITY.median)} for all home types over the three months ending November 2026, up 4.9% from a year earlier. Median price per square foot was about $1,470.` },
+  { q: "Are these prices live MLS listings?", a: "No. They are dated median sale prices. They are not a live MLS feed and not a price for any one home." },
+  { q: "Why do the area figures use different sources?", a: "Most area figures are Redfin medians for the three months ending November 2026. Westcliff uses a labeled CRMLS window from Jan. 1 through Nov. 4, 2026, because a matching Redfin neighborhood page was not available." },
+  { q: "Why can area medians jump?", a: "Small areas can have few sales. Redfin’s Eastbluff page shows 3 homes sold in November 2026. One unusual sale can move a median." },
+  { q: "Is Justin Nassie presented as a licensed agent?", a: "No. This site does not present him as a licensed agent or Realtor and does not publish a DRE number." },
+  { q: "How do I get a home-value estimate?", a: "Use the instant home value tool. It is an automated estimate, not an appraisal." },
+  { q: "Where is Newport Beach?", a: "Newport Beach is an Orange County coastal city with a harbor, peninsula, islands, and hillside neighborhoods." },
+  { q: "Are the area guides open?", a: "Not yet. This hub lists the six areas and marks each guide coming soon until that guide ships." },
+];
+
+function marketTable() {
+  const rows = NEWPORT_AREAS.map((area) => {
+    const href = areaHref(area.slug);
+    const name = href ? `<a href="${href}">${esc(area.name)}</a>` : esc(area.name);
+    return `<tr><td>${name}</td><td>${money(area.median)}</td><td>${money(area.ppsf)}</td><td>${esc(area.yoy)}</td><td>${esc(area.housing)}</td></tr>`;
+  }).join("");
+  return `<div class="cm-table-wrap"><table><thead><tr><th>Area</th><th>Median sale price, all home types, 3 months ending Nov. 2026</th><th>Median price per sq ft, same window</th><th>Change vs. a year earlier</th><th>Primary housing</th></tr></thead><tbody>${rows}</tbody></table></div>
+  <p class="cm-fine">Sources checked Dec. 30, 2026. Most rows are Redfin medians for all home types over the three months ending November 2026. Corona del Mar uses Redfin ZIP 92625. Eastbluff and Newport Heights price-per-square-foot figures are Redfin’s rounded amounts. Westcliff uses TEAMIRI’s CRMLS window from Jan. 1 through Nov. 4, 2026. Each row’s label is on the area guide once that guide opens. Not live MLS data.</p>`;
+}
+
+function areaCards() {
+  return NEWPORT_AREAS.map((area) => {
+    const href = areaHref(area.slug);
+    const inner = `<div class="cm-hood-body"><h3>${esc(area.name)}</h3><p>${esc(area.blurb)}</p><p class="cm-hood-meta">${esc(area.priceLabel)}: ${money(area.median)}</p>${href ? "" : "<p class=\"cm-fine\">Area guide coming soon.</p>"}</div>`;
+    return href
+      ? `<a class="cm-hood-card" href="${href}">${inner}</a>`
+      : `<article class="cm-hood-card">${inner}</article>`;
+  }).join("");
+}
+
+function alertForm() {
+  return `<form class="cm-form" data-cm-form action="https://formsubmit.co/ajax/justin@brandastic.com" method="POST">
+    <input type="hidden" name="_subject" value="PropertyTrue Newport Beach — listing alert" />
+    <input type="hidden" name="_template" value="table" />
+    <input type="hidden" name="_captcha" value="false" />
+    <input type="hidden" name="form_type" value="listing_alert" />
+    <input type="text" name="_honey" class="hidden" tabindex="-1" autocomplete="off" />
+    <h3>Get new listings in Newport Beach</h3>
+    <p class="cm-fine">Alert signup only. Live MLS search is not on this site. Justin Nassie is not presented here as a licensed agent.</p>
+    <div class="cm-form-grid two">
+      <div><label>Name *</label><input required name="name" autocomplete="name" /></div>
+      <div><label>Email *</label><input required type="email" name="email" autocomplete="email" /></div>
+      <div><label>Area</label><input name="neighborhood" value="Newport Beach" /></div>
+      <div><label>Price range</label><select name="price_range"><option>Under $1,200,000</option><option>$1,200,000–$1,600,000</option><option>$1,600,000–$2,200,000</option><option>$2,200,000–$3,000,000</option><option>$3,000,000+</option></select></div>
+      <div><label>Beds</label><select name="beds"><option>Any</option><option>2+</option><option>3+</option><option>4+</option></select></div>
+    </div>
+    <button class="cm-btn" type="submit" style="margin-top:1rem;">Send request</button>
+    <p class="cm-consent">By submitting, you agree to be contacted by phone, text, or email about real estate. Consent is not required to buy. Message and data rates may apply. Reply STOP to opt out. See the <a href="https://propertytrue.com/privacy.html">privacy policy</a>.</p>
+    <p class="cm-form-msg ok hidden" data-cm-success>Received. We will follow up by email.</p>
+    <p class="cm-form-msg err hidden" data-cm-error>Something went wrong. Email justin@brandastic.com.</p>
+  </form>`;
+}
+
+function areaOptions(selected = "newportbeach") {
+  const options = [
+    ["newportbeach", "Newport Beach, area not sure"],
+    ...NEWPORT_AREAS.map((area) => [area.slug, area.name]),
+  ];
+  return options.map(([value, label]) => `<option value="${value}"${value === selected ? " selected" : ""}>${label}</option>`).join("");
+}
+
+function consent() {
+  return `<p class="cm-consent">By submitting, you agree to be contacted by phone, text, or email about real estate. Consent is not required to buy. Message and data rates may apply. Reply STOP to opt out. See the <a href="https://propertytrue.com/privacy.html">privacy policy</a>.</p>`;
+}
+
+function homeValueForm(selected = "newportbeach") {
+  return `<form class="cm-form" data-tool="home-value" novalidate>
+    <h3>See what your Newport Beach home is worth</h3>
+    <p class="cm-fine">Enter the home first. Contact details unlock the automated range. Automated estimate, not an appraisal or broker price opinion. A local expert can give a full market analysis.</p>
+    <div data-step="1">
+      <div class="cm-form-grid two">
+        <div style="grid-column:1/-1"><label>Street address *</label><input required name="address" autocomplete="street-address" /></div>
+        <div><label>Area *</label><select required name="neighborhood">${areaOptions(selected)}</select></div>
+        <div><label>Condition *</label><select required name="condition"><option value="needs-work">Needs work</option><option value="average" selected>Average</option><option value="updated">Updated</option><option value="renovated">Renovated</option></select></div>
+        <div><label>Beds *</label><input required name="beds" type="number" min="0" step="1" /></div>
+        <div><label>Baths *</label><input required name="baths" type="number" min="0" step="0.5" /></div>
+        <div><label>Square feet *</label><input required name="sqft" type="number" min="400" step="1" /></div>
+        <div><label>Lot square feet</label><input name="lot" type="number" min="0" step="1" /></div>
+      </div>
+      <fieldset class="cm-checks"><legend>Renovations</legend><label><input type="checkbox" name="renovations" value="kitchen" /> Kitchen</label><label><input type="checkbox" name="renovations" value="baths" /> Baths</label><label><input type="checkbox" name="renovations" value="systems" /> Roof, HVAC, or other systems</label></fieldset>
+      <button class="cm-btn" type="button" data-next>Continue</button>
+    </div>
+    <div data-step="2" hidden>
+      <div class="cm-form-grid two">
+        <div><label>Name *</label><input required name="name" autocomplete="name" /></div>
+        <div><label>Email *</label><input required type="email" name="email" autocomplete="email" /></div>
+        <div><label>Phone *</label><input required name="phone" type="tel" autocomplete="tel" /></div>
+      </div>
+      ${consent()}
+      <button class="cm-btn" type="submit">Show estimate</button>
+      <button class="cm-btn cm-btn-quiet" type="button" data-back>Back</button>
+    </div>
+    <div class="cm-estimate hidden" data-estimate></div>
+    <p class="cm-form-msg err hidden" data-cm-error>The estimate could not be completed. Email justin@brandastic.com.</p>
+  </form>`;
+}
+
+function equityForm(selected = "newportbeach") {
+  return `<form class="cm-form" data-tool="equity-report" novalidate>
+    <h3>Free monthly home equity report</h3>
+    <p class="cm-fine">Save the home details and purchase price. The report compares a labeled automated estimate with the purchase price. It is not an appraisal.</p>
+    <div class="cm-form-grid two">
+      <div style="grid-column:1/-1"><label>Street address *</label><input required name="address" autocomplete="street-address" /></div>
+      <div><label>Area *</label><select required name="neighborhood">${areaOptions(selected)}</select></div>
+      <div><label>Square feet *</label><input required name="sqft" type="number" min="400" /></div>
+      <div><label>Beds</label><input name="beds" type="number" min="0" /></div>
+      <div><label>Baths</label><input name="baths" type="number" min="0" step="0.5" /></div>
+      <div><label>Purchase price *</label><input required name="purchasePrice" type="number" min="1" /></div>
+      <div><label>Purchase year *</label><input required name="purchaseYear" type="number" min="1900" max="2026" /></div>
+      <div><label>Name *</label><input required name="name" autocomplete="name" /></div>
+      <div><label>Email *</label><input required type="email" name="email" autocomplete="email" /></div>
+      <div><label>Phone</label><input name="phone" type="tel" autocomplete="tel" /></div>
+    </div>
+    ${consent()}
+    <button class="cm-btn" type="submit">Save my report</button>
+    <p class="cm-form-msg ok hidden" data-cm-success>Saved. The first report uses the labeled automated estimate.</p>
+    <p class="cm-form-msg err hidden" data-cm-error>The report could not be saved. Email justin@brandastic.com.</p>
+  </form>`;
+}
+
+function offMarketForm() {
+  return `<form class="cm-form" data-tool="off-market" novalidate>
+    <h3>Off-market buyer request</h3>
+    <p class="cm-fine">Tell us what you want in Newport Beach. This is a request, not a listing and not a promise that a home is available.</p>
+    <div class="cm-form-grid two">
+      <div><label>Name *</label><input required name="name" autocomplete="name" /></div>
+      <div><label>Email *</label><input required type="email" name="email" autocomplete="email" /></div>
+      <div><label>Phone *</label><input required name="phone" type="tel" autocomplete="tel" /></div>
+      <div><label>Budget *</label><input required name="budget" /></div>
+      <div><label>Beds</label><input name="beds" type="number" min="0" /></div>
+      <div><label>Timeline</label><select name="timeline"><option>0–3 months</option><option>3–6 months</option><option>6–12 months</option><option>Just looking</option></select></div>
+    </div>
+    <fieldset class="cm-checks"><legend>Areas</legend>${NEWPORT_AREAS.map((area) => `<label><input type="checkbox" name="neighborhoods" value="${area.slug}" /> ${esc(area.name)}</label>`).join("")}</fieldset>
+    <div><label>Notes</label><textarea name="notes" rows="4"></textarea></div>
+    ${consent()}
+    <button class="cm-btn" type="submit">Send request</button>
+    <p class="cm-form-msg ok hidden" data-cm-success>Received. We will follow up by email.</p>
+    <p class="cm-form-msg err hidden" data-cm-error>Something went wrong. Email justin@brandastic.com.</p>
+  </form>`;
+}
+
+const hubMain = `
+    <section class="cm-hero-scroll" data-day-night-hero>
+      <div class="cm-hero-sticky">
+        <picture>
+          <source srcset="/costamesa/assets/heroes/newportbeach-hub-day.webp" type="image/webp" />
+          <img class="cm-hero-layer cm-hero-day" src="/costamesa/assets/heroes/newportbeach-hub-day.jpg" alt="Newport Beach harbor in daylight" width="1600" height="900" />
+        </picture>
+        <picture>
+          <source srcset="/costamesa/assets/heroes/newportbeach-hub-night.webp" type="image/webp" />
+          <img class="cm-hero-layer cm-hero-night" src="/costamesa/assets/heroes/newportbeach-hub-night.jpg" alt="Newport Beach harbor after dark" width="1600" height="900" />
+        </picture>
+        <div class="cm-hero-shade"></div>
+        <div class="cm-wrap cm-hero-copy">
+          <div class="cm-kicker">Newport Beach, California</div>
+          <h1>Newport Beach areas</h1>
+          <p class="cm-lead">A city overview, labeled sale-price medians for six areas, and the Newport Beach lead tools. Area guides open next.</p>
+          <div class="cm-hero-actions">
+            <a class="cm-btn cm-hero-primary" href="/newportbeach/tools/home-value">See what your home is worth</a>
+            <a class="cm-btn cm-hero-secondary" href="#alerts">Get new listings</a>
+          </div>
+          <p class="cm-hero-scroll-hint">Scroll to move from day to night</p>
+        </div>
+      </div>
+    </section>
+    <section class="cm-section" id="alerts" data-section="Listing alerts"><div class="cm-wrap" style="max-width:760px"><div class="cm-kicker">Listing alerts</div><h2>New-listing alerts</h2><p class="cm-lead">Tell us the Newport Beach area you want to watch. Live MLS search is not on this site yet.</p>${alertForm()}</div></section>
+    <section class="cm-section cm-section-soft" id="overview" data-section="Overview"><div class="cm-wrap cm-prose"><div class="cm-kicker">City overview</div><h2>Newport Beach at a glance</h2><p>Newport Beach is an Orange County coastal city built around the harbor, the peninsula, and the hills above the beaches. This hub covers six well-known areas: Newport Coast, Corona del Mar, Balboa Island and Peninsula, Newport Heights, Eastbluff and Back Bay, and Westcliff.</p><p>Redfin’s Newport Beach page, checked Dec. 30, 2026, lists a median sale price of ${money(NEWPORT_CITY.median)} for all home types over the three months ending November 2026, ${NEWPORT_CITY.yoy} from a year earlier. Median price per square foot was about $1,470. Homes sold in a median of ${NEWPORT_CITY.dom} days. ${NEWPORT_CITY.soldNovember} homes sold in November 2026. Sale-to-list was ${NEWPORT_CITY.saleToList}.</p><p>Source: <a href="https://www.redfin.com/city/13193/CA/Newport-Beach/housing-market">Redfin Newport Beach housing market</a>.</p></div></section>
+    <section class="cm-section cm-section-soft" id="market" data-section="Market"><div class="cm-wrap"><div class="cm-kicker">Market snapshot</div><h2>Newport Beach areas, three months ending November 2026</h2>${marketTable()}</div></section>
+    <section class="cm-section" id="submarkets" data-section="Submarkets"><div class="cm-wrap"><div class="cm-kicker">Areas</div><h2>Newport Beach submarkets</h2><div class="cm-hood-grid">${areaCards()}</div></div></section>
+    <section class="cm-section cm-section-soft" id="siblings" data-section="Markets"><div class="cm-wrap"><div class="cm-kicker">Nearby markets</div><h2>Sibling markets</h2><div class="cm-related"><a href="/costamesa">Costa Mesa</a><a href="/irvine">Irvine</a></div></div></section>
+    <section class="cm-section cm-section-soft" id="qa" data-section="Q&amp;A"><div class="cm-wrap"><h2>Newport Beach questions</h2>${faqHtml(hubFaqs)}</div></section>
+    <section class="cm-section" id="tools" data-section="Tools"><div class="cm-wrap"><div class="cm-kicker">Tools</div><h2>Newport Beach lead tools</h2><div class="cm-related"><a href="/newportbeach/tools/home-value">Instant home value</a><a href="/newportbeach/tools/equity-report">Monthly equity report</a><a href="/newportbeach/tools/off-market">Off-market buyer request</a></div></div></section>
+`;
+
+write(
+  "sites/newportbeach-path/index.html",
+  chrome({
+    title: "Newport Beach Areas and Submarkets | PropertyTrue",
+    description: "Newport Beach overview, labeled Redfin area sale prices for the three months ending November 2026, and Newport Beach lead tools.",
+    canonical: "https://propertytrue.com/newportbeach",
+    active: "overview",
+    schema: {
+      "@context": "https://schema.org",
+      "@graph": [
+        { "@type": "WebPage", name: "Newport Beach", url: "https://propertytrue.com/newportbeach" },
+        { "@type": "Place", name: "Newport Beach", containedInPlace: { "@type": "AdministrativeArea", name: "Orange County, California" } },
+        { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Newport Beach", item: "https://propertytrue.com/newportbeach" }] },
+        faqSchema(hubFaqs, "https://propertytrue.com/newportbeach"),
+      ],
+    },
+    main: hubMain,
+  }),
+);
+
+function toolPage(slug, title, form) {
+  const url = `https://propertytrue.com/newportbeach/tools/${slug}`;
+  write(
+    `sites/newportbeach-path/tools/${slug}/index.html`,
+    chrome({
+      title: `${title} | Newport Beach`,
+      description: `${title} for Newport Beach. Informational only.`,
+      canonical: url,
+      active: slug === "home-value" ? "value" : slug === "equity-report" ? "equity" : "off",
+      schema: { "@context": "https://schema.org", "@type": "WebPage", name: title, url },
+      main: `<section class="cm-section" data-section="${esc(title)}"><div class="cm-wrap" style="max-width:760px"><div class="cm-kicker">Newport Beach tools</div><h1>${esc(title)}</h1>${form}<p class="cm-fine">Automated figures, when shown, are not an appraisal. Justin Nassie is not presented here as a licensed agent.</p></div></section>`,
+    }),
+  );
+}
+
+toolPage("home-value", "Instant home value", homeValueForm());
+toolPage("equity-report", "Monthly equity report", equityForm());
+toolPage("off-market", "Off-market buyer request", offMarketForm());
+
+write(
+  "agent-md/newportbeach.md",
+  `# Newport Beach\n\nPropertyTrue Newport Beach hub. Six areas: Newport Coast, Corona del Mar, Balboa Island and Peninsula, Newport Heights, Eastbluff and Back Bay, and Westcliff. Redfin median sale price for Newport Beach, all home types, three months ending November 2026: ${money(NEWPORT_CITY.median)}. Area guides are not open yet.\n`,
+);
+
+function areaFaqs(area) {
+  const price = money(area.median);
+  const ppsf = money(area.ppsf);
+  return [
+    { q: `What is ${area.name}?`, a: `${area.blurb} ${area.facts[0]}` },
+    { q: `What homes are typical in ${area.name}?`, a: `${area.housing}. ${area.facts[1]}` },
+    { q: `What was the ${area.name} median sale price?`, a: `Redfin’s ${area.name} housing-market page, checked Dec. 30, 2026, lists a median sale price of ${price} for all home types over the three months ending November 2026, ${area.yoy} from a year earlier.` },
+    { q: `What was the ${area.name} price per square foot?`, a: `Redfin lists ${ppsf} per square foot for ${area.name}, all home types, over the three months ending November 2026.` },
+    { q: `How many ${area.name} homes sold?`, a: `Redfin’s ${area.name} page shows ${area.sold} homes sold in November 2026. A small monthly count can move the median.` },
+    { q: `How long did ${area.name} homes take to sell?`, a: `Redfin lists a median of ${area.dom} days on market for ${area.name} over the three months ending November 2026.` },
+    { q: `Is the ${area.name} figure a live listing price?`, a: "No. It is a dated Redfin median sale price for all home types. It is not a live MLS feed and not a price for one home." },
+    { q: `How does ${area.name} compare with Newport Beach overall?`, a: `Newport Beach’s Redfin median sale price was ${money(NEWPORT_CITY.median)} for the three months ending November 2026. ${area.name} was ${price} in the same window.` },
+    { q: `Are the homes on this page for sale?`, a: "No. The homes shown are labeled samples. They are not MLS listings and not claims that a specific home is available." },
+    { q: "Which school serves a home here?", a: "A area name does not assign a school. Confirm the attendance area with the school district for the specific address." },
+    { q: "Is Justin Nassie presented as a licensed agent?", a: "No. This site does not present him as a licensed agent or Realtor and does not publish a DRE number." },
+    { q: `How do I estimate a ${area.name} home value?`, a: "Use the instant home value tool. It is an automated estimate, not an appraisal." },
+    { q: "What is the monthly equity report?", a: "It compares a labeled automated estimate with the purchase price you enter. It is not an appraisal." },
+    { q: "What is the off-market request?", a: "It is a buyer request. It is not a listing and not a promise that a home is available." },
+    { q: "How do listing alerts work?", a: "The form records the area you want to watch. Live MLS search is not on this site yet." },
+    { q: `Where is ${area.name} in Newport Beach?`, a: area.facts[0] },
+    { q: `What should I check before buying in ${area.name}?`, a: `${area.facts[2]} Also confirm HOA dues, special taxes, and insurance for the specific address.` },
+    { q: "Do area medians include condos?", a: "Yes. Redfin’s figures on this page are for all home types, so attached and detached sales are combined." },
+    { q: "Why can the year-over-year change look large?", a: "Area medians move when the mix of homes that sold changes, especially when the monthly sale count is small." },
+    { q: "Is this an appraisal?", a: "No. Market figures and automated estimates on this site are not appraisals or broker price opinions." },
+    { q: "Can I rely on these figures without checking?", a: "No. Figures are deemed reliable but not guaranteed. Verify independently before acting." },
+    { q: `Does ${area.name} have an HOA?`, a: "Many Newport Beach areas have association dues. Confirm the current dues, rules, and any special tax for the specific home." },
+    { q: "Are short-term rentals allowed?", a: "Do not assume a rental rule from the area name. Check the city rules and any HOA rules for the address." },
+    { q: "What does Equal Housing Opportunity mean here?", a: "PropertyTrue presents these guides as informational pages and supports equal housing opportunity. The pages are not a brokerage listing service." },
+    { q: `How do I reach PropertyTrue about ${area.name}?`, a: "Email justin@brandastic.com or call (949) 892-8944. This site does not present Justin Nassie as a licensed agent." },
+    { q: `Where is the ${area.name} source for prices?`, a: `Redfin ${area.name} housing-market page, checked Dec. 30, 2026, for the three months ending November 2026.` },
+  ];
+}
+
+function sampleHomes(area) {
+  const samples = [
+    ["Sample A", Math.round(area.median * 0.92), 3, 2, 1500],
+    ["Sample B", area.median, 4, 3, 1900],
+    ["Sample C", Math.round(area.median * 1.12), 4, 3, 2300],
+  ];
+  return samples.map(([label, price, beds, baths, sqft]) => `<article class="cm-listing"><p class="cm-kicker">Sample home, not a listing</p><h3>${label}</h3><p>Sample price, not a sale: ${money(price)}</p><p>${beds} beds · ${baths} baths · ${sqft.toLocaleString("en-US")} sq ft, sample figures</p><p>${esc(area.name)}, Newport Beach</p></article>`).join("");
+}
+
+function writeArea(area) {
+  const base = `/newportbeach/${area.slug}`;
+  const url = `https://propertytrue.com${base}`;
+  const faqs = areaFaqs(area);
+  const hero = area.slug;
+  const main = `
+    <section class="cm-hero-scroll" data-day-night-hero>
+      <div class="cm-hero-sticky">
+        <picture><source srcset="/costamesa/assets/heroes/${hero}-day.webp" type="image/webp" /><img class="cm-hero-layer cm-hero-day" src="/costamesa/assets/heroes/${hero}-day.jpg" alt="${esc(area.name)} sample home in daylight" width="1600" height="900" /></picture>
+        <picture><source srcset="/costamesa/assets/heroes/${hero}-night.webp" type="image/webp" /><img class="cm-hero-layer cm-hero-night" src="/costamesa/assets/heroes/${hero}-night.jpg" alt="${esc(area.name)} sample home after dark" width="1600" height="900" /></picture>
+        <div class="cm-hero-shade"></div>
+        <div class="cm-wrap cm-hero-copy">
+          <div class="cm-kicker">${esc(area.name)}, Newport Beach</div>
+          <h1>${esc(area.name)}</h1>
+          <p class="cm-lead">${esc(area.blurb)} Median sale price, all home types, 3 months ending Nov. 2026: ${money(area.median)}.</p>
+          <div class="cm-hero-actions">
+            <a class="cm-btn cm-hero-primary" href="${base}/tools/home-value">See what your home is worth</a>
+            <a class="cm-btn cm-hero-secondary" href="#alerts">Get new listings</a>
+          </div>
+          <p class="cm-hero-scroll-hint">Scroll to move from day to night</p>
+        </div>
+      </div>
+    </section>
+    <section class="cm-section" id="alerts" data-section="Listing alerts"><div class="cm-wrap" style="max-width:760px"><div class="cm-kicker">Listing alerts</div><h2>New-listing alerts</h2>${alertForm()}</div></section>
+    <section class="cm-section cm-section-soft" id="overview" data-section="Overview"><div class="cm-wrap cm-prose"><div class="cm-kicker">Area guide</div><h2>${esc(area.name)} at a glance</h2>${area.facts.map((fact) => `<p>${esc(fact)}</p>`).join("")}<p>Price source: Redfin ${esc(area.name)} housing-market page, checked Dec. 30, 2026. Planning areas: City of Newport Beach planning-areas map.</p></div></section>
+    <section class="cm-section" id="market" data-section="Market"><div class="cm-wrap"><div class="cm-kicker">Market snapshot</div><h2>${esc(area.name)} sales, three months ending November 2026</h2><div class="cm-table-wrap"><table><thead><tr><th>Figure</th><th>Value</th><th>Label</th></tr></thead><tbody><tr><td>Median sale price</td><td>${money(area.median)}</td><td>All home types, 3 months ending Nov. 2026</td></tr><tr><td>Median price per sq ft</td><td>${money(area.ppsf)}</td><td>Same window</td></tr><tr><td>Change vs. a year earlier</td><td>${esc(area.yoy)}</td><td>Median sale price</td></tr><tr><td>Homes sold in November 2026</td><td>${area.sold}</td><td>Redfin monthly count</td></tr><tr><td>Median days on market</td><td>${area.dom}</td><td>3 months ending Nov. 2026</td></tr></tbody></table></div><p class="cm-fine">Source: Redfin, checked Dec. 30, 2026. Not live MLS data.</p></div></section>
+    <section class="cm-section cm-section-soft" id="homes" data-section="Sample homes"><div class="cm-wrap"><div class="cm-kicker">Samples only</div><h2>Sample homes</h2><p class="cm-lead">These are labeled samples for illustration. They are not listings and not recent sales.</p><div class="cm-homes">${sampleHomes(area)}</div></div></section>
+    <section class="cm-section" id="tools" data-section="Tools"><div class="cm-wrap"><div class="cm-kicker">Tools</div><h2>${esc(area.name)} lead tools</h2><div class="cm-related"><a href="${base}/tools/home-value">Instant home value</a><a href="${base}/tools/equity-report">Monthly equity report</a><a href="${base}/tools/off-market">Off-market buyer request</a></div></div></section>
+    <section class="cm-section cm-section-soft" id="qa" data-section="Q&amp;A"><div class="cm-wrap"><h2>${esc(area.name)} questions</h2>${faqHtml(faqs)}</div></section>
+  `;
+  write(`sites/newportbeach-path/${area.slug}/index.html`, chrome({
+    title: `${area.name}, Newport Beach | PropertyTrue`,
+    description: `${area.name} guide with labeled Redfin sale prices for the three months ending November 2026.`,
+    canonical: url,
+    active: "overview",
+    base,
+    place: area.name,
+    schema: { "@context": "https://schema.org", "@graph": [
+      { "@type": "WebPage", name: area.name, url },
+      { "@type": "Place", name: `${area.name}, Newport Beach`, containedInPlace: { "@type": "City", name: "Newport Beach" } },
+      { "@type": "BreadcrumbList", itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Newport Beach", item: "https://propertytrue.com/newportbeach" },
+        { "@type": "ListItem", position: 2, name: area.name, item: url },
+      ] },
+      faqSchema(faqs, url),
+    ] },
+    main,
+  }));
+  for (const [slug, title, form] of [
+    ["home-value", "Instant home value", homeValueForm(area.slug)],
+    ["equity-report", "Monthly equity report", equityForm(area.slug)],
+    ["off-market", "Off-market buyer request", offMarketForm()],
+  ]) {
+    const toolUrl = `${url}/tools/${slug}`;
+    write(`sites/newportbeach-path/${area.slug}/tools/${slug}/index.html`, chrome({
+      title: `${title} | ${area.name}`,
+      description: `${title} for ${area.name}. Informational only.`,
+      canonical: toolUrl,
+      active: slug === "home-value" ? "value" : slug === "equity-report" ? "equity" : "off",
+      base,
+      place: area.name,
+      schema: { "@context": "https://schema.org", "@type": "WebPage", name: title, url: toolUrl },
+      main: `<section class="cm-section" data-section="${esc(title)}"><div class="cm-wrap" style="max-width:760px"><div class="cm-kicker">${esc(area.name)} tools</div><h1>${esc(title)}</h1>${form}<p class="cm-fine">Automated figures, when shown, are not an appraisal. Justin Nassie is not presented here as a licensed agent.</p></div></section>`,
+    }));
+  }
+}
+
+for (const area of NEWPORT_AREAS) {
+  if (LIVE_NEWPORT.has(area.slug)) writeArea(area);
+}
+
+console.log("Wrote Newport Beach hub and tools.");
