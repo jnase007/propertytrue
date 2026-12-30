@@ -163,8 +163,16 @@ body.cm-has-sticky { padding-bottom: 4.6rem; }
   .cm-local-grid,
   .cm-near-grid { grid-template-columns: 1fr; }
   .cm-sticky-cta { display: flex; }
-  .cm-hero-copy { bottom: 13.6rem; }
+  .cm-hero-copy { bottom: 13.8rem; }
   .cm-hero-scroll .cm-hero-copy h1 { font-size: 2.15rem; }
+  .cm-hero-copy .cm-lead,
+  .cm-five {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .cm-hero-actions .cm-hero-secondary { display: none; }
   .cm-five { font-size: 0.95rem; }
   .cm-five-stats strong { font-size: 0.98rem; }
   .cm-hero-copy .cm-lead { font-size: 1rem; }

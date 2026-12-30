@@ -300,6 +300,28 @@ const NOTES = {
     seller: "Buyers comparing these homes often look at special taxes, views, and fire disclosure. This page does not publish a best month to list.",
     lat: 33.71, lon: -117.75,
   },
+  "bolsa-chica-heil": {
+    schools: "Confirm the elementary district and Huntington Beach Union High School District assignment for the address. A Redfin neighborhood name does not assign a school.",
+    housing: "Redfin’s Bolsa Chica-Heil area includes lower-priced senior-community homes as well as detached houses. The November 2026 sale count is 4, so the median can move sharply.",
+    parks: "Confirm nearby parks on a current city or county map for the address.",
+    streets: "Bolsa Chica Street and Heil Avenue are the street references in the Redfin neighborhood name.",
+    insider: "Recent Redfin sales in this area include homes on Bolsa Chica Street and nearby streets. Those sales are examples from the source page, not listings.",
+    freeway: "Confirm the nearest freeway for the specific block. This page does not publish one drive time.",
+    valueAdd: "The published sale mix includes senior-community homes and detached houses. Association rules and unit type are parcel checks.",
+    seller: "Buyers comparing homes here need the home type, because senior-community sales and detached sales are not the same market. This page does not publish a best month to list.",
+    lat: 33.708, lon: -118.042,
+  },
+  northwest: {
+    schools: "Confirm the elementary district and Huntington Beach Union High School District assignment for the address.",
+    housing: "The Northwest guide describes tract homes and condos inland from the Harbour and the wetlands.",
+    parks: "Confirm nearby parks on a current city map for the address.",
+    streets: "Northwest is Redfin’s neighborhood name for northwest Huntington Beach.",
+    insider: "Redfin’s Northwest page, checked Dec. 30, 2026, lists recent sales on streets including Caballero, Canterbury, and Bordeaux. Those are source examples, not listings.",
+    freeway: "Confirm the nearest freeway for the specific block. This page does not publish one drive time.",
+    valueAdd: "Tract-home and condo updates match the published housing description. Association rules are a parcel check.",
+    seller: "Buyers comparing Northwest homes often look at product type. This page does not publish a best month to list.",
+    lat: 33.715, lon: -118.01,
+  },
   woodbridge: {
     schools: "Confirm the IUSD assignment for the address. Woodbridge High is an IUSD high school; a village name does not assign it.",
     housing: "The village guide lists condos, townhomes, and detached homes around two lakes.",
@@ -353,7 +375,6 @@ function costaPages() {
 
 function marketPages(cityKey, areas, folder, city) {
   return areas
-    .filter((area) => !(cityKey === "huntingtonbeach" && (area.slug === "bolsa-chica-heil" || area.slug === "northwest")))
     .map((area) => ({
       city: cityKey,
       slug: area.slug,
