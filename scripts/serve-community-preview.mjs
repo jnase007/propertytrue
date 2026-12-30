@@ -115,6 +115,12 @@ function mapPath(pathname) {
     const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
     return `/sites/lagunahills-path${clean}`;
   }
+  if (pathname === "/alisoviejo" || pathname.startsWith("/alisoviejo/")) {
+    const inner = pathname === "/alisoviejo" || pathname === "/alisoviejo/" ? "/" : pathname.slice("/alisoviejo".length);
+    if (inner === "/") return "/sites/alisoviejo-path/index.html";
+    const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
+    return `/sites/alisoviejo-path${clean}`;
+  }
   if (pathname === "/missionviejo" || pathname.startsWith("/missionviejo/")) {
     const inner = pathname === "/missionviejo" || pathname === "/missionviejo/" ? "/" : pathname.slice("/missionviejo".length);
     if (inner === "/") return "/sites/missionviejo-path/index.html";
