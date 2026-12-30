@@ -22,6 +22,7 @@ import { VILLA_PARK_AREAS, VILLA_PARK_CITY } from "./villa-park.mjs";
 import { SEAL_BEACH_AREAS, SEAL_BEACH_CITY } from "./seal-beach.mjs";
 import { LOS_ALAMITOS_AREAS, LOS_ALAMITOS_CITY } from "./los-alamitos.mjs";
 import { CYPRESS_AREAS, CYPRESS_CITY } from "./cypress.mjs";
+import { BUENA_PARK_AREAS, BUENA_PARK_CITY } from "./buena-park.mjs";
 
 const ACS = "U.S. Census Bureau, ACS 2020–2024 5-year estimates, table B25064, median gross rent. Checked Dec. 30, 2026.";
 const FEMA = "https://msc.fema.gov/portal/search";
@@ -699,6 +700,37 @@ export const CITIES = {
     lat: 33.8170,
     lon: -118.0373,
   },
+  buenapark: {
+    name: "Buena Park",
+    base: "/buenapark",
+    rent: "$2,206",
+    rentNote: "Buena Park city median gross rent, U.S. Census Bureau ACS 2020–2024 5-year estimates, table B25064. Margin of error ±$51. Checked Dec. 30, 2026.",
+    schools: "The City of Buena Park schools page lists Anaheim Elementary, Buena Park, Centralia, Cypress, Magnolia, and Savanna for elementary grades, and Anaheim Union and Fullerton Joint Union for high school. Confirm the district and the home school for the address. A city name does not assign a school.",
+    schoolLinks: [
+      ["City of Buena Park schools", "https://www.buenapark.com/residents/about_buena_park/new_residents/schools/index.php"],
+      ["Buena Park School District enrollment and school locator", "https://www.bpsd.us/resources/enrollment-registration"],
+      ["Fullerton Joint Union school of residence", "https://www.fjuhsd.org/school-of-residence-information"],
+      ["Anaheim Union High School District find my school", "https://findmyschool.auhsd.us/"],
+    ],
+    hoa: "HOA status varies by tract. Confirm dues and rules for the parcel.",
+    mello: "No neighborhood Mello-Roos range is published here. Check the parcel tax bill.",
+    flood: "Flood zone is a parcel fact. Check the address on the FEMA flood map.",
+    fire: "Fire-hazard zone is a parcel fact. Check the CAL FIRE map for the address.",
+    insurance: "Insurance cost depends on the parcel and the policy. This page does not publish a premium.",
+    adu: "Confirm current Buena Park ADU standards with the city before designing a unit. This page does not restate a size cap that was not rechecked on the city site for this update.",
+    sb9: "Lot-split eligibility depends on the parcel and current city and state rules.",
+    str: "Buena Park Municipal Code section 19.348.080, adopted by Ordinance 1675, defines a short-term rental as renting any portion of a structure or residential dwelling unit for not less than 12 hours and for a maximum of 29 consecutive days. A short-term rental may not operate without a city permit. The ordinance permits short-term rentals in a single-family residential dwelling unit only, and the host must reside on the property. A short-term rental may not operate on a property where an accessory dwelling unit exists. Only one short-term rental permit per individual may be in effect at a time, and a permit property line may not be within 300 feet of another short-term rental. The host needs a business license, and the city’s short-term rental FAQ says hosts must remit 12% transient occupancy tax. Maximum occupancy is 2 adults per bedroom plus 2 additional adults. A permit expires three years after issuance. Confirm the current rules and any HOA rules with the city before renting.",
+    rulesLinks: [
+      ["Buena Park short-term rentals", "https://www.buenapark.com/city_departments/community_development/planning_division/short_term_rental.php"],
+      ["Buena Park Ordinance 1675", "https://cms7files1.revize.com/buenaparkca/Document_center/City%20Departments/Community%20development/Planning%20Division/OrdinanceNo1675.pdf"],
+      ["Buena Park short-term rental FAQ", "https://cms7files1.revize.com/buenaparkca/Document_center/City%20Departments/Community%20development/Planning%20Division/STRFAQ102320.pdf"],
+    ],
+    commute: "This page does not publish one drive time. Open directions for the address.",
+    pipeline: "No neighborhood-wide development count is published here. Check the Buena Park planning docket.",
+    priceNote: "Buena Park figures are the labeled medians already published on each page. Not live MLS data.",
+    lat: 33.8675,
+    lon: -117.9981,
+  },
 };
 
 const NOTES = {
@@ -927,6 +959,7 @@ export function allPages() {
     ...marketPages("sealbeach", SEAL_BEACH_AREAS, "sealbeach-path", CITIES.sealbeach),
     ...marketPages("losalamitos", LOS_ALAMITOS_AREAS, "losalamitos-path", CITIES.losalamitos),
     ...marketPages("cypress", CYPRESS_AREAS, "cypress-path", CITIES.cypress),
+    ...marketPages("buenapark", BUENA_PARK_AREAS, "buenapark-path", CITIES.buenapark),
   ];
 }
 
@@ -959,6 +992,7 @@ export function cityMedian(cityKey) {
     sealbeach: SEAL_BEACH_CITY,
     losalamitos: LOS_ALAMITOS_CITY,
     cypress: CYPRESS_CITY,
+    buenapark: BUENA_PARK_CITY,
   };
   return map[cityKey] || null;
 }

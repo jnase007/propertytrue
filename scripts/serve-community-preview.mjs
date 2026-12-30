@@ -175,6 +175,12 @@ function mapPath(pathname) {
     const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
     return `/sites/cypress-path${clean}`;
   }
+  if (pathname === "/buenapark" || pathname.startsWith("/buenapark/")) {
+    const inner = pathname === "/buenapark" || pathname === "/buenapark/" ? "/" : pathname.slice("/buenapark".length);
+    if (inner === "/") return "/sites/buenapark-path/index.html";
+    const clean = inner.endsWith("/") ? `${inner}index.html` : inner.includes(".") ? inner : `${inner}/index.html`;
+    return `/sites/buenapark-path${clean}`;
+  }
   if (pathname === "/missionviejo" || pathname.startsWith("/missionviejo/")) {
     const inner = pathname === "/missionviejo" || pathname === "/missionviejo/" ? "/" : pathname.slice("/missionviejo".length);
     if (inner === "/") return "/sites/missionviejo-path/index.html";
