@@ -399,8 +399,9 @@
   const submitBtn = document.getElementById("submitBtn");
   const successPanel = document.getElementById("formSuccessPanel");
 
-  form.addEventListener("submit", async (e) => {
+    form.addEventListener("submit", async (e) => {
     e.preventDefault();
+    if (window.propertyTrueLead && window.propertyTrueLead.honeypotFilled(form)) return;
     if (success) success.classList.add("hidden");
     if (errorEl) errorEl.classList.add("hidden");
     if (successPanel) successPanel.classList.add("hidden");
@@ -418,6 +419,10 @@
       const data = await res.json();
       const accepted = data && (data.success === true || data.success === "true");
       if (!accepted) throw new Error((data && data.message) || "not accepted");
+      if (window.propertyTrueLead) {
+        window.propertyTrueLead.redirect(form);
+        return;
+      }
       if (successPanel) {
         successPanel.classList.remove("hidden");
         form.classList.add("hidden");

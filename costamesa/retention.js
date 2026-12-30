@@ -32,18 +32,68 @@
 
   const lookup = document.querySelector("[data-lookup]");
   if (lookup) {
-    lookup.addEventListener("submit", (event) => {
+    lookup.addEventListener("submit", async (event) => {
       event.preventDefault();
       const address = String(new FormData(lookup).get("address") || "").trim();
       const out = lookup.querySelector("[data-lookup-out]");
+      const button = lookup.querySelector("button[type='submit']");
       if (!address) {
         out.textContent = "Enter a street address. School assignment and drive time are address facts.";
         return;
       }
-      const school = lookup.getAttribute("data-school-url");
-      const dest = lookup.getAttribute("data-commute") || "John Wayne Airport";
-      out.innerHTML = `Confirm schools for this address with the <a href="${school}">district locator</a>. Open <a href="https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(address)}&destination=${encodeURIComponent(dest)}">directions to ${dest}</a>. This page does not calculate a drive time.`;
+      const school = lookup.getAttribute("data-school-url") || "";
+      const dest = lookup.getAttribute("data-commute") || "John Wayne Airport, Santa Ana, CA";
+      const maps = `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(address)}&destination=${encodeURIComponent(dest)}`;
+      out.innerHTML = `<p class="cm-lookup-status">Looking up schools and drive time…</p>`;
+      if (button) button.disabled = true;
       track("lookup_submit", { kind: "school_commute" });
+      try {
+        const res = await fetch("/api/costamesa-lookup", {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify({ address, anchors: [dest] }),
+        });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.error || "The lookup could not be completed.");
+        const districts = data.districts || {};
+        const districtBits = []
+          .concat(districts.unified || [], districts.elementary || [], districts.secondary || [])
+          .filter((name, index, all) => name && all.indexOf(name) === index);
+        const schoolList = (level, label) => {
+          const rows = (data.schools && data.schools[level]) || [];
+          if (!rows.length) return `<p>No nearby ${label.toLowerCase()} schools were returned.</p>`;
+          return `<h3>${label}</h3><ul>${rows
+            .map((row) => `<li><strong>${row.name}</strong> · ${row.miles} miles straight-line${row.city ? " · " + row.city : ""}</li>`)
+            .join("")}</ul>`;
+        };
+        const commutes = (data.commutes || [])
+          .map((row) => `<li><strong>${row.name}</strong> · ${row.minutes} minutes · ${row.miles} miles driving</li>`)
+          .join("");
+        out.innerHTML = `<div class="cm-lookup-result">
+          <p><strong>Matched address:</strong> ${data.matchedAddress}</p>
+          <p><strong>School district:</strong> ${districtBits.join("; ") || "Not listed for this address"}</p>
+          ${schoolList("elementary", "Elementary")}
+          ${schoolList("middle", "Middle")}
+          ${schoolList("high", "High")}
+          <h3>Drive time</h3>
+          ${commutes ? `<ul>${commutes}</ul>` : `<p>${data.commuteNote || "Drive time is unavailable right now."}</p>`}
+          ${data.commuteNote && commutes ? `<p class="cm-fine">${data.commuteNote}</p>` : ""}
+          <p class="cm-fine">${data.note || ""}</p>
+          <p class="cm-lookup-links">
+            ${school ? `<a class="cm-btn cm-btn-quiet" href="${school}">District locator</a>` : ""}
+            <a class="cm-btn cm-btn-quiet" href="${maps}">Google Maps directions</a>
+          </p>
+        </div>`;
+        out.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      } catch (err) {
+        out.innerHTML = `<p class="cm-lookup-error">${err.message || "The lookup could not be completed."}</p>
+          <p class="cm-lookup-links">
+            ${school ? `<a class="cm-btn cm-btn-quiet" href="${school}">District locator</a>` : ""}
+            <a class="cm-btn cm-btn-quiet" href="${maps}">Google Maps directions</a>
+          </p>`;
+      } finally {
+        if (button) button.disabled = false;
+      }
     });
   }
 

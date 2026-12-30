@@ -3,6 +3,9 @@
   "crons": [
     { "path": "/api/costamesa-equity-cron", "schedule": "0 15 1 * *" }
   ],
+  "rewrites": [
+    { "source": "/thank-you", "destination": "/thank-you.html" }
+  ],
   "redirects": [
     { "source": "/deals", "destination": "/", "permanent": true },
     { "source": "/deals/", "destination": "/", "permanent": true },
@@ -25,6 +28,14 @@
         { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
         { "key": "Vary", "value": "Accept" }
       ]
+    },
+    {
+      "source": "/thank-you",
+      "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }]
+    },
+    {
+      "source": "/thank-you.html",
+      "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }]
     },
     {
       "source": "/admin",
