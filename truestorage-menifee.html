@@ -31,7 +31,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png?v=logo-vector-1" />
   <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png?v=logo-vector-1" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=logo-vector-1" />
-  <link rel="stylesheet" href="/styles.css?v=nav-room-1" />
+  <link rel="stylesheet" href="/styles.css?v=socal-3" />
 
 <style>
   /* TrueStorage deal page — 10x single-page UX */
@@ -72,13 +72,13 @@
     letter-spacing: 0.04em;
     text-transform: uppercase;
   }
-  .hero-chip span { width: 6px; height: 6px; border-radius: 50%; background: var(--gold); display: inline-block; }
+  .hero-chip span { display: none; }
 
   .deal-tabs {
     position: sticky;
     top: calc(var(--header-h) + 42px);
     z-index: 12020;
-    background: rgba(247,249,252,0.98);
+    background: rgba(250,248,245,0.98);
     backdrop-filter: blur(16px);
     -webkit-backdrop-filter: blur(16px);
     border-bottom: 1px solid var(--line);
@@ -437,18 +437,18 @@
 </header>
 
   <main>
-    <section class="page-hero">
+    <section class="page-hero page-hero-photo page-hero-truestorage">
       <div class="bg-type bg-type-night" aria-hidden="true"></div>
       <div class="container reveal">
         <div class="kicker">Property Mark · TrueStorage</div>
         <h1>TrueStorage Menifee</h1>
         <p>Principal co-invest self-storage chapter — land + approximately 10,000 sq ft ground-up in the Menifee / Inland Empire corridor. Planning stage. Everything for the conversation lives on this one page.</p>
         <div class="hero-chips" aria-label="Page contents">
-          <span class="hero-chip"><span></span> Overview</span>
-          <span class="hero-chip"><span></span> Market</span>
-          <span class="hero-chip"><span></span> Pitch</span>
-          <span class="hero-chip"><span></span> Returns + charts</span>
-          <span class="hero-chip"><span></span> Timeline</span>
+          <span class="hero-chip">Overview</span>
+          <span class="hero-chip">Market</span>
+          <span class="hero-chip">Pitch</span>
+          <span class="hero-chip">Returns + charts</span>
+          <span class="hero-chip">Timeline</span>
         </div>
         <div class="hero-actions" style="margin-top:1.25rem;">
           <a class="btn btn-gold" href="#overview">See the overview</a>
