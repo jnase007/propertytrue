@@ -1,3 +1,4 @@
+const { matchMarket } = require("../lib/market-match");
 const {
   estimateHome,
   notifyJustin,
@@ -24,6 +25,14 @@ module.exports = async function handler(req, res) {
       res.end(JSON.stringify({ error: "Home details, purchase price, purchase year, name, and email are required." }));
       return;
     }
+    const matched = matchMarket({
+      address: input.address,
+      city: input.city || input.city_manual,
+      zip: input.zip || input.zip_manual,
+      neighborhoodName: input.neighborhood_name,
+      neighborhood: input.neighborhood,
+    });
+    if (matched.id) input.neighborhood = matched.id;
     const estimate = await estimateHome(input);
     const token = newToken();
     const month = new Date().toISOString().slice(0, 7);
@@ -50,13 +59,17 @@ module.exports = async function handler(req, res) {
     store.signups = (store.signups || []).filter((row) => row.email !== signup.email || row.address !== signup.address);
     store.signups.push(signup);
     await saveSignups(store);
-    await notifyJustin("PropertyTrue Costa Mesa — monthly equity report signup", {
+    await notifyJustin(`PropertyTrue ${matched.name || "Orange County"} — monthly equity report signup`, {
       form_type: "equity_report",
       name: signup.name,
       email: signup.email,
       phone: signup.phone,
       address: signup.address,
       neighborhood: signup.neighborhood,
+      city: matched.city,
+      zip: matched.zip,
+      market: matched.name,
+      market_path: matched.path,
       purchase_price: signup.purchasePrice,
       purchase_year: signup.purchaseYear,
       estimate_low: estimate.low,

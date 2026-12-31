@@ -1,4 +1,5 @@
 const { notifyJustin, readBody } = require("../lib/costamesa-tools");
+const { matchMarket } = require("../lib/market-match");
 
 module.exports = async function handler(req, res) {
   if (req.method !== "POST") {
@@ -8,18 +9,31 @@ module.exports = async function handler(req, res) {
   }
   try {
     const input = await readBody(req);
-    if (!input.name || !input.email || !input.phone) {
+    if (!input.name || !input.email || !input.phone || !input.address) {
       res.statusCode = 400;
       res.setHeader("Content-Type", "application/json");
-      res.end(JSON.stringify({ error: "Name, email, and phone are required." }));
+      res.end(JSON.stringify({ error: "Address, name, email, and phone are required." }));
       return;
     }
-    await notifyJustin("PropertyTrue Costa Mesa — off-market buyer request", {
+    const matched = matchMarket({
+      address: input.address,
+      city: input.city || input.city_manual,
+      zip: input.zip || input.zip_manual,
+      neighborhoodName: input.neighborhood_name,
+      neighborhood: input.neighborhood,
+    });
+    await notifyJustin(`PropertyTrue ${matched.name || "Orange County"} — off-market buyer request`, {
       form_type: "off_market",
       name: input.name,
       email: input.email,
       phone: input.phone,
-      neighborhoods: input.neighborhoods,
+      address: input.address,
+      city: matched.city,
+      zip: matched.zip,
+      neighborhood: matched.neighborhoodName || matched.name,
+      market: matched.name,
+      market_path: matched.path,
+      neighborhoods: matched.id ? [matched.id] : input.neighborhoods,
       price_range: input.priceRange || input.budget,
       beds: input.beds,
       baths: input.baths,
