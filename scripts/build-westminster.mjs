@@ -106,6 +106,7 @@ function chrome({ title, description, canonical, active, main, schema, base = "/
 </script>
 <script src="/analytics.js?v=ga4-1" defer></script>
   <link rel="stylesheet" href="/footer.css?v=ft-4" />
+  <link rel="stylesheet" href="/costamesa/address-autocomplete.css?v=addr-2" />
 </head>
 <body data-site="westminster">
   <a class="cm-skip" href="#main">Skip to content</a>
@@ -231,7 +232,8 @@ function chrome({ title, description, canonical, active, main, schema, base = "/
     <a class="cm-cta-primary" href="${base}/tools/home-value">Home value</a>
     <a class="cm-cta-secondary" href="${base}#alerts">Listing alerts</a>
   </div>
-  <script src="/costamesa/costamesa.js?v=cm-30"></script>
+  <script src="/costamesa/address-autocomplete.js?v=addr-2" defer></script>
+  <script src="/costamesa/costamesa.js?v=lead-3"></script>
 </body>
 </html>
 `;
@@ -301,7 +303,18 @@ function alertForm() {
     <div class="cm-form-grid two">
       <div><label>Name *</label><input required name="name" autocomplete="name" /></div>
       <div><label>Email *</label><input required type="email" name="email" autocomplete="email" /></div>
-      <div><label>Area</label><input name="neighborhood" value="Westminster" /></div>
+      <div style="grid-column:1/-1"><label>Home address *</label><input required name="address" autocomplete="street-address" placeholder="Start typing the street address" /></div>
+        <input type="hidden" name="neighborhood" value="" />
+        <input type="hidden" name="city" value="" />
+        <input type="hidden" name="zip" value="" />
+        <input type="hidden" name="market" value="" />
+        <input type="hidden" name="market_path" value="" />
+        <input type="hidden" name="neighborhood_name" value="" />
+        <div class="cm-address-fallback" data-address-fallback hidden>
+          <div><label>City *</label><input name="city_manual" autocomplete="address-level2" /></div>
+          <div><label>ZIP *</label><input name="zip_manual" inputmode="numeric" autocomplete="postal-code" /></div>
+        </div>
+        <p class="cm-address-match" data-address-match hidden></p>
       <div><label>Price range</label><select name="price_range"><option>Under $700,000</option><option>$700,000–$1,000,000</option><option>$1,000,000–$1,300,000</option><option>$1,300,000–$1,600,000</option><option>$1,600,000+</option></select></div>
       <div><label>Beds</label><select name="beds"><option>Any</option><option>2+</option><option>3+</option><option>4+</option></select></div>
     </div>
@@ -330,8 +343,13 @@ function homeValueForm(selected = "westminster") {
     <p class="cm-fine">Enter the home first. Contact details unlock the automated range. Automated estimate, not an appraisal or broker price opinion. A local expert can give a full market analysis.</p>
     <div data-step="1">
       <div class="cm-form-grid two">
-        <div style="grid-column:1/-1"><label>Street address *</label><input required name="address" autocomplete="street-address" /></div>
-        <div><label>Area *</label><select required name="neighborhood">${areaOptions(selected)}</select></div>
+        <div style="grid-column:1/-1"><label>Home address *</label><input required name="address" autocomplete="street-address" /></div>
+        <input type="hidden" name="neighborhood" value="${selected}" />
+        <div class="cm-address-fallback" data-address-fallback hidden>
+          <div><label>City *</label><input name="city_manual" autocomplete="address-level2" /></div>
+          <div><label>ZIP *</label><input name="zip_manual" inputmode="numeric" autocomplete="postal-code" /></div>
+        </div>
+        <p class="cm-address-match" data-address-match hidden></p>
         <div><label>Condition *</label><select required name="condition"><option value="needs-work">Needs work</option><option value="average" selected>Average</option><option value="updated">Updated</option><option value="renovated">Renovated</option></select></div>
         <div><label>Beds *</label><input required name="beds" type="number" min="0" step="1" /></div>
         <div><label>Baths *</label><input required name="baths" type="number" min="0" step="0.5" /></div>
@@ -361,8 +379,8 @@ function equityForm(selected = "westminster") {
     <h3>Free monthly home equity report</h3>
     <p class="cm-fine">Save the home details and purchase price. The report compares a labeled automated estimate with the purchase price. It is not an appraisal.</p>
     <div class="cm-form-grid two">
-      <div style="grid-column:1/-1"><label>Street address *</label><input required name="address" autocomplete="street-address" /></div>
-      <div><label>Area *</label><select required name="neighborhood">${areaOptions(selected)}</select></div>
+      <div style="grid-column:1/-1"><label>Home address *</label><input required name="address" autocomplete="street-address" /></div>
+      
       <div><label>Square feet *</label><input required name="sqft" type="number" min="400" /></div>
       <div><label>Beds</label><input name="beds" type="number" min="0" /></div>
       <div><label>Baths</label><input name="baths" type="number" min="0" step="0.5" /></div>
@@ -391,7 +409,18 @@ function offMarketForm() {
       <div><label>Beds</label><input name="beds" type="number" min="0" /></div>
       <div><label>Timeline</label><select name="timeline"><option>0–3 months</option><option>3–6 months</option><option>6–12 months</option><option>Just looking</option></select></div>
     </div>
-    ${WESTMINSTER_AREAS.length ? `<fieldset class="cm-checks"><legend>Areas</legend>${WESTMINSTER_AREAS.map((area) => `<label><input type="checkbox" name="neighborhoods" value="${area.slug}" /> ${esc(area.name)}</label>`).join("")}</fieldset>` : `<p class="cm-fine">This request covers Westminster. No neighborhood guide is open.</p>`}
+    ${WESTMINSTER_AREAS.length ? `<div style="grid-column:1/-1"><label>Home address *</label><input required name="address" autocomplete="street-address" placeholder="Start typing the street address" /></div>
+        <input type="hidden" name="neighborhood" value="" />
+        <input type="hidden" name="city" value="" />
+        <input type="hidden" name="zip" value="" />
+        <input type="hidden" name="market" value="" />
+        <input type="hidden" name="market_path" value="" />
+        <input type="hidden" name="neighborhood_name" value="" />
+        <div class="cm-address-fallback" data-address-fallback hidden>
+          <div><label>City *</label><input name="city_manual" autocomplete="address-level2" /></div>
+          <div><label>ZIP *</label><input name="zip_manual" inputmode="numeric" autocomplete="postal-code" /></div>
+        </div>
+        <p class="cm-address-match" data-address-match hidden></p>` : `<p class="cm-fine">This request covers Westminster. No neighborhood guide is open.</p>`}
     <div><label>Notes</label><textarea name="notes" rows="4"></textarea></div>
     ${consent()}
     <button class="cm-btn" type="submit">Send request</button>

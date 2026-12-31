@@ -32,6 +32,7 @@
   <script type="application/ld+json" id="propertytrue-market-dataset">{"@context":"https://schema.org","@type":"Dataset","@id":"https://propertytrue.com/westminster#monthly-market-report","name":"Westminster monthly housing market report","description":"Westminster housing-market figures for November 2026, compiled from Zillow Research with FHFA and Census context where those series are published.","url":"https://propertytrue.com/westminster","temporalCoverage":"2026-11","dateModified":"2026-12-31","creator":{"@type":"Organization","@id":"https://propertytrue.com/#organization","name":"PropertyTrue","url":"https://propertytrue.com/"},"isBasedOn":["https://www.zillow.com/research/data/","https://www.fhfa.gov/data/hpi","https://www.census.gov/programs-surveys/acs"],"citation":[{"@type":"CreativeWork","name":"Zillow Research","url":"https://www.zillow.com/research/data/"},{"@type":"CreativeWork","name":"FHFA House Price Index","url":"https://www.fhfa.gov/data/hpi"},{"@type":"CreativeWork","name":"U.S. Census Bureau ACS","url":"https://www.census.gov/programs-surveys/acs"}],"variableMeasured":["Typical home value (ZHVI)","Median list price","Median sale price","For-sale inventory","New listings","Newly pending listings","Share of listings with a price cut","Typical monthly rent (ZORI)","Single-family typical home value (ZHVI)","Condo typical home value (ZHVI)"]}</script>
   <script type="application/ld+json" id="propertytrue-market-faq">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://propertytrue.com/westminster#market-faq","mainEntity":[{"@type":"Question","name":"What are Westminster home values right now?","acceptedAnswer":{"@type":"Answer","text":"Zillow's typical home value in Westminster was $1,092,310 as of November 30, 2026, up 5.0% from a year earlier."}},{"@type":"Question","name":"What is the median home sale price in Westminster?","acceptedAnswer":{"@type":"Answer","text":"Zillow's median sale price in Westminster was $1,110,000 in October 2026."}},{"@type":"Question","name":"What is the median list price in Westminster?","acceptedAnswer":{"@type":"Answer","text":"The median list price in Westminster was $1,176,315 in November 2026, according to Zillow."}},{"@type":"Question","name":"How much is rent in Westminster?","acceptedAnswer":{"@type":"Answer","text":"Zillow's typical rent in Westminster was $2,569 per month as of November 30, 2026."}}]}</script>
   <script type="application/ld+json" id="propertytrue-community-score">{"@context":"https://schema.org","@type":"Dataset","@id":"https://propertytrue.com/westminster#community-score","name":"Westminster Community Score and 12-month value outlook","description":"Community Score 60/100, Balanced. 12-month value outlook +1.8% to +2.0%. Source: Zillow Home Value Forecast, ZIP codes 92655, 92683, November 2026. The range is the lowest and highest published ZIP forecast. The outlook is not a guarantee.","url":"https://propertytrue.com/westminster","creator":{"@type":"Organization","name":"PropertyTrue","url":"https://propertytrue.com/"},"variableMeasured":[{"@type":"PropertyValue","name":"Community Score","value":60,"minValue":0,"maxValue":100,"unitText":"score out of 100"},{"@type":"PropertyValue","name":"12-month value outlook","minValue":1.8,"maxValue":2,"unitText":"percent"}]}</script>
+  <link rel="stylesheet" href="/costamesa/address-autocomplete.css?v=addr-2" />
 </head>
 <body class="cm-has-sticky" data-site="westminster">
   <a class="cm-skip" href="#main">Skip to content</a>
@@ -120,7 +121,18 @@
     <div class="cm-form-grid two">
       <div><label>Name *</label><input required name="name" autocomplete="name" /></div>
       <div><label>Email *</label><input required type="email" name="email" autocomplete="email" /></div>
-      <div><label>Area</label><input name="neighborhood" value="Westminster" /></div>
+      <div style="grid-column:1/-1"><label>Home address *</label><input required name="address" autocomplete="street-address" placeholder="Start typing the street address" /></div>
+        <input type="hidden" name="neighborhood" value="" />
+        <input type="hidden" name="city" value="" />
+        <input type="hidden" name="zip" value="" />
+        <input type="hidden" name="market" value="" />
+        <input type="hidden" name="market_path" value="" />
+        <input type="hidden" name="neighborhood_name" value="" />
+        <div class="cm-address-fallback" data-address-fallback hidden>
+          <div><label>City *</label><input name="city_manual" autocomplete="address-level2" /></div>
+          <div><label>ZIP *</label><input name="zip_manual" inputmode="numeric" autocomplete="postal-code" /></div>
+        </div>
+        <p class="cm-address-match" data-address-match hidden></p>
       <div><label>Price range</label><select name="price_range"><option>Under $700,000</option><option>$700,000–$1,000,000</option><option>$1,000,000–$1,300,000</option><option>$1,300,000–$1,600,000</option><option>$1,600,000+</option></select></div>
       <div><label>Beds</label><select name="beds"><option>Any</option><option>2+</option><option>3+</option><option>4+</option></select></div>
     </div>
@@ -139,8 +151,18 @@
     <p class="cm-fine">Enter the home first. Contact details unlock the automated range. Automated estimate, not an appraisal or broker price opinion. A local expert can give a full market analysis.</p>
     <div data-step="1">
       <div class="cm-form-grid two">
-        <div style="grid-column:1/-1"><label>Street address *</label><input required name="address" autocomplete="street-address" /></div>
-        <div><label>Area *</label><select required name="neighborhood"><option value="westminster" selected>Westminster, area not sure</option></select></div>
+        <div style="grid-column:1/-1"><label>Home address *</label><input required name="address" autocomplete="street-address" placeholder="Start typing the street address" /></div>
+        <input type="hidden" name="neighborhood" value="westminster" />
+        <input type="hidden" name="city" value="" />
+        <input type="hidden" name="zip" value="" />
+        <input type="hidden" name="market" value="" />
+        <input type="hidden" name="market_path" value="" />
+        <input type="hidden" name="neighborhood_name" value="" />
+        <div class="cm-address-fallback" data-address-fallback hidden>
+          <div><label>City *</label><input name="city_manual" autocomplete="address-level2" /></div>
+          <div><label>ZIP *</label><input name="zip_manual" inputmode="numeric" autocomplete="postal-code" /></div>
+        </div>
+        <p class="cm-address-match" data-address-match hidden></p>
         <div><label>Condition *</label><select required name="condition"><option value="needs-work">Needs work</option><option value="average" selected>Average</option><option value="updated">Updated</option><option value="renovated">Renovated</option></select></div>
         <div><label>Beds *</label><input required name="beds" type="number" min="0" step="1" /></div>
         <div><label>Baths *</label><input required name="baths" type="number" min="0" step="0.5" /></div>
@@ -214,7 +236,18 @@
     <p class="cm-take">Enter a street address to see the matched location, school district, nearest public schools by distance, and drive time.</p>
     <form class="cm-lookup" data-lookup data-school-url="https://www.westminster-ca.gov/our-city/about-westminster/schools" data-commute="John Wayne Airport, Santa Ana, CA">
       <label for="lookup-address">Street address</label>
-      <input id="lookup-address" name="address" autocomplete="street-address" />
+      <input id="lookup-address" name="address" autocomplete="street-address" placeholder="Start typing the street address" />
+        <input type="hidden" name="neighborhood" value="" />
+        <input type="hidden" name="city" value="" />
+        <input type="hidden" name="zip" value="" />
+        <input type="hidden" name="market" value="" />
+        <input type="hidden" name="market_path" value="" />
+        <input type="hidden" name="neighborhood_name" value="" />
+        <div class="cm-address-fallback" data-address-fallback hidden>
+          <div><label>City *</label><input name="city_manual" autocomplete="address-level2" /></div>
+          <div><label>ZIP *</label><input name="zip_manual" inputmode="numeric" autocomplete="postal-code" /></div>
+        </div>
+        <p class="cm-address-match" data-address-match hidden></p>
       <button class="cm-btn" type="submit" style="margin-top:0.8rem">Look up</button>
       <p data-lookup-out class="cm-fine" style="margin-top:0.7rem"></p>
     </form>
@@ -335,7 +368,8 @@
     <a class="cm-cta-primary" href="/westminster/tools/home-value">Home value</a>
     <a class="cm-cta-secondary" href="/westminster#alerts">Listing alerts</a>
   </div>
-  <script src="/costamesa/costamesa.js?v=lead-2"></script>
+  <script src="/costamesa/address-autocomplete.js?v=addr-2" defer></script>
+  <script src="/costamesa/costamesa.js?v=lead-3"></script>
   <script src="/costamesa/retention.js?v=lead-1"></script>
 <aside class="cm-exit" data-exit hidden><p>Want the Westminster notes by email? The guide stays open.</p><p><a href="#report">Get the neighborhood report</a> · <button type="button" data-exit-close>Close</button></p></aside>
   <script src="/costamesa/market-report.js?v=mr-8" defer></script>

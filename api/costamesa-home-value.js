@@ -1,4 +1,5 @@
 const { estimateHome, notifyJustin, readBody } = require("../lib/costamesa-tools");
+const { matchMarket } = require("../lib/market-match");
 
 module.exports = async function handler(req, res) {
   if (req.method !== "POST") {
@@ -14,14 +15,28 @@ module.exports = async function handler(req, res) {
       res.end(JSON.stringify({ error: "Address and contact details are required to unlock the estimate." }));
       return;
     }
+    const matched = matchMarket({
+      address: input.address,
+      city: input.city || input.city_manual,
+      zip: input.zip || input.zip_manual,
+      neighborhoodName: input.neighborhood_name,
+      neighborhood: input.neighborhood,
+    });
+    if (matched.id) input.neighborhood = matched.id;
     const estimate = await estimateHome(input);
-    await notifyJustin("PropertyTrue Costa Mesa — instant home value", {
+    const marketLabel = matched.name || matched.city || "Orange County";
+    await notifyJustin(`PropertyTrue ${marketLabel} — instant home value`, {
       form_type: "instant_home_value",
       name: input.name,
       email: input.email,
       phone: input.phone,
       address: input.address,
+      city: matched.city || input.city || input.city_manual,
+      zip: matched.zip || input.zip || input.zip_manual,
       neighborhood: input.neighborhood,
+      neighborhood_name: matched.neighborhoodName,
+      market: matched.name,
+      market_path: matched.path,
       beds: input.beds,
       baths: input.baths,
       sqft: input.sqft,
@@ -34,7 +49,7 @@ module.exports = async function handler(req, res) {
     });
     res.statusCode = 200;
     res.setHeader("Content-Type", "application/json");
-    res.end(JSON.stringify({ ...estimate, notified: true }));
+    res.end(JSON.stringify({ ...estimate, notified: true, market: matched.name, market_path: matched.path, city: matched.city, zip: matched.zip }));
   } catch (err) {
     res.statusCode = 500;
     res.setHeader("Content-Type", "application/json");

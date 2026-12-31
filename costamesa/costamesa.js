@@ -236,6 +236,9 @@
       event.preventDefault();
       if (errorEl) errorEl.classList.add("hidden");
       if (success) success.classList.add("hidden");
+      if (window.propertyTrueAddress && form.querySelector('[name="address"]')) {
+        await window.propertyTrueAddress.prepare(form);
+      }
       const data = new FormData(form);
       const payload = Object.fromEntries(data.entries());
       payload.renovations = data.getAll("renovations");
@@ -311,6 +314,9 @@
         submitBtn.textContent = "Sending…";
       }
       try {
+        if (window.propertyTrueAddress && form.querySelector('[name="address"]')) {
+          await window.propertyTrueAddress.prepare(form);
+        }
         const payload = Object.fromEntries(new FormData(form).entries());
         const res = await fetch(form.action || "/api/lead", {
           method: "POST",

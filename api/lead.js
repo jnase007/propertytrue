@@ -1,4 +1,5 @@
 const { notifyJustin } = require("../lib/costamesa-tools");
+const { matchMarket } = require("../lib/market-match");
 
 function send(res, status, body) {
   res.statusCode = status;
@@ -45,8 +46,28 @@ module.exports = async function handler(req, res) {
       return;
     }
     const formType = String(input.form_type || input.form || "request").trim() || "request";
-    const subject = String(input._subject || `PropertyTrue — ${formType}`).trim();
-    await notifyJustin(subject, { ...input, form_type: formType, name, email });
+    const matched = input.address || input.city || input.city_manual || input.zip || input.zip_manual
+      ? matchMarket({
+          address: input.address,
+          city: input.city || input.city_manual,
+          zip: input.zip || input.zip_manual,
+          neighborhoodName: input.neighborhood_name,
+          neighborhood: input.neighborhood,
+        })
+      : null;
+    const subjectBase = String(input._subject || `PropertyTrue — ${formType}`).trim();
+    const subject = matched && matched.name ? `${subjectBase} — ${matched.name}` : subjectBase;
+    await notifyJustin(subject, {
+      ...input,
+      form_type: formType,
+      name,
+      email,
+      city: (matched && matched.city) || input.city || input.city_manual,
+      zip: (matched && matched.zip) || input.zip || input.zip_manual,
+      neighborhood: (matched && (matched.neighborhoodName || matched.name)) || input.neighborhood,
+      market: matched && matched.name,
+      market_path: matched && matched.path,
+    });
     send(res, 200, { ok: true, success: true });
   } catch (err) {
     send(res, 500, { error: "The request could not be saved. Email justin@brandastic.com." });
