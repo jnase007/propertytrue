@@ -61,23 +61,24 @@ function upsertHead(html, id, json) {
 
 function upsertCss(html) {
   if (html.includes("market-report.css")) {
-    return html.replace(/market-report\.css\?v=[^"]+/, "market-report.css?v=mr-6");
+    html = html.replace(/market-report\.css\?v=[^"]+/, "market-report.css?v=mr-8");
+    return html.replace(/retention\.css\?v=[^"]+/, "retention.css?v=lead-3");
   }
   if (html.includes("costamesa.css")) {
     return html.replace(
       /(<link rel="stylesheet" href="\/costamesa\/costamesa\.css[^"]*" \/>)/,
-      `$1\n  <link rel="stylesheet" href="/costamesa/market-report.css?v=mr-6" />`,
+      `$1\n  <link rel="stylesheet" href="/costamesa/market-report.css?v=mr-8" />`,
     );
   }
-  return html.replace("</head>", `  <link rel="stylesheet" href="/costamesa/market-report.css?v=mr-6" />\n</head>`);
+  return html.replace("</head>", `  <link rel="stylesheet" href="/costamesa/market-report.css?v=mr-8" />\n</head>`);
 }
 
 function upsertJs(html) {
   if (html.includes("market-report.js")) {
-    return html.replace(/market-report\.js\?v=[^"]+/, "market-report.js?v=mr-6");
+    return html.replace(/market-report\.js\?v=[^"]+/, "market-report.js?v=mr-8");
   }
   if (html.includes("</body>")) {
-    return html.replace("</body>", `  <script src="/costamesa/market-report.js?v=mr-6" defer></script>\n</body>`);
+    return html.replace("</body>", `  <script src="/costamesa/market-report.js?v=mr-8" defer></script>\n</body>`);
   }
   return html;
 }
