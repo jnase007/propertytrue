@@ -270,6 +270,21 @@ export default function middleware(request: Request) {
   }
 
   if (isMainSiteHost(host)) {
+    if (pathname === "/admin/plans" || pathname.startsWith("/admin/plans/")) {
+      const dest = new URL("/api/admin-plans", request.url);
+      if (pathname.startsWith("/admin/plans/files/")) {
+        dest.searchParams.set("file", pathname.slice("/admin/plans/files/".length));
+      }
+      url.searchParams.forEach((value, key) => {
+        if (key !== "file") dest.searchParams.set(key, value);
+      });
+      return rewrite(dest, {
+        headers: {
+          "Cache-Control": "no-store",
+          "X-Robots-Tag": "noindex, nofollow",
+        },
+      });
+    }
     if (pathname === "/markets" || pathname === "/markets/") {
       return rewrite(new URL("/markets.html", request.url), {
         headers: { Vary: mergeVary("Accept-Encoding, Host") },

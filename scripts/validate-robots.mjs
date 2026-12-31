@@ -69,7 +69,7 @@ const star = starGroups[0];
 if (star) {
   const allowsRoot = star.rules.some((rule) => rule.field === "allow" && rule.value === "/");
   const disallows = star.rules.filter((rule) => rule.field === "disallow").map((rule) => rule.value);
-  for (const path of ["/admin", "/admin/", "/thank-you", "/thank-you.html"]) {
+  for (const path of ["/admin", "/admin/", "/admin/plans", "/api/admin-plans", "/thank-you", "/thank-you.html"]) {
     if (!disallows.includes(path)) errors.push(`User-agent * is missing Disallow: ${path}`);
   }
   if (!allowsRoot) errors.push("User-agent * is missing Allow: /");

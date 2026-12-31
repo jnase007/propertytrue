@@ -1,0 +1,141 @@
+.plans-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1.2rem 0 1.6rem;
+}
+
+.plans-jump a {
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 0.86rem;
+  font-weight: 600;
+  padding: 0.45rem 0.7rem;
+}
+
+.plans-stack,
+.plans-note {
+  display: grid;
+  gap: 0.9rem;
+  min-width: 0;
+}
+
+.admin-wrap,
+#research {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.plans-card-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.8rem;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.plans-card h3,
+.plans-note h2,
+#pitches h2,
+#documents h2,
+#research h2,
+#licensing h2,
+#lead-sheet h2 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 500;
+}
+
+.plans-draft {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  padding: 0.9rem;
+  font: inherit;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  margin: 0.8rem 0;
+}
+
+.plans-note {
+  margin-top: 1.4rem;
+  padding-top: 0.4rem;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.plans-md {
+  line-height: 1.6;
+  color: var(--ink);
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.plans-md h1,
+.plans-md h2,
+.plans-md h3,
+.plans-md h4 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 500;
+  margin: 1.1rem 0 0.45rem;
+}
+
+.plans-md p,
+.plans-md li {
+  margin: 0.4rem 0;
+}
+
+.plans-md ul,
+.plans-md ol {
+  padding-left: 1.2rem;
+}
+
+.plans-md a {
+  color: var(--gold-deep);
+}
+
+.plans-table-wrap {
+  overflow-x: auto;
+  max-width: 100%;
+  margin: 0.8rem 0 1rem;
+}
+
+.plans-table-wrap table {
+  width: max-content;
+  min-width: 100%;
+}
+
+.plans-md pre {
+  overflow-x: auto;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  padding: 0.8rem;
+}
+
+#documents,
+#research,
+#licensing,
+#lead-sheet,
+#pitches {
+  margin-top: 2rem;
+}
+
+@media (max-width: 720px) {
+  .admin-top-inner,
+  .admin-wrap {
+    width: min(1180px, calc(100% - 1.4rem));
+  }
+
+  .admin-top-inner {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 0.8rem 0;
+  }
+
+  .plans-card-top {
+    flex-direction: column;
+  }
+}
