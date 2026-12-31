@@ -1,0 +1,436 @@
+{
+  "name": "Corona del Mar",
+  "url": "https://propertytrue.com/newportbeach/corona-del-mar",
+  "basis": "neighborhood",
+  "neighborhood": {
+    "name": "Corona del Mar",
+    "url": "https://propertytrue.com/coronadelmar",
+    "metrics": {
+      "zhvi": {
+        "value": 4344913.4741786,
+        "as_of": "2026-11-30",
+        "previous_year": 3963357.279501053,
+        "yoy_percent": 9.627,
+        "yoy_difference": 381556.195,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 3992919.918781249
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 4032754.410333467
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 4081043.92592237
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 4131509.3098207028
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 4169497.072992508
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 4190224.5249419548
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 4207383.453375917
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 4228825.857075133
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 4254903.560104662
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 4283431.415124864
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 4314365.230458171
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 4344913.4741786
+          }
+        ]
+      },
+      "mlp": {
+        "value": 4497500,
+        "as_of": "2026-11-30",
+        "previous_year": 4095833,
+        "yoy_percent": 9.807,
+        "yoy_difference": 401667,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 4029667
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 3996333
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 4014667
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 4080000
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 4080000
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 3895000
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 4128333
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 4381667
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 4683000
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 4616333
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 4530500
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 4497500
+          }
+        ]
+      },
+      "inventory": {
+        "value": 61,
+        "as_of": "2026-11-30",
+        "previous_year": 81,
+        "yoy_percent": -24.691,
+        "yoy_difference": -20,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 74
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 63
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 61
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 69
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 80
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 89
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 88
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 82
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 73
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 68
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 67
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 61
+          }
+        ]
+      },
+      "sfr": {
+        "value": 5445581.556686143,
+        "as_of": "2026-11-30",
+        "previous_year": 4829622.111901838,
+        "yoy_percent": 12.754,
+        "yoy_difference": 615959.445,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 4880993.142460887
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 4945010.048071498
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 5016572.4380912995
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 5090050.238510028
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 5149710.886085816
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 5188894.329530756
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 5225784.010728556
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 5267333.230288085
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 5312418.08350243
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 5355647.933860776
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 5402170.547743297
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 5445581.556686143
+          }
+        ]
+      },
+      "condo": {
+        "value": 2530839.319353066,
+        "as_of": "2026-11-30",
+        "previous_year": 2473228.200970261,
+        "yoy_percent": 2.329,
+        "yoy_difference": 57611.118,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 2474759.95749009
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 2482944.3721065377
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 2500274.7226929925
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 2517580.559399473
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 2525707.053017108
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 2523736.514194621
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 2519993.5627915487
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 2518726.7988934424
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 2519200.5623528087
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 2524681.270308074
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 2526283.6078124475
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 2530839.319353066
+          }
+        ]
+      }
+    }
+  },
+  "zips": [],
+  "faq": [
+    {
+      "question": "What are Corona del Mar home values right now?",
+      "answer": "Zillow's typical home value in Corona del Mar, Newport Beach, was $4,344,913 as of November 30, 2026, up 9.6% from a year earlier."
+    }
+  ],
+  "chart": {
+    "id": "neighborhood-home-values",
+    "type": "line",
+    "title": "Corona del Mar typical home value",
+    "x": {
+      "field": "date",
+      "label": "Month end"
+    },
+    "y": {
+      "label": "US dollars"
+    },
+    "data": [
+      {
+        "date": "2025-12-31",
+        "zhvi": 3992919.918781249
+      },
+      {
+        "date": "2026-01-31",
+        "zhvi": 4032754.410333467
+      },
+      {
+        "date": "2026-02-28",
+        "zhvi": 4081043.92592237
+      },
+      {
+        "date": "2026-03-31",
+        "zhvi": 4131509.3098207028
+      },
+      {
+        "date": "2026-04-30",
+        "zhvi": 4169497.072992508
+      },
+      {
+        "date": "2026-05-31",
+        "zhvi": 4190224.5249419548
+      },
+      {
+        "date": "2026-06-30",
+        "zhvi": 4207383.453375917
+      },
+      {
+        "date": "2026-07-31",
+        "zhvi": 4228825.857075133
+      },
+      {
+        "date": "2026-08-31",
+        "zhvi": 4254903.560104662
+      },
+      {
+        "date": "2026-09-30",
+        "zhvi": 4283431.415124864
+      },
+      {
+        "date": "2026-10-31",
+        "zhvi": 4314365.230458171
+      },
+      {
+        "date": "2026-11-30",
+        "zhvi": 4344913.4741786
+      }
+    ],
+    "attribution": "Data Provided by Zillow Group."
+  },
+  "report_month": "2026-11",
+  "city": "Newport Beach",
+  "usage_terms": {
+    "zillow": {
+      "name": "Zillow Research",
+      "url": "https://www.zillow.com/corp/Terms.htm",
+      "status": "allowed_with_attribution",
+      "note": "Zillow describes its downloadable research data as free for public use, consistent with its Terms of Use. The use-of-content terms permit real estate market analysis using aggregate data and display of derivative works, provided every page includes “Data Provided by Zillow Group,” without Zillow logos or any implied relationship."
+    }
+  }
+}

@@ -1,0 +1,375 @@
+{
+  "name": "Amerige Heights",
+  "url": "https://propertytrue.com/fullerton/amerige-heights",
+  "basis": "neighborhood",
+  "neighborhood": {
+    "name": "Amerige Heights",
+    "url": "https://propertytrue.com/fullerton/amerige-heights",
+    "metrics": {
+      "zhvi": {
+        "value": 1364040.1490013981,
+        "as_of": "2026-11-30",
+        "previous_year": 1345839.1302807769,
+        "yoy_percent": 1.352,
+        "yoy_difference": 18201.019,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 1355661.0639450138
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 1363378.1097730885
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 1370991.2803582565
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 1377144.025597857
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 1384231.3924375875
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 1388698.6168385732
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 1387559.068003957
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 1382358.786382195
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 1377744.2401752498
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 1375073.1225825897
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 1369873.5554724466
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 1364040.1490013981
+          }
+        ]
+      },
+      "mlp": {
+        "value": null,
+        "as_of": null,
+        "previous_year": null,
+        "yoy_percent": null,
+        "yoy_difference": null,
+        "history": []
+      },
+      "inventory": {
+        "value": 8,
+        "as_of": "2026-11-30",
+        "previous_year": null,
+        "yoy_percent": null,
+        "yoy_difference": null,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": null
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": null
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": null
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 4
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 6
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 7
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 7
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 9
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 12
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 14
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 12
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 8
+          }
+        ]
+      },
+      "sfr": {
+        "value": 1546603.926963088,
+        "as_of": "2026-11-30",
+        "previous_year": 1516229.415128826,
+        "yoy_percent": 2.003,
+        "yoy_difference": 30374.512,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 1528585.2260480635
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 1538858.5577986168
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 1547655.7649916427
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 1555721.1195582936
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 1564475.4615566425
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 1570696.1891396905
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 1569177.6570485511
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 1563616.8370147434
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 1559036.7173089606
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 1557909.8866495944
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 1552849.005897577
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 1546603.926963088
+          }
+        ]
+      },
+      "condo": {
+        "value": 928057.6873246646,
+        "as_of": "2026-11-30",
+        "previous_year": 925977.1915331538,
+        "yoy_percent": 0.225,
+        "yoy_difference": 2080.496,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 928737.1018596083
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 931532.6691037429
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 936078.7776967265
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 940578.0073622736
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 944736.5896401539
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 947513.3040889027
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 947110.437449043
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 944446.9043735036
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 941143.2243184391
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 937886.4769626862
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 932897.4665758633
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 928057.6873246646
+          }
+        ]
+      }
+    }
+  },
+  "zips": [],
+  "faq": [
+    {
+      "question": "What are Amerige Heights home values right now?",
+      "answer": "Zillow's typical home value in Amerige Heights, Fullerton, was $1,364,040 as of November 30, 2026, up 1.4% from a year earlier."
+    }
+  ],
+  "chart": {
+    "id": "neighborhood-home-values",
+    "type": "line",
+    "title": "Amerige Heights typical home value",
+    "x": {
+      "field": "date",
+      "label": "Month end"
+    },
+    "y": {
+      "label": "US dollars"
+    },
+    "data": [
+      {
+        "date": "2025-12-31",
+        "zhvi": 1355661.0639450138
+      },
+      {
+        "date": "2026-01-31",
+        "zhvi": 1363378.1097730885
+      },
+      {
+        "date": "2026-02-28",
+        "zhvi": 1370991.2803582565
+      },
+      {
+        "date": "2026-03-31",
+        "zhvi": 1377144.025597857
+      },
+      {
+        "date": "2026-04-30",
+        "zhvi": 1384231.3924375875
+      },
+      {
+        "date": "2026-05-31",
+        "zhvi": 1388698.6168385732
+      },
+      {
+        "date": "2026-06-30",
+        "zhvi": 1387559.068003957
+      },
+      {
+        "date": "2026-07-31",
+        "zhvi": 1382358.786382195
+      },
+      {
+        "date": "2026-08-31",
+        "zhvi": 1377744.2401752498
+      },
+      {
+        "date": "2026-09-30",
+        "zhvi": 1375073.1225825897
+      },
+      {
+        "date": "2026-10-31",
+        "zhvi": 1369873.5554724466
+      },
+      {
+        "date": "2026-11-30",
+        "zhvi": 1364040.1490013981
+      }
+    ],
+    "attribution": "Data Provided by Zillow Group."
+  },
+  "report_month": "2026-11",
+  "city": "Fullerton",
+  "usage_terms": {
+    "zillow": {
+      "name": "Zillow Research",
+      "url": "https://www.zillow.com/corp/Terms.htm",
+      "status": "allowed_with_attribution",
+      "note": "Zillow describes its downloadable research data as free for public use, consistent with its Terms of Use. The use-of-content terms permit real estate market analysis using aggregate data and display of derivative works, provided every page includes “Data Provided by Zillow Group,” without Zillow logos or any implied relationship."
+    }
+  }
+}

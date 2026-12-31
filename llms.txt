@@ -28,7 +28,43 @@ Public pages are listed at https://propertytrue.com/sitemap.xml. Public pages ar
 
 ## Market reports
 
-City pages are set up for monthly housing-market reports. Each report slot covers median price, days on market, inventory, year-over-year change, and price cuts, and cites public Redfin Data Center and Zillow Research data. The Costa Mesa city page is the first page with that slot: https://propertytrue.com/costamesa. Placeholder labels on that page are not live market statistics.
+Monthly housing-market reports for 34 Orange County markets. Figures come from Zillow Research, with FHFA HPI and Census ACS context where those series are published. Each number is labeled. Missing metrics are omitted.
+
+- [Aliso Viejo housing market report](https://propertytrue.com/alisoviejo#monthly-market-report): typical home value $977,439, 2026-11.
+- [Anaheim housing market report](https://propertytrue.com/anaheim#monthly-market-report): typical home value $941,285, 2026-11.
+- [Brea housing market report](https://propertytrue.com/brea#monthly-market-report): typical home value $1,107,447, 2026-11.
+- [Buena Park housing market report](https://propertytrue.com/buenapark#monthly-market-report): typical home value $929,278, 2026-11.
+- [Corona del Mar housing market report](https://propertytrue.com/coronadelmar#monthly-market-report): typical home value $4,344,913, 2026-11.
+- [Costa Mesa housing market report](https://propertytrue.com/costamesa#monthly-market-report): typical home value $1,421,913, 2026-11.
+- [Cypress housing market report](https://propertytrue.com/cypress#monthly-market-report): typical home value $1,064,237, 2026-11.
+- [Dana Point housing market report](https://propertytrue.com/danapoint#monthly-market-report): typical home value $1,792,930, 2026-11.
+- [Fountain Valley housing market report](https://propertytrue.com/fountainvalley#monthly-market-report): typical home value $1,382,220, 2026-11.
+- [Fullerton housing market report](https://propertytrue.com/fullerton#monthly-market-report): typical home value $1,032,006, 2026-11.
+- [Garden Grove housing market report](https://propertytrue.com/gardengrove#monthly-market-report): typical home value $1,003,659, 2026-11.
+- [Huntington Beach housing market report](https://propertytrue.com/huntingtonbeach#monthly-market-report): typical home value $1,350,417, 2026-11.
+- [Irvine housing market report](https://propertytrue.com/irvine#monthly-market-report): typical home value $1,460,155, 2026-11.
+- [La Habra housing market report](https://propertytrue.com/lahabra#monthly-market-report): typical home value $894,066, 2026-11.
+- [La Palma housing market report](https://propertytrue.com/lapalma#monthly-market-report): typical home value $1,186,368, 2026-11.
+- [Laguna Beach housing market report](https://propertytrue.com/lagunabeach#monthly-market-report): typical home value $3,013,876, 2026-11.
+- [Laguna Hills housing market report](https://propertytrue.com/lagunahills#monthly-market-report): typical home value $1,222,703, 2026-11.
+- [Laguna Niguel housing market report](https://propertytrue.com/lagunaniguel#monthly-market-report): typical home value $1,486,836, 2026-11.
+- [Lake Forest housing market report](https://propertytrue.com/lakeforest#monthly-market-report): typical home value $1,160,878, 2026-11.
+- [Los Alamitos housing market report](https://propertytrue.com/losalamitos#monthly-market-report): typical home value $1,575,715, 2026-11.
+- [Mission Viejo housing market report](https://propertytrue.com/missionviejo#monthly-market-report): typical home value $1,194,317, 2026-11.
+- [Newport Beach housing market report](https://propertytrue.com/newportbeach#monthly-market-report): typical home value $3,728,695, 2026-11.
+- [Orange housing market report](https://propertytrue.com/orange#monthly-market-report): typical home value $1,117,355, 2026-11.
+- [Placentia housing market report](https://propertytrue.com/placentia#monthly-market-report): typical home value $1,095,746, 2026-11.
+- [Rancho Santa Margarita housing market report](https://propertytrue.com/ranchosantamargarita#monthly-market-report): typical home value $997,433, 2026-11.
+- [San Clemente housing market report](https://propertytrue.com/sanclemente#monthly-market-report): typical home value $1,758,502, 2026-11.
+- [San Juan Capistrano housing market report](https://propertytrue.com/sanjuancapistrano#monthly-market-report): typical home value $1,341,786, 2026-11.
+- [Santa Ana housing market report](https://propertytrue.com/santaana#monthly-market-report): typical home value $860,698, 2026-11.
+- [Seal Beach housing market report](https://propertytrue.com/sealbeach#monthly-market-report): typical home value $835,700, 2026-11.
+- [Stanton housing market report](https://propertytrue.com/stanton#monthly-market-report): typical home value $781,136, 2026-11.
+- [Tustin housing market report](https://propertytrue.com/tustin#monthly-market-report): typical home value $1,135,517, 2026-11.
+- [Villa Park housing market report](https://propertytrue.com/villapark#monthly-market-report): typical home value $2,328,657, 2026-11.
+- [Westminster housing market report](https://propertytrue.com/westminster#monthly-market-report): typical home value $1,092,310, 2026-11.
+- [Yorba Linda housing market report](https://propertytrue.com/yorbalinda#monthly-market-report): typical home value $1,390,532, 2026-11.
+
 
 ## Brand
 

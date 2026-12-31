@@ -1,0 +1,567 @@
+[
+  {
+    "city": "Costa Mesa",
+    "report_month": "2026-11",
+    "typical_home_value": 1421912.8842273143,
+    "median_list_price": 1466333,
+    "median_sale_price": 1375000,
+    "typical_rent": 3183.9556816589597,
+    "neighborhoods_with_data": 0,
+    "zip_codes": 2,
+    "submarket_sections": 10,
+    "gaps": [
+      "Median sale price: latest available data is 2026-10-31.",
+      "Median sale-to-list ratio: unavailable.",
+      "No Zillow neighborhood series; city ZIP-code data is provided instead."
+    ]
+  },
+  {
+    "city": "Aliso Viejo",
+    "report_month": "2026-11",
+    "typical_home_value": 977438.9119531113,
+    "median_list_price": 895133,
+    "median_sale_price": 965000,
+    "typical_rent": 3498.2873206860063,
+    "neighborhoods_with_data": 0,
+    "zip_codes": 1,
+    "submarket_sections": 1,
+    "gaps": [
+      "Average days to pending: unavailable.",
+      "Median sale price: latest available data is 2026-10-31.",
+      "Median sale-to-list ratio: unavailable.",
+      "No Zillow neighborhood series; city ZIP-code data is provided instead."
+    ]
+  },
+  {
+    "city": "Anaheim",
+    "report_month": "2026-11",
+    "typical_home_value": 941284.6317248354,
+    "median_list_price": 935000,
+    "median_sale_price": 900000,
+    "typical_rent": 2714.621214588699,
+    "neighborhoods_with_data": 9,
+    "zip_codes": 7,
+    "submarket_sections": 2,
+    "gaps": [
+      "Median sale price: latest available data is 2026-10-31.",
+      "Median sale-to-list ratio: latest available data is 2026-10-31."
+    ]
+  },
+  {
+    "city": "Brea",
+    "report_month": "2026-11",
+    "typical_home_value": 1107446.9133927152,
+    "median_list_price": 1080000,
+    "median_sale_price": 1091500,
+    "typical_rent": 2789.25028280543,
+    "neighborhoods_with_data": 0,
+    "zip_codes": 2,
+    "submarket_sections": 0,
+    "gaps": [
+      "Average days to pending: unavailable.",
+      "Median sale price: latest available data is 2026-10-31.",
+      "Median sale-to-list ratio: unavailable.",
+      "No Zillow neighborhood series; city ZIP-code data is provided instead."
+    ]
+  },
+  {
+    "city": "Buena Park",
+    "report_month": "2026-11",
+    "typical_home_value": 929278.2330074277,
+    "median_list_price": 911666,
+    "median_sale_price": null,
+    "typical_rent": 2682.628787878788,
+    "neighborhoods_with_data": 0,
+    "zip_codes": 2,
+    "submarket_sections": 0,
+    "gaps": [
+      "Median sale price: unavailable.",
+      "Median sale-to-list ratio: unavailable.",
+      "No Zillow neighborhood series; city ZIP-code data is provided instead."
+    ]
+  },
+  {
+    "city": "Corona del Mar",
+    "report_month": "2026-11",
+    "typical_home_value": 4344913.4741786,
+    "median_list_price": 4497500,
+    "median_sale_price": null,
+    "typical_rent": 8062.857142857142,
+    "neighborhoods_with_data": 1,
+    "zip_codes": 1,
+    "submarket_sections": 6,
+    "gaps": [
+      "Typical monthly rent (ZORI): uses ZIP code 92625 because no Corona del Mar neighborhood series is available.",
+      "New listings: uses ZIP code 92625 because no Corona del Mar neighborhood series is available.",
+      "Newly pending listings: uses ZIP code 92625 because no Corona del Mar neighborhood series is available.",
+      "Average days to pending: unavailable.",
+      "Share of listings with a price cut: uses ZIP code 92625 because no Corona del Mar neighborhood series is available.",
+      "Median sale price: unavailable.",
+      "Median sale-to-list ratio: unavailable.",
+      "No separate Census ACS estimate for this market; ZIP-code estimates may still be available."
+    ]
+  },
+  {
+    "city": "Cypress",
+    "report_month": "2026-11",
+    "typical_home_value": 1064237.1014995498,
+    "median_list_price": 1024500,
+    "median_sale_price": 935000,
+    "typical_rent": 3031.354700854701,
+    "neighborhoods_with_data": 0,
+    "zip_codes": 1,
+    "submarket_sections": 0,
+    "gaps": [
+      "Average days to pending: unavailable.",
+      "Median sale price: latest available data is 2026-10-31.",
+      "Median sale-to-list ratio: unavailable.",
+      "No Zillow neighborhood series; city ZIP-code data is provided instead."
+    ]
+  },
+  {
+    "city": "Dana Point",
+    "report_month": "2026-11",
+    "typical_home_value": 1792929.7209821998,
+    "median_list_price": 2098000,
+    "median_sale_price": 1456000,
+    "typical_rent": 4105.880205564416,
+    "neighborhoods_with_data": 0,
+    "zip_codes": 2,
+    "submarket_sections": 2,
+    "gaps": [
+      "Average days to pending: unavailable.",
+      "Median sale price: latest available data is 2026-10-31.",
+      "Median sale-to-list ratio: unavailable.",
+      "No Zillow neighborhood series; city ZIP-code data is provided instead."
+    ]
+  },
+  {
+    "city": "Fountain Valley",
+    "report_month": "2026-11",
+    "typical_home_value": 1382219.7335044132,
+    "median_list_price": 1384500,
+    "median_sale_price": 1385000,
+    "typical_rent": 2906.6666666666665,
+    "neighborhoods_with_data": 0,
+    "zip_codes": 1,
+    "submarket_sections": 0,
+    "gaps": [
+      "Average days to pending: unavailable.",
+      "Median sale price: latest available data is 2026-10-31.",
+      "Median sale-to-list ratio: unavailable.",
+      "No Zillow neighborhood series; city ZIP-code data is provided instead."
+    ]
+  },
+  {
+    "city": "Fullerton",
+    "report_month": "2026-11",
+    "typical_home_value": 1032005.9521702994,
+    "median_list_price": 949000,
+    "median_sale_price": 1200000,
+    "typical_rent": 2866.7371918167505,
+    "neighborhoods_with_data": 3,
+    "zip_codes": 4,
+    "submarket_sections": 1,
+    "gaps": [
+      "Median sale price: latest available data is 2026-10-31.",
+      "Median sale-to-list ratio: latest available data is 2026-10-31."
+    ]
+  },
+  {
+    "city": "Garden Grove",
+    "report_month": "2026-11",
+    "typical_home_value": 1003658.8026958602,
+    "median_list_price": 997833,
+    "median_sale_price": 987000,
+    "typical_rent": 2759.493055555556,
+    "neighborhoods_with_data": 0,
+    "zip_codes": 5,
+    "submarket_sections": 1,
+    "gaps": [
+      "Median sale price: latest available data is 2026-10-31.",
+      "Median sale-to-list ratio: latest available data is 2026-10-31.",
+      "No Zillow neighborhood series; city ZIP-code data is provided instead."
+    ]
+  },
+  {
+    "city": "Huntington Beach",
+    "report_month": "2026-11",
+    "typical_home_value": 1350417.2859928897,
+    "median_list_price": 1393333,
+    "median_sale_price": 1322500,
+    "typical_rent": 3078.7033783783786,
+    "neighborhoods_with_data": 30,
+    "zip_codes": 5,
+    "submarket_sections": 6,
+    "gaps": [
+      "Median sale price: latest available data is 2026-10-31.",
+      "Median sale-to-list ratio: latest available data is 2026-10-31."
+    ]
+  },
+  {
+    "city": "Irvine",
+    "report_month": "2026-11",
+    "typical_home_value": 1460155.0823086419,
+    "median_list_price": 1581493,
+    "median_sale_price": 1350000,
+    "typical_rent": 3649.372588441631,
+    "neighborhoods_with_data": 28,
+    "zip_codes": 9,
+    "submarket_sections": 7,
+    "gaps": [
+      "Median sale price: latest available data is 2026-10-31.",
+      "Median sale-to-list ratio: latest available data is 2026-10-31."
+    ]
+  },
+  {
+    "city": "La Habra",
+    "report_month": "2026-11",
+    "typical_home_value": 894066.4385668024,
+    "median_list_price": 850000,
+    "median_sale_price": 785000,
+    "typical_rent": 2867.043162393162,
+    "neighborhoods_with_data": 0,
+    "zip_codes": 1,
+    "submarket_sections": 0,
+    "gaps": [
+      "Average days to pending: unavailable.",
+      "Median sale price: latest available data is 2026-10-31.",
+      "Median sale-to-list ratio: latest available data is 2026-10-31.",
+      "No Zillow neighborhood series; city ZIP-code data is provided instead."
+    ]
+  },
+  {
+    "city": "La Palma",
+    "report_month": "2026-11",
+    "typical_home_value": 1186368.3304405457,
+    "median_list_price": 1179000,
+    "median_sale_price": null,
+    "typical_rent": null,
+    "neighborhoods_with_data": 0,
+    "zip_codes": 1,
+    "submarket_sections": 0,
+    "gaps": [
+      "Typical monthly rent (ZORI): unavailable.",
+      "Average days to pending: unavailable.",
+      "Median sale price: unavailable.",
+      "Median sale-to-list ratio: unavailable.",
+      "No Zillow neighborhood series; city ZIP-code data is provided instead."
+    ]
+  },
+  {
+    "city": "Laguna Beach",
+    "report_month": "2026-11",
+    "typical_home_value": 3013876.4204054936,
+    "median_list_price": 3528333,
+    "median_sale_price": 3275000,
+    "typical_rent": 5151.745014245014,
+    "neighborhoods_with_data": 0,
+    "zip_codes": 1,
+    "submarket_sections": 6,
+    "gaps": [
+      "Average days to pending: unavailable.",
+      "Median sale price: latest available data is 2026-10-31.",
+      "Median sale-to-list ratio: unavailable.",
+      "No Zillow neighborhood series; city ZIP-code data is provided instead."
+    ]
+  },
+  {
+    "city": "Laguna Hills",
+    "report_month": "2026-11",
+    "typical_home_value": 1222703.4697219904,
+    "median_list_price": 1199617,
+    "median_sale_price": null,
+    "typical_rent": 2982.6396825396823,
+    "neighborhoods_with_data": 0,
+    "zip_codes": 1,
+    "submarket_sections": 0,
+    "gaps": [
+      "Average days to pending: unavailable.",
+      "Median sale price: unavailable.",
+      "Median sale-to-list ratio: unavailable.",
+      "No Zillow neighborhood series; city ZIP-code data is provided instead."
+    ]
+  },
+  {
+    "city": "Laguna Niguel",
+    "report_month": "2026-11",
+    "typical_home_value": 1486836.1457367865,
+    "median_list_price": 1401167,
+    "median_sale_price": 1385750,
+    "typical_rent": 3261.808225108225,
+    "neighborhoods_with_data": 0,
+    "zip_codes": 1,
+    "submarket_sections": 6,
+    "gaps": [
+      "Median sale price: latest available data is 2026-10-31.",
+      "Median sale-to-list ratio: latest available data is 2026-10-31.",
+      "No Zillow neighborhood series; city ZIP-code data is provided instead."
+    ]
+  },
+  {
+    "city": "Lake Forest",
+    "report_month": "2026-11",
+    "typical_home_value": 1160878.2377556476,
+    "median_list_price": 1169815,
+    "median_sale_price": 1289000,
+    "typical_rent": 3220.116464604236,
+    "neighborhoods_with_data": 0,
+    "zip_codes": 2,
+    "submarket_sections": 1,
+    "gaps": [
+      "Median sale price: latest available data is 2026-10-31.",
+      "Median sale-to-list ratio: latest available data is 2026-10-31.",
+      "No Zillow neighborhood series; city ZIP-code data is provided instead."
+    ]
+  },
+  {
+    "city": "Los Alamitos",
+    "report_month": "2026-11",
+    "typical_home_value": 1575715.0812236487,
+    "median_list_price": 1652500,
+    "median_sale_price": null,
+    "typical_rent": 3229.6031746031745,
+    "neighborhoods_with_data": 0,
+    "zip_codes": 1,
+    "submarket_sections": 0,
+    "gaps": [
+      "Newly pending listings: unavailable.",
+      "Average days to pending: unavailable.",
+      "Median sale price: unavailable.",
+      "Median sale-to-list ratio: unavailable.",
+      "No Zillow neighborhood series; city ZIP-code data is provided instead."
+    ]
+  },
+  {
+    "city": "Mission Viejo",
+    "report_month": "2026-11",
+    "typical_home_value": 1194316.6201958617,
+    "median_list_price": 1129650,
+    "median_sale_price": 1172000,
+    "typical_rent": 3412.608260869565,
+    "neighborhoods_with_data": 0,
+    "zip_codes": 2,
+    "submarket_sections": 5,
+    "gaps": [
+      "Median sale price: latest available data is 2026-10-31.",
+      "Median sale-to-list ratio: latest available data is 2026-10-31.",
+      "No Zillow neighborhood series; city ZIP-code data is provided instead."
+    ]
+  },
+  {
+    "city": "Newport Beach",
+    "report_month": "2026-11",
+    "typical_home_value": 3728695.1250271867,
+    "median_list_price": 4159000,
+    "median_sale_price": 3637500,
+    "typical_rent": 4361.346405228758,
+    "neighborhoods_with_data": 2,
+    "zip_codes": 6,
+    "submarket_sections": 6,
+    "gaps": [
+      "Median sale price: latest available data is 2026-10-31.",
+      "Median sale-to-list ratio: latest available data is 2026-10-31."
+    ]
+  },
+  {
+    "city": "Orange",
+    "report_month": "2026-11",
+    "typical_home_value": 1117354.981682718,
+    "median_list_price": 1199983,
+    "median_sale_price": 925000,
+    "typical_rent": 2977.628779924613,
+    "neighborhoods_with_data": 0,
+    "zip_codes": 5,
+    "submarket_sections": 2,
+    "gaps": [
+      "Median sale price: latest available data is 2026-10-31.",
+      "Median sale-to-list ratio: latest available data is 2026-10-31.",
+      "No Zillow neighborhood series; city ZIP-code data is provided instead."
+    ]
+  },
+  {
+    "city": "Placentia",
+    "report_month": "2026-11",
+    "typical_home_value": 1095746.43484175,
+    "median_list_price": 968800,
+    "median_sale_price": 1100000,
+    "typical_rent": 2922.9943977591033,
+    "neighborhoods_with_data": 0,
+    "zip_codes": 1,
+    "submarket_sections": 0,
+    "gaps": [
+      "Average days to pending: unavailable.",
+      "Median sale price: latest available data is 2026-10-31.",
+      "Median sale-to-list ratio: unavailable.",
+      "No Zillow neighborhood series; city ZIP-code data is provided instead."
+    ]
+  },
+  {
+    "city": "Rancho Santa Margarita",
+    "report_month": "2026-11",
+    "typical_home_value": 997432.7622899944,
+    "median_list_price": 852150,
+    "median_sale_price": 825000,
+    "typical_rent": 2939.821449792038,
+    "neighborhoods_with_data": 1,
+    "zip_codes": 1,
+    "submarket_sections": 0,
+    "gaps": [
+      "Median sale price: latest available data is 2026-10-31.",
+      "Median sale-to-list ratio: latest available data is 2026-10-31."
+    ]
+  },
+  {
+    "city": "San Clemente",
+    "report_month": "2026-11",
+    "typical_home_value": 1758501.8329415603,
+    "median_list_price": 1913333,
+    "median_sale_price": 1710000,
+    "typical_rent": 3538.1198412698413,
+    "neighborhoods_with_data": 0,
+    "zip_codes": 2,
+    "submarket_sections": 2,
+    "gaps": [
+      "Median sale price: latest available data is 2026-10-31.",
+      "Median sale-to-list ratio: latest available data is 2026-10-31.",
+      "No Zillow neighborhood series; city ZIP-code data is provided instead."
+    ]
+  },
+  {
+    "city": "San Juan Capistrano",
+    "report_month": "2026-11",
+    "typical_home_value": 1341785.708910601,
+    "median_list_price": 1608150,
+    "median_sale_price": null,
+    "typical_rent": 4343.333333333333,
+    "neighborhoods_with_data": 0,
+    "zip_codes": 1,
+    "submarket_sections": 0,
+    "gaps": [
+      "Average days to pending: unavailable.",
+      "Median sale price: unavailable.",
+      "Median sale-to-list ratio: unavailable.",
+      "No Zillow neighborhood series; city ZIP-code data is provided instead."
+    ]
+  },
+  {
+    "city": "Santa Ana",
+    "report_month": "2026-11",
+    "typical_home_value": 860698.1084817447,
+    "median_list_price": 812926,
+    "median_sale_price": 755000,
+    "typical_rent": 2794.985715300613,
+    "neighborhoods_with_data": 57,
+    "zip_codes": 5,
+    "submarket_sections": 2,
+    "gaps": [
+      "Median sale price: latest available data is 2026-10-31.",
+      "Median sale-to-list ratio: latest available data is 2026-10-31."
+    ]
+  },
+  {
+    "city": "Seal Beach",
+    "report_month": "2026-11",
+    "typical_home_value": 835700.4390437054,
+    "median_list_price": 426433,
+    "median_sale_price": 500000,
+    "typical_rent": 3244.5833333333335,
+    "neighborhoods_with_data": 1,
+    "zip_codes": 2,
+    "submarket_sections": 2,
+    "gaps": [
+      "Median sale price: latest available data is 2026-10-31.",
+      "Median sale-to-list ratio: latest available data is 2026-10-31."
+    ]
+  },
+  {
+    "city": "Stanton",
+    "report_month": "2026-11",
+    "typical_home_value": 781136.4796345951,
+    "median_list_price": 673333,
+    "median_sale_price": null,
+    "typical_rent": 2624.283993783994,
+    "neighborhoods_with_data": 0,
+    "zip_codes": 1,
+    "submarket_sections": 0,
+    "gaps": [
+      "Newly pending listings: unavailable.",
+      "Average days to pending: unavailable.",
+      "Median sale price: unavailable.",
+      "Median sale-to-list ratio: unavailable.",
+      "No Zillow neighborhood series; city ZIP-code data is provided instead."
+    ]
+  },
+  {
+    "city": "Tustin",
+    "report_month": "2026-11",
+    "typical_home_value": 1135516.579692277,
+    "median_list_price": 1044333,
+    "median_sale_price": 1205000,
+    "typical_rent": 3197.942640692641,
+    "neighborhoods_with_data": 0,
+    "zip_codes": 2,
+    "submarket_sections": 2,
+    "gaps": [
+      "Median sale price: latest available data is 2026-10-31.",
+      "Median sale-to-list ratio: latest available data is 2026-10-31.",
+      "No Zillow neighborhood series; city ZIP-code data is provided instead."
+    ]
+  },
+  {
+    "city": "Villa Park",
+    "report_month": "2026-11",
+    "typical_home_value": 2328657.314875474,
+    "median_list_price": null,
+    "median_sale_price": null,
+    "typical_rent": null,
+    "neighborhoods_with_data": 0,
+    "zip_codes": 1,
+    "submarket_sections": 0,
+    "gaps": [
+      "Typical monthly rent (ZORI): unavailable.",
+      "Median list price: unavailable.",
+      "New listings: unavailable.",
+      "Newly pending listings: unavailable.",
+      "Average days to pending: unavailable.",
+      "Share of listings with a price cut: unavailable.",
+      "Median sale price: unavailable.",
+      "Median sale-to-list ratio: unavailable.",
+      "Condo typical home value (ZHVI): unavailable.",
+      "No Zillow neighborhood series; city ZIP-code data is provided instead."
+    ]
+  },
+  {
+    "city": "Westminster",
+    "report_month": "2026-11",
+    "typical_home_value": 1092310.4831370935,
+    "median_list_price": 1176315,
+    "median_sale_price": 1110000,
+    "typical_rent": 2569.0845429080723,
+    "neighborhoods_with_data": 0,
+    "zip_codes": 2,
+    "submarket_sections": 0,
+    "gaps": [
+      "Average days to pending: unavailable.",
+      "Median sale price: latest available data is 2026-10-31.",
+      "Median sale-to-list ratio: unavailable.",
+      "No Zillow neighborhood series; city ZIP-code data is provided instead."
+    ]
+  },
+  {
+    "city": "Yorba Linda",
+    "report_month": "2026-11",
+    "typical_home_value": 1390532.306395413,
+    "median_list_price": 1478166,
+    "median_sale_price": 1457500,
+    "typical_rent": 3897.1296296296296,
+    "neighborhoods_with_data": 0,
+    "zip_codes": 2,
+    "submarket_sections": 4,
+    "gaps": [
+      "Median sale price: latest available data is 2026-10-31.",
+      "Median sale-to-list ratio: latest available data is 2026-10-31.",
+      "No Zillow neighborhood series; city ZIP-code data is provided instead."
+    ]
+  }
+]

@@ -1,0 +1,436 @@
+{
+  "name": "Riverview West",
+  "url": "https://propertytrue.com/santaana/riverview-west",
+  "basis": "neighborhood",
+  "neighborhood": {
+    "name": "Riverview West",
+    "url": "https://propertytrue.com/santaana/riverview-west",
+    "metrics": {
+      "zhvi": {
+        "value": 904017.4472271227,
+        "as_of": "2026-11-30",
+        "previous_year": 864807.56607473,
+        "yoy_percent": 4.534,
+        "yoy_difference": 39209.881,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 870847.8684826783
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 877300.4460345389
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 881909.3344031549
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 884369.5670364847
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 884413.620845132
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 885919.8605329877
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 887542.3253391413
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 890910.0257147722
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 895460.7678486714
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 899820.1508157718
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 902775.951688861
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 904017.4472271227
+          }
+        ]
+      },
+      "mlp": {
+        "value": 921281,
+        "as_of": "2026-11-30",
+        "previous_year": null,
+        "yoy_percent": null,
+        "yoy_difference": null,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": null
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": null
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": null
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": null
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": null
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 863817
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 823817
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 790483
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 832333
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 879315
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 921131
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 921281
+          }
+        ]
+      },
+      "inventory": {
+        "value": 28,
+        "as_of": "2026-11-30",
+        "previous_year": 20,
+        "yoy_percent": 40.0,
+        "yoy_difference": 8,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 20
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 20
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 20
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 22
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 21
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 22
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 20
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 23
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 25
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 26
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 28
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 28
+          }
+        ]
+      },
+      "sfr": {
+        "value": 939589.1217843412,
+        "as_of": "2026-11-30",
+        "previous_year": 899292.0463288343,
+        "yoy_percent": 4.481,
+        "yoy_difference": 40297.075,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 905349.5996844413
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 912137.6608584626
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 917107.4741152846
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 919977.4566090457
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 920069.8430031185
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 921703.9428593066
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 923200.2239188157
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 926434.4400875634
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 930762.12706535
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 935062.7787890066
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 938177.7705403068
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 939589.1217843412
+          }
+        ]
+      },
+      "condo": {
+        "value": 521592.979181213,
+        "as_of": "2026-11-30",
+        "previous_year": 522677.4215981301,
+        "yoy_percent": -0.207,
+        "yoy_difference": -1084.442,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 523549.07292575017
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 525737.8330892534
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 527897.3267429641
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 529120.9964212766
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 529430.7555945173
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 529374.628189615
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 528788.4693182408
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 527447.7333892185
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 526027.351036702
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 524690.3309410649
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 523123.3831179391
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 521592.979181213
+          }
+        ]
+      }
+    }
+  },
+  "zips": [],
+  "faq": [
+    {
+      "question": "What are Riverview West home values right now?",
+      "answer": "Zillow's typical home value in Riverview West, Santa Ana, was $904,017 as of November 30, 2026, up 4.5% from a year earlier."
+    }
+  ],
+  "chart": {
+    "id": "neighborhood-home-values",
+    "type": "line",
+    "title": "Riverview West typical home value",
+    "x": {
+      "field": "date",
+      "label": "Month end"
+    },
+    "y": {
+      "label": "US dollars"
+    },
+    "data": [
+      {
+        "date": "2025-12-31",
+        "zhvi": 870847.8684826783
+      },
+      {
+        "date": "2026-01-31",
+        "zhvi": 877300.4460345389
+      },
+      {
+        "date": "2026-02-28",
+        "zhvi": 881909.3344031549
+      },
+      {
+        "date": "2026-03-31",
+        "zhvi": 884369.5670364847
+      },
+      {
+        "date": "2026-04-30",
+        "zhvi": 884413.620845132
+      },
+      {
+        "date": "2026-05-31",
+        "zhvi": 885919.8605329877
+      },
+      {
+        "date": "2026-06-30",
+        "zhvi": 887542.3253391413
+      },
+      {
+        "date": "2026-07-31",
+        "zhvi": 890910.0257147722
+      },
+      {
+        "date": "2026-08-31",
+        "zhvi": 895460.7678486714
+      },
+      {
+        "date": "2026-09-30",
+        "zhvi": 899820.1508157718
+      },
+      {
+        "date": "2026-10-31",
+        "zhvi": 902775.951688861
+      },
+      {
+        "date": "2026-11-30",
+        "zhvi": 904017.4472271227
+      }
+    ],
+    "attribution": "Data Provided by Zillow Group."
+  },
+  "report_month": "2026-11",
+  "city": "Santa Ana",
+  "usage_terms": {
+    "zillow": {
+      "name": "Zillow Research",
+      "url": "https://www.zillow.com/corp/Terms.htm",
+      "status": "allowed_with_attribution",
+      "note": "Zillow describes its downloadable research data as free for public use, consistent with its Terms of Use. The use-of-content terms permit real estate market analysis using aggregate data and display of derivative works, provided every page includes “Data Provided by Zillow Group,” without Zillow logos or any implied relationship."
+    }
+  }
+}

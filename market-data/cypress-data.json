@@ -1,0 +1,4281 @@
+{
+  "schema_version": 2,
+  "generated_at": "2026-12-31T06:24:59-08:00",
+  "city": "Cypress",
+  "state": "CA",
+  "site": {
+    "name": "Cypress",
+    "slug": "cypress",
+    "path": "/cypress",
+    "url": "https://propertytrue.com/cypress",
+    "repo_folder": "sites/cypress-path",
+    "home_value_url": "https://propertytrue.com/cypress/tools/home-value",
+    "submarkets": [],
+    "zips": [
+      "90630"
+    ]
+  },
+  "report_month": "2026-11",
+  "next_update": "2027-01-20",
+  "units": {
+    "zhvi": {
+      "label": "Typical home value (ZHVI)",
+      "unit": "money"
+    },
+    "zori": {
+      "label": "Typical monthly rent (ZORI)",
+      "unit": "rent"
+    },
+    "mlp": {
+      "label": "Median list price",
+      "unit": "money"
+    },
+    "inventory": {
+      "label": "For-sale inventory",
+      "unit": "count"
+    },
+    "new_listings": {
+      "label": "New listings",
+      "unit": "count"
+    },
+    "pending": {
+      "label": "Newly pending listings",
+      "unit": "count"
+    },
+    "days_pending": {
+      "label": "Average days to pending",
+      "unit": "days"
+    },
+    "price_cuts": {
+      "label": "Share of listings with a price cut",
+      "unit": "pct"
+    },
+    "sale_price": {
+      "label": "Median sale price",
+      "unit": "money"
+    },
+    "sale_to_list": {
+      "label": "Median sale-to-list ratio",
+      "unit": "pct"
+    },
+    "sfr": {
+      "label": "Single-family typical home value (ZHVI)",
+      "unit": "money"
+    },
+    "condo": {
+      "label": "Condo typical home value (ZHVI)",
+      "unit": "money"
+    }
+  },
+  "current": {
+    "zhvi": {
+      "value": 1064237.1014995498,
+      "as_of": "2026-11-30",
+      "previous_year": 1027845.1384294359,
+      "yoy_percent": 3.541,
+      "yoy_difference": 36391.963,
+      "history": [
+        {
+          "month": "2025-12",
+          "date": "2025-12-31",
+          "value": 1035742.5648463522
+        },
+        {
+          "month": "2026-01",
+          "date": "2026-01-31",
+          "value": 1042018.802090689
+        },
+        {
+          "month": "2026-02",
+          "date": "2026-02-28",
+          "value": 1047710.6674850933
+        },
+        {
+          "month": "2026-03",
+          "date": "2026-03-31",
+          "value": 1051412.4005675863
+        },
+        {
+          "month": "2026-04",
+          "date": "2026-04-30",
+          "value": 1052486.6272984894
+        },
+        {
+          "month": "2026-05",
+          "date": "2026-05-31",
+          "value": 1052848.3169400857
+        },
+        {
+          "month": "2026-06",
+          "date": "2026-06-30",
+          "value": 1051894.608972499
+        },
+        {
+          "month": "2026-07",
+          "date": "2026-07-31",
+          "value": 1054266.7489190898
+        },
+        {
+          "month": "2026-08",
+          "date": "2026-08-31",
+          "value": 1057531.9291527949
+        },
+        {
+          "month": "2026-09",
+          "date": "2026-09-30",
+          "value": 1061389.0179812063
+        },
+        {
+          "month": "2026-10",
+          "date": "2026-10-31",
+          "value": 1063468.5665803086
+        },
+        {
+          "month": "2026-11",
+          "date": "2026-11-30",
+          "value": 1064237.1014995498
+        }
+      ],
+      "basis": "Cypress"
+    },
+    "zori": {
+      "value": 3031.354700854701,
+      "as_of": "2026-11-30",
+      "previous_year": 2928.340776438951,
+      "yoy_percent": 3.518,
+      "yoy_difference": 103.014,
+      "history": [
+        {
+          "month": "2025-12",
+          "date": "2025-12-31",
+          "value": 2948.1753940297717
+        },
+        {
+          "month": "2026-01",
+          "date": "2026-01-31",
+          "value": 2919.1186907691035
+        },
+        {
+          "month": "2026-02",
+          "date": "2026-02-28",
+          "value": 2933.7407428797865
+        },
+        {
+          "month": "2026-03",
+          "date": "2026-03-31",
+          "value": 2928.442044318163
+        },
+        {
+          "month": "2026-04",
+          "date": "2026-04-30",
+          "value": 2930.8334166341265
+        },
+        {
+          "month": "2026-05",
+          "date": "2026-05-31",
+          "value": 2935.778222321573
+        },
+        {
+          "month": "2026-06",
+          "date": "2026-06-30",
+          "value": 2951.993270610278
+        },
+        {
+          "month": "2026-07",
+          "date": "2026-07-31",
+          "value": 2985.545403095564
+        },
+        {
+          "month": "2026-08",
+          "date": "2026-08-31",
+          "value": 3001.3865047245317
+        },
+        {
+          "month": "2026-09",
+          "date": "2026-09-30",
+          "value": 3029.6937425714623
+        },
+        {
+          "month": "2026-10",
+          "date": "2026-10-31",
+          "value": 3048.885686591948
+        },
+        {
+          "month": "2026-11",
+          "date": "2026-11-30",
+          "value": 3031.354700854701
+        }
+      ],
+      "basis": "Cypress"
+    },
+    "mlp": {
+      "value": 1024500,
+      "as_of": "2026-11-30",
+      "previous_year": 923166,
+      "yoy_percent": 10.977,
+      "yoy_difference": 101334,
+      "history": [
+        {
+          "month": "2025-12",
+          "date": "2025-12-31",
+          "value": 937233
+        },
+        {
+          "month": "2026-01",
+          "date": "2026-01-31",
+          "value": 970566
+        },
+        {
+          "month": "2026-02",
+          "date": "2026-02-28",
+          "value": 991398
+        },
+        {
+          "month": "2026-03",
+          "date": "2026-03-31",
+          "value": 1024665
+        },
+        {
+          "month": "2026-04",
+          "date": "2026-04-30",
+          "value": 1057995
+        },
+        {
+          "month": "2026-05",
+          "date": "2026-05-31",
+          "value": 1102163
+        },
+        {
+          "month": "2026-06",
+          "date": "2026-06-30",
+          "value": 1102997
+        },
+        {
+          "month": "2026-07",
+          "date": "2026-07-31",
+          "value": 1065333
+        },
+        {
+          "month": "2026-08",
+          "date": "2026-08-31",
+          "value": 1028667
+        },
+        {
+          "month": "2026-09",
+          "date": "2026-09-30",
+          "value": 987167
+        },
+        {
+          "month": "2026-10",
+          "date": "2026-10-31",
+          "value": 1007833
+        },
+        {
+          "month": "2026-11",
+          "date": "2026-11-30",
+          "value": 1024500
+        }
+      ],
+      "basis": "Cypress"
+    },
+    "inventory": {
+      "value": 79,
+      "as_of": "2026-11-30",
+      "previous_year": 66,
+      "yoy_percent": 19.697,
+      "yoy_difference": 13,
+      "history": [
+        {
+          "month": "2025-12",
+          "date": "2025-12-31",
+          "value": 55
+        },
+        {
+          "month": "2026-01",
+          "date": "2026-01-31",
+          "value": 50
+        },
+        {
+          "month": "2026-02",
+          "date": "2026-02-28",
+          "value": 48
+        },
+        {
+          "month": "2026-03",
+          "date": "2026-03-31",
+          "value": 53
+        },
+        {
+          "month": "2026-04",
+          "date": "2026-04-30",
+          "value": 61
+        },
+        {
+          "month": "2026-05",
+          "date": "2026-05-31",
+          "value": 69
+        },
+        {
+          "month": "2026-06",
+          "date": "2026-06-30",
+          "value": 77
+        },
+        {
+          "month": "2026-07",
+          "date": "2026-07-31",
+          "value": 77
+        },
+        {
+          "month": "2026-08",
+          "date": "2026-08-31",
+          "value": 82
+        },
+        {
+          "month": "2026-09",
+          "date": "2026-09-30",
+          "value": 83
+        },
+        {
+          "month": "2026-10",
+          "date": "2026-10-31",
+          "value": 85
+        },
+        {
+          "month": "2026-11",
+          "date": "2026-11-30",
+          "value": 79
+        }
+      ],
+      "basis": "Cypress"
+    },
+    "new_listings": {
+      "value": 23,
+      "as_of": "2026-11-30",
+      "previous_year": 23,
+      "yoy_percent": 0.0,
+      "yoy_difference": 0,
+      "history": [
+        {
+          "month": "2025-12",
+          "date": "2025-12-31",
+          "value": 18
+        },
+        {
+          "month": "2026-01",
+          "date": "2026-01-31",
+          "value": 18
+        },
+        {
+          "month": "2026-02",
+          "date": "2026-02-28",
+          "value": 20
+        },
+        {
+          "month": "2026-03",
+          "date": "2026-03-31",
+          "value": 27
+        },
+        {
+          "month": "2026-04",
+          "date": "2026-04-30",
+          "value": 32
+        },
+        {
+          "month": "2026-05",
+          "date": "2026-05-31",
+          "value": 34
+        },
+        {
+          "month": "2026-06",
+          "date": "2026-06-30",
+          "value": 36
+        },
+        {
+          "month": "2026-07",
+          "date": "2026-07-31",
+          "value": 32
+        },
+        {
+          "month": "2026-08",
+          "date": "2026-08-31",
+          "value": 34
+        },
+        {
+          "month": "2026-09",
+          "date": "2026-09-30",
+          "value": 29
+        },
+        {
+          "month": "2026-10",
+          "date": "2026-10-31",
+          "value": 28
+        },
+        {
+          "month": "2026-11",
+          "date": "2026-11-30",
+          "value": 23
+        }
+      ],
+      "basis": "Cypress"
+    },
+    "pending": {
+      "value": 21,
+      "as_of": "2026-11-30",
+      "previous_year": 25,
+      "yoy_percent": -16.0,
+      "yoy_difference": -4,
+      "history": [
+        {
+          "month": "2025-12",
+          "date": "2025-12-31",
+          "value": 21
+        },
+        {
+          "month": "2026-01",
+          "date": "2026-01-31",
+          "value": 19
+        },
+        {
+          "month": "2026-02",
+          "date": "2026-02-28",
+          "value": 18
+        },
+        {
+          "month": "2026-03",
+          "date": "2026-03-31",
+          "value": 20
+        },
+        {
+          "month": "2026-04",
+          "date": "2026-04-30",
+          "value": 24
+        },
+        {
+          "month": "2026-05",
+          "date": "2026-05-31",
+          "value": 28
+        },
+        {
+          "month": "2026-06",
+          "date": "2026-06-30",
+          "value": 30
+        },
+        {
+          "month": "2026-07",
+          "date": "2026-07-31",
+          "value": 29
+        },
+        {
+          "month": "2026-08",
+          "date": "2026-08-31",
+          "value": 27
+        },
+        {
+          "month": "2026-09",
+          "date": "2026-09-30",
+          "value": 25
+        },
+        {
+          "month": "2026-10",
+          "date": "2026-10-31",
+          "value": 22
+        },
+        {
+          "month": "2026-11",
+          "date": "2026-11-30",
+          "value": 21
+        }
+      ],
+      "basis": "Cypress"
+    },
+    "days_pending": {
+      "value": null,
+      "as_of": null,
+      "previous_year": null,
+      "yoy_percent": null,
+      "yoy_difference": null,
+      "history": [],
+      "basis": "Cypress"
+    },
+    "price_cuts": {
+      "value": 29.9791,
+      "as_of": "2026-11-30",
+      "previous_year": 20.9368,
+      "yoy_percent": 43.189,
+      "yoy_difference": 9.042,
+      "history": [
+        {
+          "month": "2025-12",
+          "date": "2025-12-31",
+          "value": 17.4799
+        },
+        {
+          "month": "2026-01",
+          "date": "2026-01-31",
+          "value": 14.2217
+        },
+        {
+          "month": "2026-02",
+          "date": "2026-02-28",
+          "value": 16.5074
+        },
+        {
+          "month": "2026-03",
+          "date": "2026-03-31",
+          "value": 19.9022
+        },
+        {
+          "month": "2026-04",
+          "date": "2026-04-30",
+          "value": 18.4904
+        },
+        {
+          "month": "2026-05",
+          "date": "2026-05-31",
+          "value": 19.7598
+        },
+        {
+          "month": "2026-06",
+          "date": "2026-06-30",
+          "value": 16.9347
+        },
+        {
+          "month": "2026-07",
+          "date": "2026-07-31",
+          "value": 23.8763
+        },
+        {
+          "month": "2026-08",
+          "date": "2026-08-31",
+          "value": 27.0311
+        },
+        {
+          "month": "2026-09",
+          "date": "2026-09-30",
+          "value": 33.0505
+        },
+        {
+          "month": "2026-10",
+          "date": "2026-10-31",
+          "value": 30.6193
+        },
+        {
+          "month": "2026-11",
+          "date": "2026-11-30",
+          "value": 29.9791
+        }
+      ],
+      "basis": "Cypress"
+    },
+    "sale_price": {
+      "value": 935000,
+      "as_of": "2026-10-31",
+      "previous_year": null,
+      "yoy_percent": null,
+      "yoy_difference": null,
+      "history": [
+        {
+          "month": "2025-12",
+          "date": "2025-12-31",
+          "value": null
+        },
+        {
+          "month": "2026-01",
+          "date": "2026-01-31",
+          "value": null
+        },
+        {
+          "month": "2026-02",
+          "date": "2026-02-28",
+          "value": 971000
+        },
+        {
+          "month": "2026-03",
+          "date": "2026-03-31",
+          "value": 1150000
+        },
+        {
+          "month": "2026-04",
+          "date": "2026-04-30",
+          "value": 950000
+        },
+        {
+          "month": "2026-05",
+          "date": "2026-05-31",
+          "value": 1112500
+        },
+        {
+          "month": "2026-06",
+          "date": "2026-06-30",
+          "value": 1000000
+        },
+        {
+          "month": "2026-07",
+          "date": "2026-07-31",
+          "value": 990000
+        },
+        {
+          "month": "2026-08",
+          "date": "2026-08-31",
+          "value": 907500
+        },
+        {
+          "month": "2026-09",
+          "date": "2026-09-30",
+          "value": 987500
+        },
+        {
+          "month": "2026-10",
+          "date": "2026-10-31",
+          "value": 935000
+        },
+        {
+          "month": "2026-11",
+          "date": null,
+          "value": null
+        }
+      ],
+      "basis": "Cypress"
+    },
+    "sale_to_list": {
+      "value": null,
+      "as_of": null,
+      "previous_year": null,
+      "yoy_percent": null,
+      "yoy_difference": null,
+      "history": [],
+      "basis": "Cypress"
+    },
+    "sfr": {
+      "value": 1096594.5397189928,
+      "as_of": "2026-11-30",
+      "previous_year": 1058090.7142656532,
+      "yoy_percent": 3.639,
+      "yoy_difference": 38503.825,
+      "history": [
+        {
+          "month": "2025-12",
+          "date": "2025-12-31",
+          "value": 1066426.775840203
+        },
+        {
+          "month": "2026-01",
+          "date": "2026-01-31",
+          "value": 1073009.104123764
+        },
+        {
+          "month": "2026-02",
+          "date": "2026-02-28",
+          "value": 1078961.395926914
+        },
+        {
+          "month": "2026-03",
+          "date": "2026-03-31",
+          "value": 1082895.6946068208
+        },
+        {
+          "month": "2026-04",
+          "date": "2026-04-30",
+          "value": 1084116.8920606708
+        },
+        {
+          "month": "2026-05",
+          "date": "2026-05-31",
+          "value": 1084584.1936474561
+        },
+        {
+          "month": "2026-06",
+          "date": "2026-06-30",
+          "value": 1083674.5177714636
+        },
+        {
+          "month": "2026-07",
+          "date": "2026-07-31",
+          "value": 1086229.7505729462
+        },
+        {
+          "month": "2026-08",
+          "date": "2026-08-31",
+          "value": 1089713.9729221573
+        },
+        {
+          "month": "2026-09",
+          "date": "2026-09-30",
+          "value": 1093719.9488300723
+        },
+        {
+          "month": "2026-10",
+          "date": "2026-10-31",
+          "value": 1095856.952742174
+        },
+        {
+          "month": "2026-11",
+          "date": "2026-11-30",
+          "value": 1096594.5397189928
+        }
+      ],
+      "basis": "Cypress"
+    },
+    "condo": {
+      "value": 711338.7260576217,
+      "as_of": "2026-11-30",
+      "previous_year": 713325.639920415,
+      "yoy_percent": -0.279,
+      "yoy_difference": -1986.914,
+      "history": [
+        {
+          "month": "2025-12",
+          "date": "2025-12-31",
+          "value": 713818.5317229232
+        },
+        {
+          "month": "2026-01",
+          "date": "2026-01-31",
+          "value": 715342.4618187953
+        },
+        {
+          "month": "2026-02",
+          "date": "2026-02-28",
+          "value": 717708.6158745975
+        },
+        {
+          "month": "2026-03",
+          "date": "2026-03-31",
+          "value": 719119.3135062145
+        },
+        {
+          "month": "2026-04",
+          "date": "2026-04-30",
+          "value": 718191.8504940118
+        },
+        {
+          "month": "2026-05",
+          "date": "2026-05-31",
+          "value": 716727.8479224732
+        },
+        {
+          "month": "2026-06",
+          "date": "2026-06-30",
+          "value": 715061.5037200991
+        },
+        {
+          "month": "2026-07",
+          "date": "2026-07-31",
+          "value": 714955.4165009627
+        },
+        {
+          "month": "2026-08",
+          "date": "2026-08-31",
+          "value": 714701.98725799
+        },
+        {
+          "month": "2026-09",
+          "date": "2026-09-30",
+          "value": 714712.7985813571
+        },
+        {
+          "month": "2026-10",
+          "date": "2026-10-31",
+          "value": 712968.2786978194
+        },
+        {
+          "month": "2026-11",
+          "date": "2026-11-30",
+          "value": 711338.7260576217
+        }
+      ],
+      "basis": "Cypress"
+    }
+  },
+  "trend": [
+    {
+      "month": "2025-12",
+      "zhvi": 1035742.5648463522,
+      "zori": 2948.1753940297717,
+      "mlp": 937233,
+      "inventory": 55,
+      "new_listings": 18,
+      "pending": 21,
+      "days_pending": null,
+      "price_cuts": 17.4799,
+      "sale_price": null,
+      "sale_to_list": null,
+      "sfr": 1066426.775840203,
+      "condo": 713818.5317229232
+    },
+    {
+      "month": "2026-01",
+      "zhvi": 1042018.802090689,
+      "zori": 2919.1186907691035,
+      "mlp": 970566,
+      "inventory": 50,
+      "new_listings": 18,
+      "pending": 19,
+      "days_pending": null,
+      "price_cuts": 14.2217,
+      "sale_price": null,
+      "sale_to_list": null,
+      "sfr": 1073009.104123764,
+      "condo": 715342.4618187953
+    },
+    {
+      "month": "2026-02",
+      "zhvi": 1047710.6674850933,
+      "zori": 2933.7407428797865,
+      "mlp": 991398,
+      "inventory": 48,
+      "new_listings": 20,
+      "pending": 18,
+      "days_pending": null,
+      "price_cuts": 16.5074,
+      "sale_price": 971000,
+      "sale_to_list": null,
+      "sfr": 1078961.395926914,
+      "condo": 717708.6158745975
+    },
+    {
+      "month": "2026-03",
+      "zhvi": 1051412.4005675863,
+      "zori": 2928.442044318163,
+      "mlp": 1024665,
+      "inventory": 53,
+      "new_listings": 27,
+      "pending": 20,
+      "days_pending": null,
+      "price_cuts": 19.9022,
+      "sale_price": 1150000,
+      "sale_to_list": null,
+      "sfr": 1082895.6946068208,
+      "condo": 719119.3135062145
+    },
+    {
+      "month": "2026-04",
+      "zhvi": 1052486.6272984894,
+      "zori": 2930.8334166341265,
+      "mlp": 1057995,
+      "inventory": 61,
+      "new_listings": 32,
+      "pending": 24,
+      "days_pending": null,
+      "price_cuts": 18.4904,
+      "sale_price": 950000,
+      "sale_to_list": null,
+      "sfr": 1084116.8920606708,
+      "condo": 718191.8504940118
+    },
+    {
+      "month": "2026-05",
+      "zhvi": 1052848.3169400857,
+      "zori": 2935.778222321573,
+      "mlp": 1102163,
+      "inventory": 69,
+      "new_listings": 34,
+      "pending": 28,
+      "days_pending": null,
+      "price_cuts": 19.7598,
+      "sale_price": 1112500,
+      "sale_to_list": null,
+      "sfr": 1084584.1936474561,
+      "condo": 716727.8479224732
+    },
+    {
+      "month": "2026-06",
+      "zhvi": 1051894.608972499,
+      "zori": 2951.993270610278,
+      "mlp": 1102997,
+      "inventory": 77,
+      "new_listings": 36,
+      "pending": 30,
+      "days_pending": null,
+      "price_cuts": 16.9347,
+      "sale_price": 1000000,
+      "sale_to_list": null,
+      "sfr": 1083674.5177714636,
+      "condo": 715061.5037200991
+    },
+    {
+      "month": "2026-07",
+      "zhvi": 1054266.7489190898,
+      "zori": 2985.545403095564,
+      "mlp": 1065333,
+      "inventory": 77,
+      "new_listings": 32,
+      "pending": 29,
+      "days_pending": null,
+      "price_cuts": 23.8763,
+      "sale_price": 990000,
+      "sale_to_list": null,
+      "sfr": 1086229.7505729462,
+      "condo": 714955.4165009627
+    },
+    {
+      "month": "2026-08",
+      "zhvi": 1057531.9291527949,
+      "zori": 3001.3865047245317,
+      "mlp": 1028667,
+      "inventory": 82,
+      "new_listings": 34,
+      "pending": 27,
+      "days_pending": null,
+      "price_cuts": 27.0311,
+      "sale_price": 907500,
+      "sale_to_list": null,
+      "sfr": 1089713.9729221573,
+      "condo": 714701.98725799
+    },
+    {
+      "month": "2026-09",
+      "zhvi": 1061389.0179812063,
+      "zori": 3029.6937425714623,
+      "mlp": 987167,
+      "inventory": 83,
+      "new_listings": 29,
+      "pending": 25,
+      "days_pending": null,
+      "price_cuts": 33.0505,
+      "sale_price": 987500,
+      "sale_to_list": null,
+      "sfr": 1093719.9488300723,
+      "condo": 714712.7985813571
+    },
+    {
+      "month": "2026-10",
+      "zhvi": 1063468.5665803086,
+      "zori": 3048.885686591948,
+      "mlp": 1007833,
+      "inventory": 85,
+      "new_listings": 28,
+      "pending": 22,
+      "days_pending": null,
+      "price_cuts": 30.6193,
+      "sale_price": 935000,
+      "sale_to_list": null,
+      "sfr": 1095856.952742174,
+      "condo": 712968.2786978194
+    },
+    {
+      "month": "2026-11",
+      "zhvi": 1064237.1014995498,
+      "zori": 3031.354700854701,
+      "mlp": 1024500,
+      "inventory": 79,
+      "new_listings": 23,
+      "pending": 21,
+      "days_pending": null,
+      "price_cuts": 29.9791,
+      "sale_price": null,
+      "sale_to_list": null,
+      "sfr": 1096594.5397189928,
+      "condo": 711338.7260576217
+    }
+  ],
+  "charts": [
+    {
+      "id": "price-trend",
+      "title": "Cypress home values and prices",
+      "type": "line",
+      "x": {
+        "field": "month",
+        "label": "Month"
+      },
+      "y": {
+        "label": "US dollars",
+        "format": "currency"
+      },
+      "series": [
+        {
+          "field": "zhvi",
+          "label": "Typical home value (Zillow ZHVI)",
+          "unit": "USD"
+        },
+        {
+          "field": "mlp",
+          "label": "Median list price (Zillow)",
+          "unit": "USD"
+        },
+        {
+          "field": "sale_price",
+          "label": "Median sale price (Zillow)",
+          "unit": "USD"
+        }
+      ],
+      "data": [
+        {
+          "month": "2025-12",
+          "zhvi": 1035742.5648463522,
+          "mlp": 937233,
+          "sale_price": null
+        },
+        {
+          "month": "2026-01",
+          "zhvi": 1042018.802090689,
+          "mlp": 970566,
+          "sale_price": null
+        },
+        {
+          "month": "2026-02",
+          "zhvi": 1047710.6674850933,
+          "mlp": 991398,
+          "sale_price": 971000
+        },
+        {
+          "month": "2026-03",
+          "zhvi": 1051412.4005675863,
+          "mlp": 1024665,
+          "sale_price": 1150000
+        },
+        {
+          "month": "2026-04",
+          "zhvi": 1052486.6272984894,
+          "mlp": 1057995,
+          "sale_price": 950000
+        },
+        {
+          "month": "2026-05",
+          "zhvi": 1052848.3169400857,
+          "mlp": 1102163,
+          "sale_price": 1112500
+        },
+        {
+          "month": "2026-06",
+          "zhvi": 1051894.608972499,
+          "mlp": 1102997,
+          "sale_price": 1000000
+        },
+        {
+          "month": "2026-07",
+          "zhvi": 1054266.7489190898,
+          "mlp": 1065333,
+          "sale_price": 990000
+        },
+        {
+          "month": "2026-08",
+          "zhvi": 1057531.9291527949,
+          "mlp": 1028667,
+          "sale_price": 907500
+        },
+        {
+          "month": "2026-09",
+          "zhvi": 1061389.0179812063,
+          "mlp": 987167,
+          "sale_price": 987500
+        },
+        {
+          "month": "2026-10",
+          "zhvi": 1063468.5665803086,
+          "mlp": 1007833,
+          "sale_price": 935000
+        },
+        {
+          "month": "2026-11",
+          "zhvi": 1064237.1014995498,
+          "mlp": 1024500,
+          "sale_price": null
+        }
+      ],
+      "attribution": "Data Provided by Zillow Group."
+    },
+    {
+      "id": "listing-trend",
+      "title": "Cypress for-sale inventory and new listings",
+      "type": "bar",
+      "x": {
+        "field": "month",
+        "label": "Month"
+      },
+      "y": {
+        "label": "Number of listings"
+      },
+      "series": [
+        {
+          "field": "inventory",
+          "label": "For-sale inventory (Zillow)",
+          "unit": "listings"
+        },
+        {
+          "field": "new_listings",
+          "label": "New listings (Zillow)",
+          "unit": "listings"
+        }
+      ],
+      "data": [
+        {
+          "month": "2025-12",
+          "inventory": 55,
+          "new_listings": 18
+        },
+        {
+          "month": "2026-01",
+          "inventory": 50,
+          "new_listings": 18
+        },
+        {
+          "month": "2026-02",
+          "inventory": 48,
+          "new_listings": 20
+        },
+        {
+          "month": "2026-03",
+          "inventory": 53,
+          "new_listings": 27
+        },
+        {
+          "month": "2026-04",
+          "inventory": 61,
+          "new_listings": 32
+        },
+        {
+          "month": "2026-05",
+          "inventory": 69,
+          "new_listings": 34
+        },
+        {
+          "month": "2026-06",
+          "inventory": 77,
+          "new_listings": 36
+        },
+        {
+          "month": "2026-07",
+          "inventory": 77,
+          "new_listings": 32
+        },
+        {
+          "month": "2026-08",
+          "inventory": 82,
+          "new_listings": 34
+        },
+        {
+          "month": "2026-09",
+          "inventory": 83,
+          "new_listings": 29
+        },
+        {
+          "month": "2026-10",
+          "inventory": 85,
+          "new_listings": 28
+        },
+        {
+          "month": "2026-11",
+          "inventory": 79,
+          "new_listings": 23
+        }
+      ],
+      "attribution": "Data Provided by Zillow Group."
+    }
+  ],
+  "comparisons": [
+    {
+      "name": "Cypress",
+      "metrics": {
+        "zhvi": {
+          "value": 1064237.1014995498,
+          "as_of": "2026-11-30",
+          "previous_year": 1027845.1384294359,
+          "yoy_percent": 3.541,
+          "yoy_difference": 36391.963,
+          "history": [
+            {
+              "month": "2025-12",
+              "date": "2025-12-31",
+              "value": 1035742.5648463522
+            },
+            {
+              "month": "2026-01",
+              "date": "2026-01-31",
+              "value": 1042018.802090689
+            },
+            {
+              "month": "2026-02",
+              "date": "2026-02-28",
+              "value": 1047710.6674850933
+            },
+            {
+              "month": "2026-03",
+              "date": "2026-03-31",
+              "value": 1051412.4005675863
+            },
+            {
+              "month": "2026-04",
+              "date": "2026-04-30",
+              "value": 1052486.6272984894
+            },
+            {
+              "month": "2026-05",
+              "date": "2026-05-31",
+              "value": 1052848.3169400857
+            },
+            {
+              "month": "2026-06",
+              "date": "2026-06-30",
+              "value": 1051894.608972499
+            },
+            {
+              "month": "2026-07",
+              "date": "2026-07-31",
+              "value": 1054266.7489190898
+            },
+            {
+              "month": "2026-08",
+              "date": "2026-08-31",
+              "value": 1057531.9291527949
+            },
+            {
+              "month": "2026-09",
+              "date": "2026-09-30",
+              "value": 1061389.0179812063
+            },
+            {
+              "month": "2026-10",
+              "date": "2026-10-31",
+              "value": 1063468.5665803086
+            },
+            {
+              "month": "2026-11",
+              "date": "2026-11-30",
+              "value": 1064237.1014995498
+            }
+          ],
+          "basis": "Cypress"
+        },
+        "zori": {
+          "value": 3031.354700854701,
+          "as_of": "2026-11-30",
+          "previous_year": 2928.340776438951,
+          "yoy_percent": 3.518,
+          "yoy_difference": 103.014,
+          "history": [
+            {
+              "month": "2025-12",
+              "date": "2025-12-31",
+              "value": 2948.1753940297717
+            },
+            {
+              "month": "2026-01",
+              "date": "2026-01-31",
+              "value": 2919.1186907691035
+            },
+            {
+              "month": "2026-02",
+              "date": "2026-02-28",
+              "value": 2933.7407428797865
+            },
+            {
+              "month": "2026-03",
+              "date": "2026-03-31",
+              "value": 2928.442044318163
+            },
+            {
+              "month": "2026-04",
+              "date": "2026-04-30",
+              "value": 2930.8334166341265
+            },
+            {
+              "month": "2026-05",
+              "date": "2026-05-31",
+              "value": 2935.778222321573
+            },
+            {
+              "month": "2026-06",
+              "date": "2026-06-30",
+              "value": 2951.993270610278
+            },
+            {
+              "month": "2026-07",
+              "date": "2026-07-31",
+              "value": 2985.545403095564
+            },
+            {
+              "month": "2026-08",
+              "date": "2026-08-31",
+              "value": 3001.3865047245317
+            },
+            {
+              "month": "2026-09",
+              "date": "2026-09-30",
+              "value": 3029.6937425714623
+            },
+            {
+              "month": "2026-10",
+              "date": "2026-10-31",
+              "value": 3048.885686591948
+            },
+            {
+              "month": "2026-11",
+              "date": "2026-11-30",
+              "value": 3031.354700854701
+            }
+          ],
+          "basis": "Cypress"
+        },
+        "mlp": {
+          "value": 1024500,
+          "as_of": "2026-11-30",
+          "previous_year": 923166,
+          "yoy_percent": 10.977,
+          "yoy_difference": 101334,
+          "history": [
+            {
+              "month": "2025-12",
+              "date": "2025-12-31",
+              "value": 937233
+            },
+            {
+              "month": "2026-01",
+              "date": "2026-01-31",
+              "value": 970566
+            },
+            {
+              "month": "2026-02",
+              "date": "2026-02-28",
+              "value": 991398
+            },
+            {
+              "month": "2026-03",
+              "date": "2026-03-31",
+              "value": 1024665
+            },
+            {
+              "month": "2026-04",
+              "date": "2026-04-30",
+              "value": 1057995
+            },
+            {
+              "month": "2026-05",
+              "date": "2026-05-31",
+              "value": 1102163
+            },
+            {
+              "month": "2026-06",
+              "date": "2026-06-30",
+              "value": 1102997
+            },
+            {
+              "month": "2026-07",
+              "date": "2026-07-31",
+              "value": 1065333
+            },
+            {
+              "month": "2026-08",
+              "date": "2026-08-31",
+              "value": 1028667
+            },
+            {
+              "month": "2026-09",
+              "date": "2026-09-30",
+              "value": 987167
+            },
+            {
+              "month": "2026-10",
+              "date": "2026-10-31",
+              "value": 1007833
+            },
+            {
+              "month": "2026-11",
+              "date": "2026-11-30",
+              "value": 1024500
+            }
+          ],
+          "basis": "Cypress"
+        },
+        "inventory": {
+          "value": 79,
+          "as_of": "2026-11-30",
+          "previous_year": 66,
+          "yoy_percent": 19.697,
+          "yoy_difference": 13,
+          "history": [
+            {
+              "month": "2025-12",
+              "date": "2025-12-31",
+              "value": 55
+            },
+            {
+              "month": "2026-01",
+              "date": "2026-01-31",
+              "value": 50
+            },
+            {
+              "month": "2026-02",
+              "date": "2026-02-28",
+              "value": 48
+            },
+            {
+              "month": "2026-03",
+              "date": "2026-03-31",
+              "value": 53
+            },
+            {
+              "month": "2026-04",
+              "date": "2026-04-30",
+              "value": 61
+            },
+            {
+              "month": "2026-05",
+              "date": "2026-05-31",
+              "value": 69
+            },
+            {
+              "month": "2026-06",
+              "date": "2026-06-30",
+              "value": 77
+            },
+            {
+              "month": "2026-07",
+              "date": "2026-07-31",
+              "value": 77
+            },
+            {
+              "month": "2026-08",
+              "date": "2026-08-31",
+              "value": 82
+            },
+            {
+              "month": "2026-09",
+              "date": "2026-09-30",
+              "value": 83
+            },
+            {
+              "month": "2026-10",
+              "date": "2026-10-31",
+              "value": 85
+            },
+            {
+              "month": "2026-11",
+              "date": "2026-11-30",
+              "value": 79
+            }
+          ],
+          "basis": "Cypress"
+        },
+        "new_listings": {
+          "value": 23,
+          "as_of": "2026-11-30",
+          "previous_year": 23,
+          "yoy_percent": 0.0,
+          "yoy_difference": 0,
+          "history": [
+            {
+              "month": "2025-12",
+              "date": "2025-12-31",
+              "value": 18
+            },
+            {
+              "month": "2026-01",
+              "date": "2026-01-31",
+              "value": 18
+            },
+            {
+              "month": "2026-02",
+              "date": "2026-02-28",
+              "value": 20
+            },
+            {
+              "month": "2026-03",
+              "date": "2026-03-31",
+              "value": 27
+            },
+            {
+              "month": "2026-04",
+              "date": "2026-04-30",
+              "value": 32
+            },
+            {
+              "month": "2026-05",
+              "date": "2026-05-31",
+              "value": 34
+            },
+            {
+              "month": "2026-06",
+              "date": "2026-06-30",
+              "value": 36
+            },
+            {
+              "month": "2026-07",
+              "date": "2026-07-31",
+              "value": 32
+            },
+            {
+              "month": "2026-08",
+              "date": "2026-08-31",
+              "value": 34
+            },
+            {
+              "month": "2026-09",
+              "date": "2026-09-30",
+              "value": 29
+            },
+            {
+              "month": "2026-10",
+              "date": "2026-10-31",
+              "value": 28
+            },
+            {
+              "month": "2026-11",
+              "date": "2026-11-30",
+              "value": 23
+            }
+          ],
+          "basis": "Cypress"
+        },
+        "pending": {
+          "value": 21,
+          "as_of": "2026-11-30",
+          "previous_year": 25,
+          "yoy_percent": -16.0,
+          "yoy_difference": -4,
+          "history": [
+            {
+              "month": "2025-12",
+              "date": "2025-12-31",
+              "value": 21
+            },
+            {
+              "month": "2026-01",
+              "date": "2026-01-31",
+              "value": 19
+            },
+            {
+              "month": "2026-02",
+              "date": "2026-02-28",
+              "value": 18
+            },
+            {
+              "month": "2026-03",
+              "date": "2026-03-31",
+              "value": 20
+            },
+            {
+              "month": "2026-04",
+              "date": "2026-04-30",
+              "value": 24
+            },
+            {
+              "month": "2026-05",
+              "date": "2026-05-31",
+              "value": 28
+            },
+            {
+              "month": "2026-06",
+              "date": "2026-06-30",
+              "value": 30
+            },
+            {
+              "month": "2026-07",
+              "date": "2026-07-31",
+              "value": 29
+            },
+            {
+              "month": "2026-08",
+              "date": "2026-08-31",
+              "value": 27
+            },
+            {
+              "month": "2026-09",
+              "date": "2026-09-30",
+              "value": 25
+            },
+            {
+              "month": "2026-10",
+              "date": "2026-10-31",
+              "value": 22
+            },
+            {
+              "month": "2026-11",
+              "date": "2026-11-30",
+              "value": 21
+            }
+          ],
+          "basis": "Cypress"
+        },
+        "days_pending": {
+          "value": null,
+          "as_of": null,
+          "previous_year": null,
+          "yoy_percent": null,
+          "yoy_difference": null,
+          "history": [],
+          "basis": "Cypress"
+        },
+        "price_cuts": {
+          "value": 29.9791,
+          "as_of": "2026-11-30",
+          "previous_year": 20.9368,
+          "yoy_percent": 43.189,
+          "yoy_difference": 9.042,
+          "history": [
+            {
+              "month": "2025-12",
+              "date": "2025-12-31",
+              "value": 17.4799
+            },
+            {
+              "month": "2026-01",
+              "date": "2026-01-31",
+              "value": 14.2217
+            },
+            {
+              "month": "2026-02",
+              "date": "2026-02-28",
+              "value": 16.5074
+            },
+            {
+              "month": "2026-03",
+              "date": "2026-03-31",
+              "value": 19.9022
+            },
+            {
+              "month": "2026-04",
+              "date": "2026-04-30",
+              "value": 18.4904
+            },
+            {
+              "month": "2026-05",
+              "date": "2026-05-31",
+              "value": 19.7598
+            },
+            {
+              "month": "2026-06",
+              "date": "2026-06-30",
+              "value": 16.9347
+            },
+            {
+              "month": "2026-07",
+              "date": "2026-07-31",
+              "value": 23.8763
+            },
+            {
+              "month": "2026-08",
+              "date": "2026-08-31",
+              "value": 27.0311
+            },
+            {
+              "month": "2026-09",
+              "date": "2026-09-30",
+              "value": 33.0505
+            },
+            {
+              "month": "2026-10",
+              "date": "2026-10-31",
+              "value": 30.6193
+            },
+            {
+              "month": "2026-11",
+              "date": "2026-11-30",
+              "value": 29.9791
+            }
+          ],
+          "basis": "Cypress"
+        },
+        "sale_price": {
+          "value": 935000,
+          "as_of": "2026-10-31",
+          "previous_year": null,
+          "yoy_percent": null,
+          "yoy_difference": null,
+          "history": [
+            {
+              "month": "2025-12",
+              "date": "2025-12-31",
+              "value": null
+            },
+            {
+              "month": "2026-01",
+              "date": "2026-01-31",
+              "value": null
+            },
+            {
+              "month": "2026-02",
+              "date": "2026-02-28",
+              "value": 971000
+            },
+            {
+              "month": "2026-03",
+              "date": "2026-03-31",
+              "value": 1150000
+            },
+            {
+              "month": "2026-04",
+              "date": "2026-04-30",
+              "value": 950000
+            },
+            {
+              "month": "2026-05",
+              "date": "2026-05-31",
+              "value": 1112500
+            },
+            {
+              "month": "2026-06",
+              "date": "2026-06-30",
+              "value": 1000000
+            },
+            {
+              "month": "2026-07",
+              "date": "2026-07-31",
+              "value": 990000
+            },
+            {
+              "month": "2026-08",
+              "date": "2026-08-31",
+              "value": 907500
+            },
+            {
+              "month": "2026-09",
+              "date": "2026-09-30",
+              "value": 987500
+            },
+            {
+              "month": "2026-10",
+              "date": "2026-10-31",
+              "value": 935000
+            },
+            {
+              "month": "2026-11",
+              "date": null,
+              "value": null
+            }
+          ],
+          "basis": "Cypress"
+        },
+        "sale_to_list": {
+          "value": null,
+          "as_of": null,
+          "previous_year": null,
+          "yoy_percent": null,
+          "yoy_difference": null,
+          "history": [],
+          "basis": "Cypress"
+        },
+        "sfr": {
+          "value": 1096594.5397189928,
+          "as_of": "2026-11-30",
+          "previous_year": 1058090.7142656532,
+          "yoy_percent": 3.639,
+          "yoy_difference": 38503.825,
+          "history": [
+            {
+              "month": "2025-12",
+              "date": "2025-12-31",
+              "value": 1066426.775840203
+            },
+            {
+              "month": "2026-01",
+              "date": "2026-01-31",
+              "value": 1073009.104123764
+            },
+            {
+              "month": "2026-02",
+              "date": "2026-02-28",
+              "value": 1078961.395926914
+            },
+            {
+              "month": "2026-03",
+              "date": "2026-03-31",
+              "value": 1082895.6946068208
+            },
+            {
+              "month": "2026-04",
+              "date": "2026-04-30",
+              "value": 1084116.8920606708
+            },
+            {
+              "month": "2026-05",
+              "date": "2026-05-31",
+              "value": 1084584.1936474561
+            },
+            {
+              "month": "2026-06",
+              "date": "2026-06-30",
+              "value": 1083674.5177714636
+            },
+            {
+              "month": "2026-07",
+              "date": "2026-07-31",
+              "value": 1086229.7505729462
+            },
+            {
+              "month": "2026-08",
+              "date": "2026-08-31",
+              "value": 1089713.9729221573
+            },
+            {
+              "month": "2026-09",
+              "date": "2026-09-30",
+              "value": 1093719.9488300723
+            },
+            {
+              "month": "2026-10",
+              "date": "2026-10-31",
+              "value": 1095856.952742174
+            },
+            {
+              "month": "2026-11",
+              "date": "2026-11-30",
+              "value": 1096594.5397189928
+            }
+          ],
+          "basis": "Cypress"
+        },
+        "condo": {
+          "value": 711338.7260576217,
+          "as_of": "2026-11-30",
+          "previous_year": 713325.639920415,
+          "yoy_percent": -0.279,
+          "yoy_difference": -1986.914,
+          "history": [
+            {
+              "month": "2025-12",
+              "date": "2025-12-31",
+              "value": 713818.5317229232
+            },
+            {
+              "month": "2026-01",
+              "date": "2026-01-31",
+              "value": 715342.4618187953
+            },
+            {
+              "month": "2026-02",
+              "date": "2026-02-28",
+              "value": 717708.6158745975
+            },
+            {
+              "month": "2026-03",
+              "date": "2026-03-31",
+              "value": 719119.3135062145
+            },
+            {
+              "month": "2026-04",
+              "date": "2026-04-30",
+              "value": 718191.8504940118
+            },
+            {
+              "month": "2026-05",
+              "date": "2026-05-31",
+              "value": 716727.8479224732
+            },
+            {
+              "month": "2026-06",
+              "date": "2026-06-30",
+              "value": 715061.5037200991
+            },
+            {
+              "month": "2026-07",
+              "date": "2026-07-31",
+              "value": 714955.4165009627
+            },
+            {
+              "month": "2026-08",
+              "date": "2026-08-31",
+              "value": 714701.98725799
+            },
+            {
+              "month": "2026-09",
+              "date": "2026-09-30",
+              "value": 714712.7985813571
+            },
+            {
+              "month": "2026-10",
+              "date": "2026-10-31",
+              "value": 712968.2786978194
+            },
+            {
+              "month": "2026-11",
+              "date": "2026-11-30",
+              "value": 711338.7260576217
+            }
+          ],
+          "basis": "Cypress"
+        }
+      }
+    },
+    {
+      "name": "Orange County",
+      "metrics": {
+        "zhvi": {
+          "value": 1170365.0050305815,
+          "as_of": "2026-11-30",
+          "previous_year": 1138011.0295741481,
+          "yoy_percent": 2.843,
+          "yoy_difference": 32353.975,
+          "history": [
+            {
+              "month": "2025-12",
+              "date": "2025-12-31",
+              "value": 1143730.0681193166
+            },
+            {
+              "month": "2026-01",
+              "date": "2026-01-31",
+              "value": 1149094.0924593126
+            },
+            {
+              "month": "2026-02",
+              "date": "2026-02-28",
+              "value": 1154498.457263265
+            },
+            {
+              "month": "2026-03",
+              "date": "2026-03-31",
+              "value": 1158831.484431044
+            },
+            {
+              "month": "2026-04",
+              "date": "2026-04-30",
+              "value": 1160453.170320357
+            },
+            {
+              "month": "2026-05",
+              "date": "2026-05-31",
+              "value": 1161190.995599639
+            },
+            {
+              "month": "2026-06",
+              "date": "2026-06-30",
+              "value": 1161082.2278036822
+            },
+            {
+              "month": "2026-07",
+              "date": "2026-07-31",
+              "value": 1162847.6223347166
+            },
+            {
+              "month": "2026-08",
+              "date": "2026-08-31",
+              "value": 1165754.1235705556
+            },
+            {
+              "month": "2026-09",
+              "date": "2026-09-30",
+              "value": 1168594.491168449
+            },
+            {
+              "month": "2026-10",
+              "date": "2026-10-31",
+              "value": 1170081.8889459597
+            },
+            {
+              "month": "2026-11",
+              "date": "2026-11-30",
+              "value": 1170365.0050305815
+            }
+          ]
+        },
+        "zori": {
+          "value": 3232.982614676188,
+          "as_of": "2026-11-30",
+          "previous_year": 3112.8013885496257,
+          "yoy_percent": 3.861,
+          "yoy_difference": 120.181,
+          "history": [
+            {
+              "month": "2025-12",
+              "date": "2025-12-31",
+              "value": 3111.8544969313994
+            },
+            {
+              "month": "2026-01",
+              "date": "2026-01-31",
+              "value": 3117.4328422259837
+            },
+            {
+              "month": "2026-02",
+              "date": "2026-02-28",
+              "value": 3124.7774930961364
+            },
+            {
+              "month": "2026-03",
+              "date": "2026-03-31",
+              "value": 3137.1124547977493
+            },
+            {
+              "month": "2026-04",
+              "date": "2026-04-30",
+              "value": 3150.6558823101404
+            },
+            {
+              "month": "2026-05",
+              "date": "2026-05-31",
+              "value": 3162.867253389679
+            },
+            {
+              "month": "2026-06",
+              "date": "2026-06-30",
+              "value": 3173.267839049759
+            },
+            {
+              "month": "2026-07",
+              "date": "2026-07-31",
+              "value": 3184.9203394624215
+            },
+            {
+              "month": "2026-08",
+              "date": "2026-08-31",
+              "value": 3196.7875336276584
+            },
+            {
+              "month": "2026-09",
+              "date": "2026-09-30",
+              "value": 3212.4659913794007
+            },
+            {
+              "month": "2026-10",
+              "date": "2026-10-31",
+              "value": 3224.0903907852103
+            },
+            {
+              "month": "2026-11",
+              "date": "2026-11-30",
+              "value": 3232.982614676188
+            }
+          ]
+        },
+        "mlp": {
+          "value": 1192967,
+          "as_of": "2026-11-30",
+          "previous_year": 1269833,
+          "yoy_percent": -6.053,
+          "yoy_difference": -76866,
+          "history": [
+            {
+              "month": "2025-12",
+              "date": "2025-12-31",
+              "value": 1254800
+            },
+            {
+              "month": "2026-01",
+              "date": "2026-01-31",
+              "value": 1249467
+            },
+            {
+              "month": "2026-02",
+              "date": "2026-02-28",
+              "value": 1256467
+            },
+            {
+              "month": "2026-03",
+              "date": "2026-03-31",
+              "value": 1266167
+            },
+            {
+              "month": "2026-04",
+              "date": "2026-04-30",
+              "value": 1281500
+            },
+            {
+              "month": "2026-05",
+              "date": "2026-05-31",
+              "value": 1283000
+            },
+            {
+              "month": "2026-06",
+              "date": "2026-06-30",
+              "value": 1273333
+            },
+            {
+              "month": "2026-07",
+              "date": "2026-07-31",
+              "value": 1258250
+            },
+            {
+              "month": "2026-08",
+              "date": "2026-08-31",
+              "value": 1234917
+            },
+            {
+              "month": "2026-09",
+              "date": "2026-09-30",
+              "value": 1218217
+            },
+            {
+              "month": "2026-10",
+              "date": "2026-10-31",
+              "value": 1201300
+            },
+            {
+              "month": "2026-11",
+              "date": "2026-11-30",
+              "value": 1192967
+            }
+          ]
+        },
+        "inventory": {
+          "value": 6214,
+          "as_of": "2026-11-30",
+          "previous_year": 5882,
+          "yoy_percent": 5.644,
+          "yoy_difference": 332,
+          "history": [
+            {
+              "month": "2025-12",
+              "date": "2025-12-31",
+              "value": 5168
+            },
+            {
+              "month": "2026-01",
+              "date": "2026-01-31",
+              "value": 4674
+            },
+            {
+              "month": "2026-02",
+              "date": "2026-02-28",
+              "value": 4620
+            },
+            {
+              "month": "2026-03",
+              "date": "2026-03-31",
+              "value": 5079
+            },
+            {
+              "month": "2026-04",
+              "date": "2026-04-30",
+              "value": 5563
+            },
+            {
+              "month": "2026-05",
+              "date": "2026-05-31",
+              "value": 6042
+            },
+            {
+              "month": "2026-06",
+              "date": "2026-06-30",
+              "value": 6365
+            },
+            {
+              "month": "2026-07",
+              "date": "2026-07-31",
+              "value": 6625
+            },
+            {
+              "month": "2026-08",
+              "date": "2026-08-31",
+              "value": 6761
+            },
+            {
+              "month": "2026-09",
+              "date": "2026-09-30",
+              "value": 6738
+            },
+            {
+              "month": "2026-10",
+              "date": "2026-10-31",
+              "value": 6574
+            },
+            {
+              "month": "2026-11",
+              "date": "2026-11-30",
+              "value": 6214
+            }
+          ]
+        },
+        "new_listings": {
+          "value": 1593,
+          "as_of": "2026-11-30",
+          "previous_year": 1614,
+          "yoy_percent": -1.301,
+          "yoy_difference": -21,
+          "history": [
+            {
+              "month": "2025-12",
+              "date": "2025-12-31",
+              "value": 1316
+            },
+            {
+              "month": "2026-01",
+              "date": "2026-01-31",
+              "value": 1326
+            },
+            {
+              "month": "2026-02",
+              "date": "2026-02-28",
+              "value": 1564
+            },
+            {
+              "month": "2026-03",
+              "date": "2026-03-31",
+              "value": 2043
+            },
+            {
+              "month": "2026-04",
+              "date": "2026-04-30",
+              "value": 2258
+            },
+            {
+              "month": "2026-05",
+              "date": "2026-05-31",
+              "value": 2372
+            },
+            {
+              "month": "2026-06",
+              "date": "2026-06-30",
+              "value": 2375
+            },
+            {
+              "month": "2026-07",
+              "date": "2026-07-31",
+              "value": 2318
+            },
+            {
+              "month": "2026-08",
+              "date": "2026-08-31",
+              "value": 2228
+            },
+            {
+              "month": "2026-09",
+              "date": "2026-09-30",
+              "value": 2064
+            },
+            {
+              "month": "2026-10",
+              "date": "2026-10-31",
+              "value": 1870
+            },
+            {
+              "month": "2026-11",
+              "date": "2026-11-30",
+              "value": 1593
+            }
+          ]
+        },
+        "pending": {
+          "value": 1253,
+          "as_of": "2026-11-30",
+          "previous_year": 1570,
+          "yoy_percent": -20.191,
+          "yoy_difference": -317,
+          "history": [
+            {
+              "month": "2025-12",
+              "date": "2025-12-31",
+              "value": 1351
+            },
+            {
+              "month": "2026-01",
+              "date": "2026-01-31",
+              "value": 1225
+            },
+            {
+              "month": "2026-02",
+              "date": "2026-02-28",
+              "value": 1295
+            },
+            {
+              "month": "2026-03",
+              "date": "2026-03-31",
+              "value": 1522
+            },
+            {
+              "month": "2026-04",
+              "date": "2026-04-30",
+              "value": 1684
+            },
+            {
+              "month": "2026-05",
+              "date": "2026-05-31",
+              "value": 1784
+            },
+            {
+              "month": "2026-06",
+              "date": "2026-06-30",
+              "value": 1781
+            },
+            {
+              "month": "2026-07",
+              "date": "2026-07-31",
+              "value": 1738
+            },
+            {
+              "month": "2026-08",
+              "date": "2026-08-31",
+              "value": 1701
+            },
+            {
+              "month": "2026-09",
+              "date": "2026-09-30",
+              "value": 1610
+            },
+            {
+              "month": "2026-10",
+              "date": "2026-10-31",
+              "value": 1468
+            },
+            {
+              "month": "2026-11",
+              "date": "2026-11-30",
+              "value": 1253
+            }
+          ]
+        },
+        "days_pending": {
+          "value": 52,
+          "as_of": "2026-11-30",
+          "previous_year": 51,
+          "yoy_percent": 1.961,
+          "yoy_difference": 1,
+          "history": [
+            {
+              "month": "2025-12",
+              "date": "2025-12-31",
+              "value": 54
+            },
+            {
+              "month": "2026-01",
+              "date": "2026-01-31",
+              "value": 55
+            },
+            {
+              "month": "2026-02",
+              "date": "2026-02-28",
+              "value": 51
+            },
+            {
+              "month": "2026-03",
+              "date": "2026-03-31",
+              "value": 45
+            },
+            {
+              "month": "2026-04",
+              "date": "2026-04-30",
+              "value": 40
+            },
+            {
+              "month": "2026-05",
+              "date": "2026-05-31",
+              "value": 37
+            },
+            {
+              "month": "2026-06",
+              "date": "2026-06-30",
+              "value": 38
+            },
+            {
+              "month": "2026-07",
+              "date": "2026-07-31",
+              "value": 39
+            },
+            {
+              "month": "2026-08",
+              "date": "2026-08-31",
+              "value": 42
+            },
+            {
+              "month": "2026-09",
+              "date": "2026-09-30",
+              "value": 46
+            },
+            {
+              "month": "2026-10",
+              "date": "2026-10-31",
+              "value": 49
+            },
+            {
+              "month": "2026-11",
+              "date": "2026-11-30",
+              "value": 52
+            }
+          ]
+        },
+        "price_cuts": {
+          "value": 26.3955,
+          "as_of": "2026-11-30",
+          "previous_year": 23.0964,
+          "yoy_percent": 14.284,
+          "yoy_difference": 3.299,
+          "history": [
+            {
+              "month": "2025-12",
+              "date": "2025-12-31",
+              "value": 19.7353
+            },
+            {
+              "month": "2026-01",
+              "date": "2026-01-31",
+              "value": 17.5517
+            },
+            {
+              "month": "2026-02",
+              "date": "2026-02-28",
+              "value": 16.6571
+            },
+            {
+              "month": "2026-03",
+              "date": "2026-03-31",
+              "value": 18.3547
+            },
+            {
+              "month": "2026-04",
+              "date": "2026-04-30",
+              "value": 19.9457
+            },
+            {
+              "month": "2026-05",
+              "date": "2026-05-31",
+              "value": 21.8447
+            },
+            {
+              "month": "2026-06",
+              "date": "2026-06-30",
+              "value": 24.0264
+            },
+            {
+              "month": "2026-07",
+              "date": "2026-07-31",
+              "value": 25.3888
+            },
+            {
+              "month": "2026-08",
+              "date": "2026-08-31",
+              "value": 26.5708
+            },
+            {
+              "month": "2026-09",
+              "date": "2026-09-30",
+              "value": 27.5843
+            },
+            {
+              "month": "2026-10",
+              "date": "2026-10-31",
+              "value": 27.7443
+            },
+            {
+              "month": "2026-11",
+              "date": "2026-11-30",
+              "value": 26.3955
+            }
+          ]
+        },
+        "sale_price": {
+          "value": 1175000,
+          "as_of": "2026-10-31",
+          "previous_year": 1137000,
+          "yoy_percent": 3.342,
+          "yoy_difference": 38000,
+          "history": [
+            {
+              "month": "2025-12",
+              "date": "2025-12-31",
+              "value": 1100000
+            },
+            {
+              "month": "2026-01",
+              "date": "2026-01-31",
+              "value": 1127500
+            },
+            {
+              "month": "2026-02",
+              "date": "2026-02-28",
+              "value": 1150000
+            },
+            {
+              "month": "2026-03",
+              "date": "2026-03-31",
+              "value": 1200000
+            },
+            {
+              "month": "2026-04",
+              "date": "2026-04-30",
+              "value": 1180000
+            },
+            {
+              "month": "2026-05",
+              "date": "2026-05-31",
+              "value": 1200000
+            },
+            {
+              "month": "2026-06",
+              "date": "2026-06-30",
+              "value": 1200000
+            },
+            {
+              "month": "2026-07",
+              "date": "2026-07-31",
+              "value": 1170000
+            },
+            {
+              "month": "2026-08",
+              "date": "2026-08-31",
+              "value": 1150000
+            },
+            {
+              "month": "2026-09",
+              "date": "2026-09-30",
+              "value": 1170000
+            },
+            {
+              "month": "2026-10",
+              "date": "2026-10-31",
+              "value": 1175000
+            },
+            {
+              "month": "2026-11",
+              "date": null,
+              "value": null
+            }
+          ]
+        },
+        "sale_to_list": {
+          "value": 98.7191,
+          "as_of": "2026-10-31",
+          "previous_year": 98.9165,
+          "yoy_percent": -0.2,
+          "yoy_difference": -0.197,
+          "history": [
+            {
+              "month": "2025-12",
+              "date": "2025-12-31",
+              "value": 98.7856
+            },
+            {
+              "month": "2026-01",
+              "date": "2026-01-31",
+              "value": 98.6842
+            },
+            {
+              "month": "2026-02",
+              "date": "2026-02-28",
+              "value": 99.3589
+            },
+            {
+              "month": "2026-03",
+              "date": "2026-03-31",
+              "value": 100
+            },
+            {
+              "month": "2026-04",
+              "date": "2026-04-30",
+              "value": 100
+            },
+            {
+              "month": "2026-05",
+              "date": "2026-05-31",
+              "value": 100
+            },
+            {
+              "month": "2026-06",
+              "date": "2026-06-30",
+              "value": 99.7295
+            },
+            {
+              "month": "2026-07",
+              "date": "2026-07-31",
+              "value": 99.4826
+            },
+            {
+              "month": "2026-08",
+              "date": "2026-08-31",
+              "value": 99.3751
+            },
+            {
+              "month": "2026-09",
+              "date": "2026-09-30",
+              "value": 99.133
+            },
+            {
+              "month": "2026-10",
+              "date": "2026-10-31",
+              "value": 98.7191
+            },
+            {
+              "month": "2026-11",
+              "date": null,
+              "value": null
+            }
+          ]
+        },
+        "sfr": {
+          "value": null,
+          "as_of": null,
+          "previous_year": null,
+          "yoy_percent": null,
+          "yoy_difference": null,
+          "history": []
+        },
+        "condo": {
+          "value": null,
+          "as_of": null,
+          "previous_year": null,
+          "yoy_percent": null,
+          "yoy_difference": null,
+          "history": []
+        }
+      }
+    },
+    {
+      "name": "California",
+      "metrics": {
+        "zhvi": {
+          "value": 755511.9960223312,
+          "as_of": "2026-11-30",
+          "previous_year": 752220.2690880881,
+          "yoy_percent": 0.438,
+          "yoy_difference": 3291.727,
+          "history": [
+            {
+              "month": "2025-12",
+              "date": "2025-12-31",
+              "value": 754491.6604344452
+            },
+            {
+              "month": "2026-01",
+              "date": "2026-01-31",
+              "value": 755748.2065075998
+            },
+            {
+              "month": "2026-02",
+              "date": "2026-02-28",
+              "value": 756098.6235930746
+            },
+            {
+              "month": "2026-03",
+              "date": "2026-03-31",
+              "value": 755411.1643105518
+            },
+            {
+              "month": "2026-04",
+              "date": "2026-04-30",
+              "value": 754084.0947571704
+            },
+            {
+              "month": "2026-05",
+              "date": "2026-05-31",
+              "value": 752822.3336962843
+            },
+            {
+              "month": "2026-06",
+              "date": "2026-06-30",
+              "value": 751795.3131433291
+            },
+            {
+              "month": "2026-07",
+              "date": "2026-07-31",
+              "value": 752068.8988160682
+            },
+            {
+              "month": "2026-08",
+              "date": "2026-08-31",
+              "value": 753344.1347694293
+            },
+            {
+              "month": "2026-09",
+              "date": "2026-09-30",
+              "value": 754683.9534173282
+            },
+            {
+              "month": "2026-10",
+              "date": "2026-10-31",
+              "value": 755427.874296133
+            },
+            {
+              "month": "2026-11",
+              "date": "2026-11-30",
+              "value": 755511.9960223312
+            }
+          ]
+        },
+        "zori": {
+          "value": null,
+          "as_of": null,
+          "previous_year": null,
+          "yoy_percent": null,
+          "yoy_difference": null,
+          "history": []
+        },
+        "mlp": {
+          "value": 713000,
+          "as_of": "2026-11-30",
+          "previous_year": 731667,
+          "yoy_percent": -2.551,
+          "yoy_difference": -18667,
+          "history": [
+            {
+              "month": "2025-12",
+              "date": "2025-12-31",
+              "value": 716333
+            },
+            {
+              "month": "2026-01",
+              "date": "2026-01-31",
+              "value": 704333
+            },
+            {
+              "month": "2026-02",
+              "date": "2026-02-28",
+              "value": 706000
+            },
+            {
+              "month": "2026-03",
+              "date": "2026-03-31",
+              "value": 719600
+            },
+            {
+              "month": "2026-04",
+              "date": "2026-04-30",
+              "value": 736567
+            },
+            {
+              "month": "2026-05",
+              "date": "2026-05-31",
+              "value": 746533
+            },
+            {
+              "month": "2026-06",
+              "date": "2026-06-30",
+              "value": 749600
+            },
+            {
+              "month": "2026-07",
+              "date": "2026-07-31",
+              "value": 742966
+            },
+            {
+              "month": "2026-08",
+              "date": "2026-08-31",
+              "value": 734666
+            },
+            {
+              "month": "2026-09",
+              "date": "2026-09-30",
+              "value": 726667
+            },
+            {
+              "month": "2026-10",
+              "date": "2026-10-31",
+              "value": 721667
+            },
+            {
+              "month": "2026-11",
+              "date": "2026-11-30",
+              "value": 713000
+            }
+          ]
+        },
+        "inventory": {
+          "value": 92082,
+          "as_of": "2026-11-30",
+          "previous_year": 91708,
+          "yoy_percent": 0.408,
+          "yoy_difference": 374,
+          "history": [
+            {
+              "month": "2025-12",
+              "date": "2025-12-31",
+              "value": 82533
+            },
+            {
+              "month": "2026-01",
+              "date": "2026-01-31",
+              "value": 75071
+            },
+            {
+              "month": "2026-02",
+              "date": "2026-02-28",
+              "value": 72994
+            },
+            {
+              "month": "2026-03",
+              "date": "2026-03-31",
+              "value": 78134
+            },
+            {
+              "month": "2026-04",
+              "date": "2026-04-30",
+              "value": 84519
+            },
+            {
+              "month": "2026-05",
+              "date": "2026-05-31",
+              "value": 91204
+            },
+            {
+              "month": "2026-06",
+              "date": "2026-06-30",
+              "value": 94679
+            },
+            {
+              "month": "2026-07",
+              "date": "2026-07-31",
+              "value": 96438
+            },
+            {
+              "month": "2026-08",
+              "date": "2026-08-31",
+              "value": 96693
+            },
+            {
+              "month": "2026-09",
+              "date": "2026-09-30",
+              "value": 96576
+            },
+            {
+              "month": "2026-10",
+              "date": "2026-10-31",
+              "value": 95756
+            },
+            {
+              "month": "2026-11",
+              "date": "2026-11-30",
+              "value": 92082
+            }
+          ]
+        },
+        "new_listings": {
+          "value": 22320,
+          "as_of": "2026-11-30",
+          "previous_year": 22741,
+          "yoy_percent": -1.851,
+          "yoy_difference": -421,
+          "history": [
+            {
+              "month": "2025-12",
+              "date": "2025-12-31",
+              "value": 18157
+            },
+            {
+              "month": "2026-01",
+              "date": "2026-01-31",
+              "value": 17413
+            },
+            {
+              "month": "2026-02",
+              "date": "2026-02-28",
+              "value": 19985
+            },
+            {
+              "month": "2026-03",
+              "date": "2026-03-31",
+              "value": 26467
+            },
+            {
+              "month": "2026-04",
+              "date": "2026-04-30",
+              "value": 29850
+            },
+            {
+              "month": "2026-05",
+              "date": "2026-05-31",
+              "value": 32248
+            },
+            {
+              "month": "2026-06",
+              "date": "2026-06-30",
+              "value": 31407
+            },
+            {
+              "month": "2026-07",
+              "date": "2026-07-31",
+              "value": 29868
+            },
+            {
+              "month": "2026-08",
+              "date": "2026-08-31",
+              "value": 28375
+            },
+            {
+              "month": "2026-09",
+              "date": "2026-09-30",
+              "value": 27377
+            },
+            {
+              "month": "2026-10",
+              "date": "2026-10-31",
+              "value": 25936
+            },
+            {
+              "month": "2026-11",
+              "date": "2026-11-30",
+              "value": 22320
+            }
+          ]
+        },
+        "pending": {
+          "value": 17112,
+          "as_of": "2026-11-30",
+          "previous_year": 20288,
+          "yoy_percent": -15.655,
+          "yoy_difference": -3176,
+          "history": [
+            {
+              "month": "2025-12",
+              "date": "2025-12-31",
+              "value": 17766
+            },
+            {
+              "month": "2026-01",
+              "date": "2026-01-31",
+              "value": 15724
+            },
+            {
+              "month": "2026-02",
+              "date": "2026-02-28",
+              "value": 16416
+            },
+            {
+              "month": "2026-03",
+              "date": "2026-03-31",
+              "value": 19419
+            },
+            {
+              "month": "2026-04",
+              "date": "2026-04-30",
+              "value": 21918
+            },
+            {
+              "month": "2026-05",
+              "date": "2026-05-31",
+              "value": 23480
+            },
+            {
+              "month": "2026-06",
+              "date": "2026-06-30",
+              "value": 23471
+            },
+            {
+              "month": "2026-07",
+              "date": "2026-07-31",
+              "value": 22921
+            },
+            {
+              "month": "2026-08",
+              "date": "2026-08-31",
+              "value": 21931
+            },
+            {
+              "month": "2026-09",
+              "date": "2026-09-30",
+              "value": 20698
+            },
+            {
+              "month": "2026-10",
+              "date": "2026-10-31",
+              "value": 19242
+            },
+            {
+              "month": "2026-11",
+              "date": "2026-11-30",
+              "value": 17112
+            }
+          ]
+        },
+        "days_pending": {
+          "value": 54,
+          "as_of": "2026-11-30",
+          "previous_year": 56,
+          "yoy_percent": -3.571,
+          "yoy_difference": -2,
+          "history": [
+            {
+              "month": "2025-12",
+              "date": "2025-12-31",
+              "value": 60
+            },
+            {
+              "month": "2026-01",
+              "date": "2026-01-31",
+              "value": 64
+            },
+            {
+              "month": "2026-02",
+              "date": "2026-02-28",
+              "value": 62
+            },
+            {
+              "month": "2026-03",
+              "date": "2026-03-31",
+              "value": 55
+            },
+            {
+              "month": "2026-04",
+              "date": "2026-04-30",
+              "value": 47
+            },
+            {
+              "month": "2026-05",
+              "date": "2026-05-31",
+              "value": 43
+            },
+            {
+              "month": "2026-06",
+              "date": "2026-06-30",
+              "value": 43
+            },
+            {
+              "month": "2026-07",
+              "date": "2026-07-31",
+              "value": 45
+            },
+            {
+              "month": "2026-08",
+              "date": "2026-08-31",
+              "value": 47
+            },
+            {
+              "month": "2026-09",
+              "date": "2026-09-30",
+              "value": 49
+            },
+            {
+              "month": "2026-10",
+              "date": "2026-10-31",
+              "value": 51
+            },
+            {
+              "month": "2026-11",
+              "date": "2026-11-30",
+              "value": 54
+            }
+          ]
+        },
+        "price_cuts": {
+          "value": 23.5712,
+          "as_of": "2026-11-30",
+          "previous_year": 22.4238,
+          "yoy_percent": 5.117,
+          "yoy_difference": 1.147,
+          "history": [
+            {
+              "month": "2025-12",
+              "date": "2025-12-31",
+              "value": 19.3189
+            },
+            {
+              "month": "2026-01",
+              "date": "2026-01-31",
+              "value": 17.8139
+            },
+            {
+              "month": "2026-02",
+              "date": "2026-02-28",
+              "value": 17.5733
+            },
+            {
+              "month": "2026-03",
+              "date": "2026-03-31",
+              "value": 19.5217
+            },
+            {
+              "month": "2026-04",
+              "date": "2026-04-30",
+              "value": 19.9642
+            },
+            {
+              "month": "2026-05",
+              "date": "2026-05-31",
+              "value": 21.369
+            },
+            {
+              "month": "2026-06",
+              "date": "2026-06-30",
+              "value": 22.3757
+            },
+            {
+              "month": "2026-07",
+              "date": "2026-07-31",
+              "value": 23.601
+            },
+            {
+              "month": "2026-08",
+              "date": "2026-08-31",
+              "value": 24.3198
+            },
+            {
+              "month": "2026-09",
+              "date": "2026-09-30",
+              "value": 25.0277
+            },
+            {
+              "month": "2026-10",
+              "date": "2026-10-31",
+              "value": 25.0532
+            },
+            {
+              "month": "2026-11",
+              "date": "2026-11-30",
+              "value": 23.5712
+            }
+          ]
+        },
+        "sale_price": {
+          "value": 730000,
+          "as_of": "2026-10-31",
+          "previous_year": 740000,
+          "yoy_percent": -1.351,
+          "yoy_difference": -10000,
+          "history": [
+            {
+              "month": "2025-12",
+              "date": "2025-12-31",
+              "value": 705000
+            },
+            {
+              "month": "2026-01",
+              "date": "2026-01-31",
+              "value": 689000
+            },
+            {
+              "month": "2026-02",
+              "date": "2026-02-28",
+              "value": 720000
+            },
+            {
+              "month": "2026-03",
+              "date": "2026-03-31",
+              "value": 740000
+            },
+            {
+              "month": "2026-04",
+              "date": "2026-04-30",
+              "value": 750000
+            },
+            {
+              "month": "2026-05",
+              "date": "2026-05-31",
+              "value": 764250
+            },
+            {
+              "month": "2026-06",
+              "date": "2026-06-30",
+              "value": 750000
+            },
+            {
+              "month": "2026-07",
+              "date": "2026-07-31",
+              "value": 739000
+            },
+            {
+              "month": "2026-08",
+              "date": "2026-08-31",
+              "value": 725000
+            },
+            {
+              "month": "2026-09",
+              "date": "2026-09-30",
+              "value": 735000
+            },
+            {
+              "month": "2026-10",
+              "date": "2026-10-31",
+              "value": 730000
+            },
+            {
+              "month": "2026-11",
+              "date": null,
+              "value": null
+            }
+          ]
+        },
+        "sale_to_list": {
+          "value": 100,
+          "as_of": "2026-10-31",
+          "previous_year": 100,
+          "yoy_percent": 0.0,
+          "yoy_difference": 0,
+          "history": [
+            {
+              "month": "2025-12",
+              "date": "2025-12-31",
+              "value": 99.4802
+            },
+            {
+              "month": "2026-01",
+              "date": "2026-01-31",
+              "value": 99.2308
+            },
+            {
+              "month": "2026-02",
+              "date": "2026-02-28",
+              "value": 100
+            },
+            {
+              "month": "2026-03",
+              "date": "2026-03-31",
+              "value": 100
+            },
+            {
+              "month": "2026-04",
+              "date": "2026-04-30",
+              "value": 100
+            },
+            {
+              "month": "2026-05",
+              "date": "2026-05-31",
+              "value": 100
+            },
+            {
+              "month": "2026-06",
+              "date": "2026-06-30",
+              "value": 100
+            },
+            {
+              "month": "2026-07",
+              "date": "2026-07-31",
+              "value": 100
+            },
+            {
+              "month": "2026-08",
+              "date": "2026-08-31",
+              "value": 100
+            },
+            {
+              "month": "2026-09",
+              "date": "2026-09-30",
+              "value": 100
+            },
+            {
+              "month": "2026-10",
+              "date": "2026-10-31",
+              "value": 100
+            },
+            {
+              "month": "2026-11",
+              "date": null,
+              "value": null
+            }
+          ]
+        },
+        "sfr": {
+          "value": null,
+          "as_of": null,
+          "previous_year": null,
+          "yoy_percent": null,
+          "yoy_difference": null,
+          "history": []
+        },
+        "condo": {
+          "value": null,
+          "as_of": null,
+          "previous_year": null,
+          "yoy_percent": null,
+          "yoy_difference": null,
+          "history": []
+        }
+      }
+    }
+  ],
+  "neighborhoods": [],
+  "zips": [
+    {
+      "zip": "90630",
+      "metrics": {
+        "zhvi": {
+          "value": 1064616.5821758737,
+          "as_of": "2026-11-30",
+          "previous_year": 1027796.1782348467,
+          "yoy_percent": 3.582,
+          "yoy_difference": 36820.404,
+          "history": [
+            {
+              "month": "2025-12",
+              "date": "2025-12-31",
+              "value": 1035775.6524829273
+            },
+            {
+              "month": "2026-01",
+              "date": "2026-01-31",
+              "value": 1042083.2334206324
+            },
+            {
+              "month": "2026-02",
+              "date": "2026-02-28",
+              "value": 1047768.4499543341
+            },
+            {
+              "month": "2026-03",
+              "date": "2026-03-31",
+              "value": 1051487.8629362544
+            },
+            {
+              "month": "2026-04",
+              "date": "2026-04-30",
+              "value": 1052639.8220694463
+            },
+            {
+              "month": "2026-05",
+              "date": "2026-05-31",
+              "value": 1053109.7358023429
+            },
+            {
+              "month": "2026-06",
+              "date": "2026-06-30",
+              "value": 1052223.0494817505
+            },
+            {
+              "month": "2026-07",
+              "date": "2026-07-31",
+              "value": 1054654.0298487928
+            },
+            {
+              "month": "2026-08",
+              "date": "2026-08-31",
+              "value": 1057973.492621233
+            },
+            {
+              "month": "2026-09",
+              "date": "2026-09-30",
+              "value": 1061840.9084219923
+            },
+            {
+              "month": "2026-10",
+              "date": "2026-10-31",
+              "value": 1063904.1102535937
+            },
+            {
+              "month": "2026-11",
+              "date": "2026-11-30",
+              "value": 1064616.5821758737
+            }
+          ]
+        },
+        "zori": {
+          "value": 2941.5800865800866,
+          "as_of": "2026-11-30",
+          "previous_year": 2834.8729546379222,
+          "yoy_percent": 3.764,
+          "yoy_difference": 106.707,
+          "history": [
+            {
+              "month": "2025-12",
+              "date": "2025-12-31",
+              "value": 2871.1441166278587
+            },
+            {
+              "month": "2026-01",
+              "date": "2026-01-31",
+              "value": 2842.2171722806534
+            },
+            {
+              "month": "2026-02",
+              "date": "2026-02-28",
+              "value": 2857.2310098473486
+            },
+            {
+              "month": "2026-03",
+              "date": "2026-03-31",
+              "value": 2836.298442389765
+            },
+            {
+              "month": "2026-04",
+              "date": "2026-04-30",
+              "value": 2833.1208184590596
+            },
+            {
+              "month": "2026-05",
+              "date": "2026-05-31",
+              "value": 2826.5386329547296
+            },
+            {
+              "month": "2026-06",
+              "date": "2026-06-30",
+              "value": 2843.7933933774025
+            },
+            {
+              "month": "2026-07",
+              "date": "2026-07-31",
+              "value": 2876.145138099876
+            },
+            {
+              "month": "2026-08",
+              "date": "2026-08-31",
+              "value": 2901.5427873571034
+            },
+            {
+              "month": "2026-09",
+              "date": "2026-09-30",
+              "value": 2937.6920308961944
+            },
+            {
+              "month": "2026-10",
+              "date": "2026-10-31",
+              "value": 2960.699735050185
+            },
+            {
+              "month": "2026-11",
+              "date": "2026-11-30",
+              "value": 2941.5800865800866
+            }
+          ]
+        },
+        "mlp": {
+          "value": 1013117,
+          "as_of": "2026-11-30",
+          "previous_year": 907983,
+          "yoy_percent": 11.579,
+          "yoy_difference": 105134,
+          "history": [
+            {
+              "month": "2025-12",
+              "date": "2025-12-31",
+              "value": 929950
+            },
+            {
+              "month": "2026-01",
+              "date": "2026-01-31",
+              "value": 963450
+            },
+            {
+              "month": "2026-02",
+              "date": "2026-02-28",
+              "value": 989282
+            },
+            {
+              "month": "2026-03",
+              "date": "2026-03-31",
+              "value": 1024498
+            },
+            {
+              "month": "2026-04",
+              "date": "2026-04-30",
+              "value": 1057995
+            },
+            {
+              "month": "2026-05",
+              "date": "2026-05-31",
+              "value": 1100497
+            },
+            {
+              "month": "2026-06",
+              "date": "2026-06-30",
+              "value": 1098997
+            },
+            {
+              "month": "2026-07",
+              "date": "2026-07-31",
+              "value": 1044833
+            },
+            {
+              "month": "2026-08",
+              "date": "2026-08-31",
+              "value": 1004833
+            },
+            {
+              "month": "2026-09",
+              "date": "2026-09-30",
+              "value": 954983
+            },
+            {
+              "month": "2026-10",
+              "date": "2026-10-31",
+              "value": 991483
+            },
+            {
+              "month": "2026-11",
+              "date": "2026-11-30",
+              "value": 1013117
+            }
+          ]
+        },
+        "inventory": {
+          "value": 75,
+          "as_of": "2026-11-30",
+          "previous_year": 63,
+          "yoy_percent": 19.048,
+          "yoy_difference": 12,
+          "history": [
+            {
+              "month": "2025-12",
+              "date": "2025-12-31",
+              "value": 53
+            },
+            {
+              "month": "2026-01",
+              "date": "2026-01-31",
+              "value": 48
+            },
+            {
+              "month": "2026-02",
+              "date": "2026-02-28",
+              "value": 47
+            },
+            {
+              "month": "2026-03",
+              "date": "2026-03-31",
+              "value": 53
+            },
+            {
+              "month": "2026-04",
+              "date": "2026-04-30",
+              "value": 60
+            },
+            {
+              "month": "2026-05",
+              "date": "2026-05-31",
+              "value": 67
+            },
+            {
+              "month": "2026-06",
+              "date": "2026-06-30",
+              "value": 74
+            },
+            {
+              "month": "2026-07",
+              "date": "2026-07-31",
+              "value": 73
+            },
+            {
+              "month": "2026-08",
+              "date": "2026-08-31",
+              "value": 76
+            },
+            {
+              "month": "2026-09",
+              "date": "2026-09-30",
+              "value": 77
+            },
+            {
+              "month": "2026-10",
+              "date": "2026-10-31",
+              "value": 79
+            },
+            {
+              "month": "2026-11",
+              "date": "2026-11-30",
+              "value": 75
+            }
+          ]
+        },
+        "new_listings": {
+          "value": 23,
+          "as_of": "2026-11-30",
+          "previous_year": 22,
+          "yoy_percent": 4.545,
+          "yoy_difference": 1,
+          "history": [
+            {
+              "month": "2025-12",
+              "date": "2025-12-31",
+              "value": 16
+            },
+            {
+              "month": "2026-01",
+              "date": "2026-01-31",
+              "value": 18
+            },
+            {
+              "month": "2026-02",
+              "date": "2026-02-28",
+              "value": 20
+            },
+            {
+              "month": "2026-03",
+              "date": "2026-03-31",
+              "value": 27
+            },
+            {
+              "month": "2026-04",
+              "date": "2026-04-30",
+              "value": 32
+            },
+            {
+              "month": "2026-05",
+              "date": "2026-05-31",
+              "value": 33
+            },
+            {
+              "month": "2026-06",
+              "date": "2026-06-30",
+              "value": 34
+            },
+            {
+              "month": "2026-07",
+              "date": "2026-07-31",
+              "value": 30
+            },
+            {
+              "month": "2026-08",
+              "date": "2026-08-31",
+              "value": 32
+            },
+            {
+              "month": "2026-09",
+              "date": "2026-09-30",
+              "value": 28
+            },
+            {
+              "month": "2026-10",
+              "date": "2026-10-31",
+              "value": 27
+            },
+            {
+              "month": "2026-11",
+              "date": "2026-11-30",
+              "value": 23
+            }
+          ]
+        },
+        "pending": {
+          "value": 20,
+          "as_of": "2026-11-30",
+          "previous_year": 23,
+          "yoy_percent": -13.043,
+          "yoy_difference": -3,
+          "history": [
+            {
+              "month": "2025-12",
+              "date": "2025-12-31",
+              "value": 19
+            },
+            {
+              "month": "2026-01",
+              "date": "2026-01-31",
+              "value": 19
+            },
+            {
+              "month": "2026-02",
+              "date": "2026-02-28",
+              "value": 18
+            },
+            {
+              "month": "2026-03",
+              "date": "2026-03-31",
+              "value": 20
+            },
+            {
+              "month": "2026-04",
+              "date": "2026-04-30",
+              "value": 23
+            },
+            {
+              "month": "2026-05",
+              "date": "2026-05-31",
+              "value": 28
+            },
+            {
+              "month": "2026-06",
+              "date": "2026-06-30",
+              "value": 30
+            },
+            {
+              "month": "2026-07",
+              "date": "2026-07-31",
+              "value": 28
+            },
+            {
+              "month": "2026-08",
+              "date": "2026-08-31",
+              "value": 26
+            },
+            {
+              "month": "2026-09",
+              "date": "2026-09-30",
+              "value": 24
+            },
+            {
+              "month": "2026-10",
+              "date": "2026-10-31",
+              "value": 21
+            },
+            {
+              "month": "2026-11",
+              "date": "2026-11-30",
+              "value": 20
+            }
+          ]
+        },
+        "days_pending": {
+          "value": null,
+          "as_of": null,
+          "previous_year": null,
+          "yoy_percent": null,
+          "yoy_difference": null,
+          "history": []
+        },
+        "price_cuts": {
+          "value": 29.9024,
+          "as_of": "2026-11-30",
+          "previous_year": 20.8021,
+          "yoy_percent": 43.747,
+          "yoy_difference": 9.1,
+          "history": [
+            {
+              "month": "2025-12",
+              "date": "2025-12-31",
+              "value": 17.2307
+            },
+            {
+              "month": "2026-01",
+              "date": "2026-01-31",
+              "value": 13.982
+            },
+            {
+              "month": "2026-02",
+              "date": "2026-02-28",
+              "value": 16.7619
+            },
+            {
+              "month": "2026-03",
+              "date": "2026-03-31",
+              "value": 20.046
+            },
+            {
+              "month": "2026-04",
+              "date": "2026-04-30",
+              "value": 18.6487
+            },
+            {
+              "month": "2026-05",
+              "date": "2026-05-31",
+              "value": 20.1725
+            },
+            {
+              "month": "2026-06",
+              "date": "2026-06-30",
+              "value": 17.6821
+            },
+            {
+              "month": "2026-07",
+              "date": "2026-07-31",
+              "value": 24.127
+            },
+            {
+              "month": "2026-08",
+              "date": "2026-08-31",
+              "value": 26.167
+            },
+            {
+              "month": "2026-09",
+              "date": "2026-09-30",
+              "value": 31.8614
+            },
+            {
+              "month": "2026-10",
+              "date": "2026-10-31",
+              "value": 29.4372
+            },
+            {
+              "month": "2026-11",
+              "date": "2026-11-30",
+              "value": 29.9024
+            }
+          ]
+        },
+        "sale_price": {
+          "value": null,
+          "as_of": null,
+          "previous_year": null,
+          "yoy_percent": null,
+          "yoy_difference": null,
+          "history": []
+        },
+        "sale_to_list": {
+          "value": null,
+          "as_of": null,
+          "previous_year": null,
+          "yoy_percent": null,
+          "yoy_difference": null,
+          "history": []
+        },
+        "sfr": {
+          "value": 1098112.064450953,
+          "as_of": "2026-11-30",
+          "previous_year": 1059099.8302626864,
+          "yoy_percent": 3.684,
+          "yoy_difference": 39012.234,
+          "history": [
+            {
+              "month": "2025-12",
+              "date": "2025-12-31",
+              "value": 1067522.385783218
+            },
+            {
+              "month": "2026-01",
+              "date": "2026-01-31",
+              "value": 1074197.9860918531
+            },
+            {
+              "month": "2026-02",
+              "date": "2026-02-28",
+              "value": 1080249.3051315364
+            },
+            {
+              "month": "2026-03",
+              "date": "2026-03-31",
+              "value": 1084272.2036563216
+            },
+            {
+              "month": "2026-04",
+              "date": "2026-04-30",
+              "value": 1085558.862207576
+            },
+            {
+              "month": "2026-05",
+              "date": "2026-05-31",
+              "value": 1086059.5478387168
+            },
+            {
+              "month": "2026-06",
+              "date": "2026-06-30",
+              "value": 1085167.18509991
+            },
+            {
+              "month": "2026-07",
+              "date": "2026-07-31",
+              "value": 1087740.6092844028
+            },
+            {
+              "month": "2026-08",
+              "date": "2026-08-31",
+              "value": 1091260.468627386
+            },
+            {
+              "month": "2026-09",
+              "date": "2026-09-30",
+              "value": 1095282.5752127438
+            },
+            {
+              "month": "2026-10",
+              "date": "2026-10-31",
+              "value": 1097408.9284109396
+            },
+            {
+              "month": "2026-11",
+              "date": "2026-11-30",
+              "value": 1098112.064450953
+            }
+          ]
+        },
+        "condo": {
+          "value": 694590.6036229098,
+          "as_of": "2026-11-30",
+          "previous_year": 695585.7266517757,
+          "yoy_percent": -0.143,
+          "yoy_difference": -995.123,
+          "history": [
+            {
+              "month": "2025-12",
+              "date": "2025-12-31",
+              "value": 696163.1693239508
+            },
+            {
+              "month": "2026-01",
+              "date": "2026-01-31",
+              "value": 697754.8303484923
+            },
+            {
+              "month": "2026-02",
+              "date": "2026-02-28",
+              "value": 700110.8610835035
+            },
+            {
+              "month": "2026-03",
+              "date": "2026-03-31",
+              "value": 701479.2989701695
+            },
+            {
+              "month": "2026-04",
+              "date": "2026-04-30",
+              "value": 700633.5273477553
+            },
+            {
+              "month": "2026-05",
+              "date": "2026-05-31",
+              "value": 699202.4946892774
+            },
+            {
+              "month": "2026-06",
+              "date": "2026-06-30",
+              "value": 697607.2068012616
+            },
+            {
+              "month": "2026-07",
+              "date": "2026-07-31",
+              "value": 697468.4905833695
+            },
+            {
+              "month": "2026-08",
+              "date": "2026-08-31",
+              "value": 697340.154381917
+            },
+            {
+              "month": "2026-09",
+              "date": "2026-09-30",
+              "value": 697556.5667570684
+            },
+            {
+              "month": "2026-10",
+              "date": "2026-10-31",
+              "value": 696064.7560694738
+            },
+            {
+              "month": "2026-11",
+              "date": "2026-11-30",
+              "value": 694590.6036229098
+            }
+          ]
+        }
+      },
+      "census": {
+        "owner_estimated_median_value": 967700,
+        "median_gross_rent": 2619,
+        "occupied_homes": null,
+        "owner_occupied_percent": null
+      }
+    }
+  ],
+  "census": {
+    "period": "2021–2025",
+    "area": {
+      "owner_estimated_median_value": 975000,
+      "median_gross_rent": 2627,
+      "occupied_homes": null,
+      "owner_occupied_percent": null
+    },
+    "Orange County": {
+      "owner_estimated_median_value": 1016600,
+      "median_gross_rent": 2496,
+      "occupied_homes": null,
+      "owner_occupied_percent": null
+    },
+    "California": {
+      "owner_estimated_median_value": 754800,
+      "median_gross_rent": 2106,
+      "occupied_homes": null,
+      "owner_occupied_percent": null
+    }
+  },
+  "fhfa": [
+    {
+      "region": "Orange County metro division",
+      "quarter": "2026Q3",
+      "index": 526.88,
+      "yoy_percent": 0.925
+    },
+    {
+      "region": "California",
+      "quarter": "2026Q3",
+      "index": 421.7,
+      "yoy_percent": 0.616
+    }
+  ],
+  "sources": {
+    "mlp_State": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/mlp/State_mlp_uc_sfrcondo_sm_month.csv",
+      "file_last_modified": "2026-12-15T18:02:17-08:00",
+      "file_bytes": 50341,
+      "retrieved_at": "2026-12-31T06:21:28-08:00"
+    },
+    "zori_County": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/zori/County_zori_uc_sfrcondomfr_sm_month.csv",
+      "file_last_modified": "2026-12-15T18:16:35-08:00",
+      "file_bytes": 1985224,
+      "retrieved_at": "2026-12-31T06:21:26-08:00"
+    },
+    "zhvi_State": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/zhvi/State_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv",
+      "file_last_modified": "2026-12-15T18:14:24-08:00",
+      "file_bytes": 304906,
+      "retrieved_at": "2026-12-31T06:21:24-08:00"
+    },
+    "zori_City": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/zori/City_zori_uc_sfrcondomfr_sm_month.csv",
+      "file_last_modified": "2026-12-15T18:16:33-08:00",
+      "file_bytes": 4883047,
+      "retrieved_at": "2026-12-31T06:21:24-08:00"
+    },
+    "zhvi_Zip": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/zhvi/Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv",
+      "file_last_modified": "2026-12-15T18:16:10-08:00",
+      "file_bytes": 125394285,
+      "retrieved_at": "2026-12-31T06:21:27-08:00"
+    },
+    "zhvi_City": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/zhvi/City_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv",
+      "file_last_modified": "2026-12-15T18:09:56-08:00",
+      "file_bytes": 96598312,
+      "retrieved_at": "2026-12-31T06:21:26-08:00"
+    },
+    "zhvi_County": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/zhvi/County_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv",
+      "file_last_modified": "2026-12-15T18:10:53-08:00",
+      "file_bytes": 13660196,
+      "retrieved_at": "2026-12-31T06:21:25-08:00"
+    },
+    "zori_Zip": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/zori/Zip_zori_uc_sfrcondomfr_sm_month.csv",
+      "file_last_modified": "2026-12-15T18:16:52-08:00",
+      "file_bytes": 10229807,
+      "retrieved_at": "2026-12-31T06:21:27-08:00"
+    },
+    "mlp_Zip": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/mlp/Zip_mlp_uc_sfrcondo_sm_month.csv",
+      "file_last_modified": "2026-12-15T18:02:22-08:00",
+      "file_bytes": 9928436,
+      "retrieved_at": "2026-12-31T06:21:30-08:00"
+    },
+    "mlp_City": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/mlp/City_mlp_uc_sfrcondo_sm_month.csv",
+      "file_last_modified": "2026-12-15T18:01:52-08:00",
+      "file_bytes": 6041946,
+      "retrieved_at": "2026-12-31T06:21:27-08:00"
+    },
+    "mlp_County": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/mlp/County_mlp_uc_sfrcondo_sm_month.csv",
+      "file_last_modified": "2026-12-15T18:01:57-08:00",
+      "file_bytes": 2468946,
+      "retrieved_at": "2026-12-31T06:21:29-08:00"
+    },
+    "zhvi_Neighborhood": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/zhvi/Neighborhood_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv",
+      "file_last_modified": "2026-12-15T18:13:39-08:00",
+      "file_bytes": 105829918,
+      "retrieved_at": "2026-12-31T06:21:27-08:00"
+    },
+    "inventory_State": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/invt_fs/State_invt_fs_uc_sfrcondo_sm_month.csv",
+      "file_last_modified": "2026-12-15T17:54:45-08:00",
+      "file_bytes": 43494,
+      "retrieved_at": "2026-12-31T06:21:31-08:00"
+    },
+    "inventory_Neighborhood": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/invt_fs/Neighborhood_invt_fs_uc_sfrcondo_sm_month.csv",
+      "file_last_modified": "2026-12-15T17:54:41-08:00",
+      "file_bytes": 5437563,
+      "retrieved_at": "2026-12-31T06:21:32-08:00"
+    },
+    "inventory_County": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/invt_fs/County_invt_fs_uc_sfrcondo_sm_month.csv",
+      "file_last_modified": "2026-12-15T17:54:26-08:00",
+      "file_bytes": 1912856,
+      "retrieved_at": "2026-12-31T06:21:30-08:00"
+    },
+    "mlp_Neighborhood": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/mlp/Neighborhood_mlp_uc_sfrcondo_sm_month.csv",
+      "file_last_modified": "2026-12-15T18:02:12-08:00",
+      "file_bytes": 2447810,
+      "retrieved_at": "2026-12-31T06:21:29-08:00"
+    },
+    "new_listings_County": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/new_listings/County_new_listings_uc_sfrcondo_sm_month.csv",
+      "file_last_modified": "2026-12-15T18:03:27-08:00",
+      "file_bytes": 1326541,
+      "retrieved_at": "2026-12-31T06:21:33-08:00"
+    },
+    "inventory_Zip": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/invt_fs/Zip_invt_fs_uc_sfrcondo_sm_month.csv",
+      "file_last_modified": "2026-12-15T17:54:51-08:00",
+      "file_bytes": 10511767,
+      "retrieved_at": "2026-12-31T06:21:32-08:00"
+    },
+    "new_listings_City": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/new_listings/City_new_listings_uc_sfrcondo_sm_month.csv",
+      "file_last_modified": "2026-12-15T18:03:22-08:00",
+      "file_bytes": 3140829,
+      "retrieved_at": "2026-12-31T06:21:33-08:00"
+    },
+    "new_listings_State": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/new_listings/State_new_listings_uc_sfrcondo_sm_month.csv",
+      "file_last_modified": "2026-12-15T18:03:46-08:00",
+      "file_bytes": 40382,
+      "retrieved_at": "2026-12-31T06:21:32-08:00"
+    },
+    "pending_State": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/new_pending/State_new_pending_uc_sfrcondo_sm_month.csv",
+      "file_last_modified": "2026-12-15T18:04:22-08:00",
+      "file_bytes": 38933,
+      "retrieved_at": "2026-12-31T06:21:34-08:00"
+    },
+    "inventory_City": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/invt_fs/City_invt_fs_uc_sfrcondo_sm_month.csv",
+      "file_last_modified": "2026-12-15T17:54:21-08:00",
+      "file_bytes": 7734960,
+      "retrieved_at": "2026-12-31T06:21:30-08:00"
+    },
+    "new_listings_Zip": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/new_listings/Zip_new_listings_uc_sfrcondo_sm_month.csv",
+      "file_last_modified": "2026-12-15T18:03:51-08:00",
+      "file_bytes": 5217438,
+      "retrieved_at": "2026-12-31T06:21:34-08:00"
+    },
+    "pending_City": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/new_pending/City_new_pending_uc_sfrcondo_sm_month.csv",
+      "file_last_modified": "2026-12-15T18:03:57-08:00",
+      "file_bytes": 2597485,
+      "retrieved_at": "2026-12-31T06:21:34-08:00"
+    },
+    "days_pending_City": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/mean_doz_pending/City_mean_doz_pending_uc_sfrcondo_sm_month.csv",
+      "file_last_modified": "2026-12-15T17:55:21-08:00",
+      "file_bytes": 809448,
+      "retrieved_at": "2026-12-31T06:21:36-08:00"
+    },
+    "days_pending_State": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/mean_doz_pending/State_mean_doz_pending_uc_sfrcondo_sm_month.csv",
+      "file_last_modified": "2026-12-15T17:55:43-08:00",
+      "file_bytes": 29182,
+      "retrieved_at": "2026-12-31T06:21:36-08:00"
+    },
+    "pending_Zip": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/new_pending/Zip_new_pending_uc_sfrcondo_sm_month.csv",
+      "file_last_modified": "2026-12-15T18:04:28-08:00",
+      "file_bytes": 4397377,
+      "retrieved_at": "2026-12-31T06:21:35-08:00"
+    },
+    "price_cuts_County": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/perc_listings_price_cut/County_perc_listings_price_cut_uc_sfrcondo_sm_month.csv",
+      "file_last_modified": "2026-12-15T18:05:32-08:00",
+      "file_bytes": 5188277,
+      "retrieved_at": "2026-12-31T06:21:38-08:00"
+    },
+    "pending_County": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/new_pending/County_new_pending_uc_sfrcondo_sm_month.csv",
+      "file_last_modified": "2026-12-15T18:04:02-08:00",
+      "file_bytes": 1084800,
+      "retrieved_at": "2026-12-31T06:21:35-08:00"
+    },
+    "days_pending_County": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/mean_doz_pending/County_mean_doz_pending_uc_sfrcondo_sm_month.csv",
+      "file_last_modified": "2026-12-15T17:55:26-08:00",
+      "file_bytes": 568207,
+      "retrieved_at": "2026-12-31T06:21:36-08:00"
+    },
+    "price_cuts_State": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/perc_listings_price_cut/State_perc_listings_price_cut_uc_sfrcondo_sm_month.csv",
+      "file_last_modified": "2026-12-15T18:05:53-08:00",
+      "file_bytes": 107753,
+      "retrieved_at": "2026-12-31T06:21:38-08:00"
+    },
+    "price_cuts_City": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/perc_listings_price_cut/City_perc_listings_price_cut_uc_sfrcondo_sm_month.csv",
+      "file_last_modified": "2026-12-15T18:05:26-08:00",
+      "file_bytes": 11982445,
+      "retrieved_at": "2026-12-31T06:21:38-08:00"
+    },
+    "sale_price_City": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/median_sale_price/City_median_sale_price_uc_sfrcondo_month.csv",
+      "file_last_modified": "2026-12-15T18:00:39-08:00",
+      "file_bytes": 3149228,
+      "retrieved_at": "2026-12-31T06:21:39-08:00"
+    },
+    "days_pending_Zip": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/mean_doz_pending/Zip_mean_doz_pending_uc_sfrcondo_sm_month.csv",
+      "file_last_modified": "2026-12-15T17:55:48-08:00",
+      "file_bytes": 958021,
+      "retrieved_at": "2026-12-31T06:21:37-08:00"
+    },
+    "sale_price_State": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/median_sale_price/State_median_sale_price_uc_sfrcondo_month.csv",
+      "file_last_modified": "2026-12-15T18:01:16-08:00",
+      "file_bytes": 106784,
+      "retrieved_at": "2026-12-31T06:21:40-08:00"
+    },
+    "sale_to_list_City": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/median_sale_to_list/City_median_sale_to_list_uc_sfrcondo_month.csv",
+      "file_last_modified": "2026-12-15T18:01:30-08:00",
+      "file_bytes": 1584760,
+      "retrieved_at": "2026-12-31T06:21:41-08:00"
+    },
+    "sale_to_list_Zip": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/median_sale_to_list/Zip_median_sale_to_list_uc_sfrcondo_month.csv",
+      "file_last_modified": "2026-12-15T18:01:45-08:00",
+      "file_bytes": 1415275,
+      "retrieved_at": "2026-12-31T06:21:42-08:00"
+    },
+    "sale_to_list_County": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/median_sale_to_list/County_median_sale_to_list_uc_sfrcondo_month.csv",
+      "file_last_modified": "2026-12-15T18:01:33-08:00",
+      "file_bytes": 1229864,
+      "retrieved_at": "2026-12-31T06:21:42-08:00"
+    },
+    "sale_price_County": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/median_sale_price/County_median_sale_price_uc_sfrcondo_month.csv",
+      "file_last_modified": "2026-12-15T18:00:47-08:00",
+      "file_bytes": 2260947,
+      "retrieved_at": "2026-12-31T06:21:39-08:00"
+    },
+    "sale_to_list_State": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/median_sale_to_list/State_median_sale_to_list_uc_sfrcondo_month.csv",
+      "file_last_modified": "2026-12-15T18:01:43-08:00",
+      "file_bytes": 77348,
+      "retrieved_at": "2026-12-31T06:21:42-08:00"
+    },
+    "sale_price_Zip": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/median_sale_price/Zip_median_sale_price_uc_sfrcondo_month.csv",
+      "file_last_modified": "2026-12-15T18:01:24-08:00",
+      "file_bytes": 4133483,
+      "retrieved_at": "2026-12-31T06:21:41-08:00"
+    },
+    "price_cuts_Zip": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/perc_listings_price_cut/Zip_perc_listings_price_cut_uc_sfrcondo_sm_month.csv",
+      "file_last_modified": "2026-12-15T18:05:59-08:00",
+      "file_bytes": 19962316,
+      "retrieved_at": "2026-12-31T06:21:39-08:00"
+    },
+    "sfr_City": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/zhvi/City_zhvi_uc_sfr_tier_0.33_0.67_sm_sa_month.csv",
+      "file_last_modified": "2026-12-15T18:09:33-08:00",
+      "file_bytes": 96408796,
+      "retrieved_at": "2026-12-31T06:21:45-08:00"
+    },
+    "fhfa": {
+      "url": "https://www.fhfa.gov/hpi/download/monthly/hpi_master.csv",
+      "file_last_modified": null,
+      "file_bytes": 17266759,
+      "retrieved_at": "2026-12-31T06:23:18-08:00"
+    },
+    "condo_Zip": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/zhvi/Zip_zhvi_uc_condo_tier_0.33_0.67_sm_sa_month.csv",
+      "file_last_modified": "2026-12-15T18:15:04-08:00",
+      "file_bytes": 31907369,
+      "retrieved_at": "2026-12-31T06:21:46-08:00"
+    },
+    "condo_Neighborhood": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/zhvi/Neighborhood_zhvi_uc_condo_tier_0.33_0.67_sm_sa_month.csv",
+      "file_last_modified": "2026-12-15T18:12:53-08:00",
+      "file_bytes": 18238355,
+      "retrieved_at": "2026-12-31T06:21:45-08:00"
+    },
+    "sfr_Zip": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/zhvi/Zip_zhvi_uc_sfr_tier_0.33_0.67_sm_sa_month.csv",
+      "file_last_modified": "2026-12-15T18:15:42-08:00",
+      "file_bytes": 124684223,
+      "retrieved_at": "2026-12-31T06:21:47-08:00"
+    },
+    "condo_City": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/zhvi/City_zhvi_uc_condo_tier_0.33_0.67_sm_sa_month.csv",
+      "file_last_modified": "2026-12-15T18:09:13-08:00",
+      "file_bytes": 17457155,
+      "retrieved_at": "2026-12-31T06:21:45-08:00"
+    },
+    "sfr_Neighborhood": {
+      "url": "https://files.zillowstatic.com/research/public_csvs/zhvi/Neighborhood_zhvi_uc_sfr_tier_0.33_0.67_sm_sa_month.csv",
+      "file_last_modified": "2026-12-15T18:13:15-08:00",
+      "file_bytes": 102661112,
+      "retrieved_at": "2026-12-31T06:21:45-08:00"
+    },
+    "census_value": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/5YRData/acsdt5y2025-b25077.dat",
+      "file_last_modified": "2026-12-23T11:24:11-08:00",
+      "file_bytes": 19488054,
+      "retrieved_at": "2026-12-31T06:21:47-08:00"
+    },
+    "census_rent": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/5YRData/acsdt5y2025-b25064.dat",
+      "file_last_modified": "2026-12-23T11:24:06-08:00",
+      "file_bytes": 18181654,
+      "retrieved_at": "2026-12-31T06:21:48-08:00"
+    }
+  },
+  "usage_terms": {
+    "zillow": {
+      "name": "Zillow Research",
+      "url": "https://www.zillow.com/corp/Terms.htm",
+      "status": "allowed_with_attribution",
+      "note": "Zillow describes its downloadable research data as free for public use, consistent with its Terms of Use. The use-of-content terms permit real estate market analysis using aggregate data and display of derivative works, provided every page includes “Data Provided by Zillow Group,” without Zillow logos or any implied relationship."
+    },
+    "fhfa": {
+      "name": "FHFA",
+      "url": "https://www.fhfa.gov/faqs/hpi",
+      "status": "allowed_with_attribution",
+      "note": "FHFA says its House Price Index data are freely available for use and asks users to cite “Source: FHFA HPI®” or a similar attribution."
+    },
+    "census": {
+      "name": "U.S. Census Bureau",
+      "url": "https://www.census.gov/about/policies/open-gov/open-data.html",
+      "status": "allowed_with_attribution",
+      "note": "The U.S. Census Bureau publishes its data as open data for public use, including commercial activity. Credit the U.S. Census Bureau."
+    }
+  },
+  "gaps": [
+    "Average days to pending: unavailable.",
+    "Median sale price: latest available data is 2026-10-31.",
+    "Median sale-to-list ratio: unavailable.",
+    "No Zillow neighborhood series; city ZIP-code data is provided instead."
+  ],
+  "submarkets": []
+}

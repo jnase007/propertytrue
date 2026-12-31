@@ -1,0 +1,436 @@
+{
+  "name": "Woodbridge",
+  "url": "https://propertytrue.com/irvine/woodbridge",
+  "basis": "neighborhood",
+  "neighborhood": {
+    "name": "Woodbridge",
+    "url": "https://propertytrue.com/irvine/woodbridge",
+    "metrics": {
+      "zhvi": {
+        "value": 1197973.376925497,
+        "as_of": "2026-11-30",
+        "previous_year": 1226720.898284762,
+        "yoy_percent": -2.343,
+        "yoy_difference": -28747.521,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 1227749.62982483
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 1229840.8272393194
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 1236380.189121708
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 1241452.504128984
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 1240579.7030270777
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 1234928.8842509838
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 1228874.8000410665
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 1224705.0955132956
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 1221227.731825228
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 1215694.524209584
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 1206516.2585272512
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 1197973.376925497
+          }
+        ]
+      },
+      "mlp": {
+        "value": 1061967,
+        "as_of": "2026-11-30",
+        "previous_year": 1134333,
+        "yoy_percent": -6.38,
+        "yoy_difference": -72366,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 1125667
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 1171167
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 1219500
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 1229833
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 1240000
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 1208333
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 1198833
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 1162167
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 1112167
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 1092500
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 1062300
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 1061967
+          }
+        ]
+      },
+      "inventory": {
+        "value": 54,
+        "as_of": "2026-11-30",
+        "previous_year": 56,
+        "yoy_percent": -3.571,
+        "yoy_difference": -2,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 49
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 40
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 37
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 39
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 45
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 51
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 56
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 57
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 58
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 56
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 56
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 54
+          }
+        ]
+      },
+      "sfr": {
+        "value": 1553635.8856312993,
+        "as_of": "2026-11-30",
+        "previous_year": 1573967.9711802034,
+        "yoy_percent": -1.292,
+        "yoy_difference": -20332.086,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 1579686.6138040647
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 1584098.8040410448
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 1591397.6277350818
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 1596241.446612593
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 1595947.095076058
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 1589144.2990576075
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 1581906.4134912307
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 1576025.4756750676
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 1573409.1330903291
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 1568559.6629254401
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 1561424.5821259627
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 1553635.8856312993
+          }
+        ]
+      },
+      "condo": {
+        "value": 997311.9673189502,
+        "as_of": "2026-11-30",
+        "previous_year": 1021312.9791228577,
+        "yoy_percent": -2.35,
+        "yoy_difference": -24001.012,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 1021785.4215078073
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 1023756.3272368411
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 1029881.920603985
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 1034742.1346342815
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 1033894.9711155281
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 1028848.0052344743
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 1023352.4844404192
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 1020043.4361728244
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 1017313.0682725823
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 1012941.9546895159
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 1004967.1536287953
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 997311.9673189502
+          }
+        ]
+      }
+    }
+  },
+  "zips": [],
+  "faq": [
+    {
+      "question": "What are Woodbridge home values right now?",
+      "answer": "Zillow's typical home value in Woodbridge, Irvine, was $1,197,973 as of November 30, 2026, down 2.3% from a year earlier."
+    }
+  ],
+  "chart": {
+    "id": "neighborhood-home-values",
+    "type": "line",
+    "title": "Woodbridge typical home value",
+    "x": {
+      "field": "date",
+      "label": "Month end"
+    },
+    "y": {
+      "label": "US dollars"
+    },
+    "data": [
+      {
+        "date": "2025-12-31",
+        "zhvi": 1227749.62982483
+      },
+      {
+        "date": "2026-01-31",
+        "zhvi": 1229840.8272393194
+      },
+      {
+        "date": "2026-02-28",
+        "zhvi": 1236380.189121708
+      },
+      {
+        "date": "2026-03-31",
+        "zhvi": 1241452.504128984
+      },
+      {
+        "date": "2026-04-30",
+        "zhvi": 1240579.7030270777
+      },
+      {
+        "date": "2026-05-31",
+        "zhvi": 1234928.8842509838
+      },
+      {
+        "date": "2026-06-30",
+        "zhvi": 1228874.8000410665
+      },
+      {
+        "date": "2026-07-31",
+        "zhvi": 1224705.0955132956
+      },
+      {
+        "date": "2026-08-31",
+        "zhvi": 1221227.731825228
+      },
+      {
+        "date": "2026-09-30",
+        "zhvi": 1215694.524209584
+      },
+      {
+        "date": "2026-10-31",
+        "zhvi": 1206516.2585272512
+      },
+      {
+        "date": "2026-11-30",
+        "zhvi": 1197973.376925497
+      }
+    ],
+    "attribution": "Data Provided by Zillow Group."
+  },
+  "report_month": "2026-11",
+  "city": "Irvine",
+  "usage_terms": {
+    "zillow": {
+      "name": "Zillow Research",
+      "url": "https://www.zillow.com/corp/Terms.htm",
+      "status": "allowed_with_attribution",
+      "note": "Zillow describes its downloadable research data as free for public use, consistent with its Terms of Use. The use-of-content terms permit real estate market analysis using aggregate data and display of derivative works, provided every page includes “Data Provided by Zillow Group,” without Zillow logos or any implied relationship."
+    }
+  }
+}

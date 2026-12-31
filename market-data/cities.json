@@ -1,0 +1,779 @@
+[
+  {
+    "name": "Seal Beach",
+    "slug": "sealbeach",
+    "path": "/sealbeach",
+    "url": "https://propertytrue.com/sealbeach",
+    "repo_folder": "sites/sealbeach-path",
+    "home_value_url": "https://propertytrue.com/sealbeach/tools/home-value",
+    "submarkets": [
+      {
+        "name": "College Park East",
+        "path": "/sealbeach/college-park-east"
+      },
+      {
+        "name": "Leisure World",
+        "path": "/sealbeach/leisure-world"
+      }
+    ],
+    "zips": [
+      "90740",
+      "90743"
+    ]
+  },
+  {
+    "name": "Huntington Beach",
+    "slug": "huntingtonbeach",
+    "path": "/huntingtonbeach",
+    "url": "https://propertytrue.com/huntingtonbeach",
+    "repo_folder": "sites/huntingtonbeach-path",
+    "home_value_url": "https://propertytrue.com/huntingtonbeach/tools/home-value",
+    "submarkets": [
+      {
+        "name": "Bolsa Chica Heil",
+        "path": "/huntingtonbeach/bolsa-chica-heil"
+      },
+      {
+        "name": "Downtown",
+        "path": "/huntingtonbeach/downtown"
+      },
+      {
+        "name": "Huntington Harbour",
+        "path": "/huntingtonbeach/huntington-harbour"
+      },
+      {
+        "name": "Northwest",
+        "path": "/huntingtonbeach/northwest"
+      },
+      {
+        "name": "Seacliff",
+        "path": "/huntingtonbeach/seacliff"
+      },
+      {
+        "name": "Southeast",
+        "path": "/huntingtonbeach/southeast"
+      }
+    ],
+    "zips": [
+      "90742",
+      "92646",
+      "92647",
+      "92648",
+      "92649"
+    ]
+  },
+  {
+    "name": "Costa Mesa",
+    "slug": "costamesa",
+    "path": "/costamesa",
+    "url": "https://propertytrue.com/costamesa",
+    "repo_folder": "sites/costamesa-path",
+    "home_value_url": "https://propertytrue.com/costamesa#home-value",
+    "submarkets": [
+      {
+        "name": "Eastside",
+        "path": "/costamesa/eastside"
+      },
+      {
+        "name": "Mesa Verde",
+        "path": "/costamesa/mesa-verde"
+      },
+      {
+        "name": "Westside",
+        "path": "/costamesa/westside"
+      },
+      {
+        "name": "South Coast Metro",
+        "path": "/costamesa/south-coast-metro"
+      },
+      {
+        "name": "SoBeCa",
+        "path": "/costamesa/sobeca"
+      },
+      {
+        "name": "College Park",
+        "path": "/costamesa/college-park"
+      },
+      {
+        "name": "Mesa del Mar",
+        "path": "/costamesa/college-park"
+      },
+      {
+        "name": "Bird Streets",
+        "path": "/costamesa/mesa-verde/bird-streets"
+      },
+      {
+        "name": "Inner Loop",
+        "path": "/costamesa/mesa-verde/inner-loop"
+      },
+      {
+        "name": "Outer Loop",
+        "path": "/costamesa/mesa-verde/outer-loop"
+      },
+      {
+        "name": "State Streets",
+        "path": "/costamesa/mesa-verde/state-streets"
+      }
+    ],
+    "zips": [
+      "92626",
+      "92627"
+    ]
+  },
+  {
+    "name": "Newport Beach",
+    "slug": "newportbeach",
+    "path": "/newportbeach",
+    "url": "https://propertytrue.com/newportbeach",
+    "repo_folder": "sites/newportbeach-path",
+    "home_value_url": "https://propertytrue.com/newportbeach/tools/home-value",
+    "submarkets": [
+      {
+        "name": "Balboa",
+        "path": "/newportbeach/balboa"
+      },
+      {
+        "name": "Corona Del Mar",
+        "path": "/newportbeach/corona-del-mar"
+      },
+      {
+        "name": "Eastbluff",
+        "path": "/newportbeach/eastbluff"
+      },
+      {
+        "name": "Newport Coast",
+        "path": "/newportbeach/newport-coast"
+      },
+      {
+        "name": "Newport Heights",
+        "path": "/newportbeach/newport-heights"
+      },
+      {
+        "name": "Westcliff",
+        "path": "/newportbeach/westcliff"
+      }
+    ],
+    "zips": [
+      "92625",
+      "92657",
+      "92660",
+      "92661",
+      "92662",
+      "92663"
+    ]
+  },
+  {
+    "name": "Corona del Mar",
+    "slug": "coronadelmar",
+    "path": "/coronadelmar",
+    "url": "https://propertytrue.com/coronadelmar",
+    "repo_folder": "sites/coronadelmar-path",
+    "home_value_url": "https://propertytrue.com/coronadelmar/tools/home-value",
+    "submarkets": [
+      {
+        "name": "Cameo Highlands",
+        "path": "/coronadelmar/cameo-highlands"
+      },
+      {
+        "name": "Cameo Shores",
+        "path": "/coronadelmar/cameo-shores"
+      },
+      {
+        "name": "Flower Streets",
+        "path": "/coronadelmar/flower-streets"
+      },
+      {
+        "name": "Harbor View",
+        "path": "/coronadelmar/harbor-view"
+      },
+      {
+        "name": "Shore Cliffs",
+        "path": "/coronadelmar/shore-cliffs"
+      },
+      {
+        "name": "Spyglass Hill",
+        "path": "/coronadelmar/spyglass-hill"
+      }
+    ],
+    "zips": [
+      "92625"
+    ]
+  },
+  {
+    "name": "Laguna Beach",
+    "slug": "lagunabeach",
+    "path": "/lagunabeach",
+    "url": "https://propertytrue.com/lagunabeach",
+    "repo_folder": "sites/lagunabeach-path",
+    "home_value_url": "https://propertytrue.com/lagunabeach/tools/home-value",
+    "submarkets": [
+      {
+        "name": "Emerald Bay",
+        "path": "/lagunabeach/emerald-bay"
+      },
+      {
+        "name": "North Laguna",
+        "path": "/lagunabeach/north-laguna"
+      },
+      {
+        "name": "South Laguna",
+        "path": "/lagunabeach/south-laguna"
+      },
+      {
+        "name": "Temple Hills",
+        "path": "/lagunabeach/temple-hills"
+      },
+      {
+        "name": "Three Arch Bay",
+        "path": "/lagunabeach/three-arch-bay"
+      },
+      {
+        "name": "Top Of The World",
+        "path": "/lagunabeach/top-of-the-world"
+      }
+    ],
+    "zips": [
+      "92651"
+    ]
+  },
+  {
+    "name": "Dana Point",
+    "slug": "danapoint",
+    "path": "/danapoint",
+    "url": "https://propertytrue.com/danapoint",
+    "repo_folder": "sites/danapoint-path",
+    "home_value_url": "https://propertytrue.com/danapoint/tools/home-value",
+    "submarkets": [
+      {
+        "name": "Capistrano Beach",
+        "path": "/danapoint/capistrano-beach"
+      },
+      {
+        "name": "Lantern Village",
+        "path": "/danapoint/lantern-village"
+      }
+    ],
+    "zips": [
+      "92624",
+      "92629"
+    ]
+  },
+  {
+    "name": "San Clemente",
+    "slug": "sanclemente",
+    "path": "/sanclemente",
+    "url": "https://propertytrue.com/sanclemente",
+    "repo_folder": "sites/sanclemente-path",
+    "home_value_url": "https://propertytrue.com/sanclemente/tools/home-value",
+    "submarkets": [
+      {
+        "name": "Forster Ranch",
+        "path": "/sanclemente/forster-ranch"
+      },
+      {
+        "name": "Talega",
+        "path": "/sanclemente/talega"
+      }
+    ],
+    "zips": [
+      "92672",
+      "92673"
+    ]
+  },
+  {
+    "name": "Laguna Niguel",
+    "slug": "lagunaniguel",
+    "path": "/lagunaniguel",
+    "url": "https://propertytrue.com/lagunaniguel",
+    "repo_folder": "sites/lagunaniguel-path",
+    "home_value_url": "https://propertytrue.com/lagunaniguel/tools/home-value",
+    "submarkets": [
+      {
+        "name": "Bear Brand",
+        "path": "/lagunaniguel/bear-brand"
+      },
+      {
+        "name": "Crown Valley Highlands",
+        "path": "/lagunaniguel/crown-valley-highlands"
+      },
+      {
+        "name": "Kite Hill",
+        "path": "/lagunaniguel/kite-hill"
+      },
+      {
+        "name": "Niguel Summit",
+        "path": "/lagunaniguel/niguel-summit"
+      },
+      {
+        "name": "Ocean Ranch",
+        "path": "/lagunaniguel/ocean-ranch"
+      },
+      {
+        "name": "Rancho Niguel",
+        "path": "/lagunaniguel/rancho-niguel"
+      }
+    ],
+    "zips": [
+      "92677"
+    ]
+  },
+  {
+    "name": "Laguna Hills",
+    "slug": "lagunahills",
+    "path": "/lagunahills",
+    "url": "https://propertytrue.com/lagunahills",
+    "repo_folder": "sites/lagunahills-path",
+    "home_value_url": "https://propertytrue.com/lagunahills/tools/home-value",
+    "submarkets": [],
+    "zips": [
+      "92653"
+    ]
+  },
+  {
+    "name": "Aliso Viejo",
+    "slug": "alisoviejo",
+    "path": "/alisoviejo",
+    "url": "https://propertytrue.com/alisoviejo",
+    "repo_folder": "sites/alisoviejo-path",
+    "home_value_url": "https://propertytrue.com/alisoviejo/tools/home-value",
+    "submarkets": [
+      {
+        "name": "Laguna Audubon",
+        "path": "/alisoviejo/laguna-audubon"
+      }
+    ],
+    "zips": [
+      "92656"
+    ]
+  },
+  {
+    "name": "Lake Forest",
+    "slug": "lakeforest",
+    "path": "/lakeforest",
+    "url": "https://propertytrue.com/lakeforest",
+    "repo_folder": "sites/lakeforest-path",
+    "home_value_url": "https://propertytrue.com/lakeforest/tools/home-value",
+    "submarkets": [
+      {
+        "name": "Rancho De Los Alisos",
+        "path": "/lakeforest/rancho-de-los-alisos"
+      }
+    ],
+    "zips": [
+      "92610",
+      "92630"
+    ]
+  },
+  {
+    "name": "Mission Viejo",
+    "slug": "missionviejo",
+    "path": "/missionviejo",
+    "url": "https://propertytrue.com/missionviejo",
+    "repo_folder": "sites/missionviejo-path",
+    "home_value_url": "https://propertytrue.com/missionviejo/tools/home-value",
+    "submarkets": [
+      {
+        "name": "Casta Del Sol",
+        "path": "/missionviejo/casta-del-sol"
+      },
+      {
+        "name": "Deane",
+        "path": "/missionviejo/deane"
+      },
+      {
+        "name": "Mission Viejo Central",
+        "path": "/missionviejo/mission-viejo-central"
+      },
+      {
+        "name": "Pacific Hills",
+        "path": "/missionviejo/pacific-hills"
+      },
+      {
+        "name": "Palmia",
+        "path": "/missionviejo/palmia"
+      }
+    ],
+    "zips": [
+      "92691",
+      "92692"
+    ]
+  },
+  {
+    "name": "Rancho Santa Margarita",
+    "slug": "ranchosantamargarita",
+    "path": "/ranchosantamargarita",
+    "url": "https://propertytrue.com/ranchosantamargarita",
+    "repo_folder": "sites/ranchosantamargarita-path",
+    "home_value_url": "https://propertytrue.com/ranchosantamargarita/tools/home-value",
+    "submarkets": [],
+    "zips": [
+      "92688"
+    ]
+  },
+  {
+    "name": "San Juan Capistrano",
+    "slug": "sanjuancapistrano",
+    "path": "/sanjuancapistrano",
+    "url": "https://propertytrue.com/sanjuancapistrano",
+    "repo_folder": "sites/sanjuancapistrano-path",
+    "home_value_url": "https://propertytrue.com/sanjuancapistrano/tools/home-value",
+    "submarkets": [],
+    "zips": [
+      "92675"
+    ]
+  },
+  {
+    "name": "Irvine",
+    "slug": "irvine",
+    "path": "/irvine",
+    "url": "https://propertytrue.com/irvine",
+    "repo_folder": "sites/irvine-path",
+    "home_value_url": "https://propertytrue.com/irvine/tools/home-value",
+    "submarkets": [
+      {
+        "name": "Great Park",
+        "path": "/irvine/great-park"
+      },
+      {
+        "name": "Northwood",
+        "path": "/irvine/northwood"
+      },
+      {
+        "name": "Portola Springs",
+        "path": "/irvine/portola-springs"
+      },
+      {
+        "name": "Quail Hill",
+        "path": "/irvine/quail-hill"
+      },
+      {
+        "name": "Turtle Rock",
+        "path": "/irvine/turtle-rock"
+      },
+      {
+        "name": "University Park",
+        "path": "/irvine/university-park"
+      },
+      {
+        "name": "Woodbridge",
+        "path": "/irvine/woodbridge"
+      }
+    ],
+    "zips": [
+      "92602",
+      "92603",
+      "92604",
+      "92606",
+      "92612",
+      "92614",
+      "92617",
+      "92618",
+      "92620"
+    ]
+  },
+  {
+    "name": "Tustin",
+    "slug": "tustin",
+    "path": "/tustin",
+    "url": "https://propertytrue.com/tustin",
+    "repo_folder": "sites/tustin-path",
+    "home_value_url": "https://propertytrue.com/tustin/tools/home-value",
+    "submarkets": [
+      {
+        "name": "Tustin Legacy",
+        "path": "/tustin/tustin-legacy"
+      },
+      {
+        "name": "Tustin Ranch",
+        "path": "/tustin/tustin-ranch"
+      }
+    ],
+    "zips": [
+      "92780",
+      "92782"
+    ]
+  },
+  {
+    "name": "Santa Ana",
+    "slug": "santaana",
+    "path": "/santaana",
+    "url": "https://propertytrue.com/santaana",
+    "repo_folder": "sites/santaana-path",
+    "home_value_url": "https://propertytrue.com/santaana/tools/home-value",
+    "submarkets": [
+      {
+        "name": "Downtown Santa Ana",
+        "path": "/santaana/downtown-santa-ana"
+      },
+      {
+        "name": "Riverview West",
+        "path": "/santaana/riverview-west"
+      }
+    ],
+    "zips": [
+      "92701",
+      "92703",
+      "92704",
+      "92706",
+      "92707"
+    ]
+  },
+  {
+    "name": "Orange",
+    "slug": "orange",
+    "path": "/orange",
+    "url": "https://propertytrue.com/orange",
+    "repo_folder": "sites/orange-path",
+    "home_value_url": "https://propertytrue.com/orange/tools/home-value",
+    "submarkets": [
+      {
+        "name": "Old Towne",
+        "path": "/orange/old-towne"
+      },
+      {
+        "name": "Orange Park Acres",
+        "path": "/orange/orange-park-acres"
+      }
+    ],
+    "zips": [
+      "92865",
+      "92866",
+      "92867",
+      "92868",
+      "92869"
+    ]
+  },
+  {
+    "name": "Fountain Valley",
+    "slug": "fountainvalley",
+    "path": "/fountainvalley",
+    "url": "https://propertytrue.com/fountainvalley",
+    "repo_folder": "sites/fountainvalley-path",
+    "home_value_url": "https://propertytrue.com/fountainvalley/tools/home-value",
+    "submarkets": [],
+    "zips": [
+      "92708"
+    ]
+  },
+  {
+    "name": "Garden Grove",
+    "slug": "gardengrove",
+    "path": "/gardengrove",
+    "url": "https://propertytrue.com/gardengrove",
+    "repo_folder": "sites/gardengrove-path",
+    "home_value_url": "https://propertytrue.com/gardengrove/tools/home-value",
+    "submarkets": [
+      {
+        "name": "West Garden Grove",
+        "path": "/gardengrove/west-garden-grove"
+      }
+    ],
+    "zips": [
+      "92840",
+      "92841",
+      "92843",
+      "92844",
+      "92845"
+    ]
+  },
+  {
+    "name": "Westminster",
+    "slug": "westminster",
+    "path": "/westminster",
+    "url": "https://propertytrue.com/westminster",
+    "repo_folder": "sites/westminster-path",
+    "home_value_url": "https://propertytrue.com/westminster/tools/home-value",
+    "submarkets": [],
+    "zips": [
+      "92655",
+      "92683"
+    ]
+  },
+  {
+    "name": "Villa Park",
+    "slug": "villapark",
+    "path": "/villapark",
+    "url": "https://propertytrue.com/villapark",
+    "repo_folder": "sites/villapark-path",
+    "home_value_url": "https://propertytrue.com/villapark/tools/home-value",
+    "submarkets": [],
+    "zips": [
+      "92861"
+    ]
+  },
+  {
+    "name": "Anaheim",
+    "slug": "anaheim",
+    "path": "/anaheim",
+    "url": "https://propertytrue.com/anaheim",
+    "repo_folder": "sites/anaheim-path",
+    "home_value_url": "https://propertytrue.com/anaheim/tools/home-value",
+    "submarkets": [
+      {
+        "name": "Anaheim Hills",
+        "path": "/anaheim/anaheim-hills"
+      },
+      {
+        "name": "The Colony",
+        "path": "/anaheim/the-colony"
+      }
+    ],
+    "zips": [
+      "92801",
+      "92802",
+      "92804",
+      "92805",
+      "92806",
+      "92807",
+      "92808"
+    ]
+  },
+  {
+    "name": "Fullerton",
+    "slug": "fullerton",
+    "path": "/fullerton",
+    "url": "https://propertytrue.com/fullerton",
+    "repo_folder": "sites/fullerton-path",
+    "home_value_url": "https://propertytrue.com/fullerton/tools/home-value",
+    "submarkets": [
+      {
+        "name": "Amerige Heights",
+        "path": "/fullerton/amerige-heights"
+      }
+    ],
+    "zips": [
+      "92831",
+      "92832",
+      "92833",
+      "92835"
+    ]
+  },
+  {
+    "name": "Brea",
+    "slug": "brea",
+    "path": "/brea",
+    "url": "https://propertytrue.com/brea",
+    "repo_folder": "sites/brea-path",
+    "home_value_url": "https://propertytrue.com/brea/tools/home-value",
+    "submarkets": [],
+    "zips": [
+      "92821",
+      "92823"
+    ]
+  },
+  {
+    "name": "Placentia",
+    "slug": "placentia",
+    "path": "/placentia",
+    "url": "https://propertytrue.com/placentia",
+    "repo_folder": "sites/placentia-path",
+    "home_value_url": "https://propertytrue.com/placentia/tools/home-value",
+    "submarkets": [],
+    "zips": [
+      "92870"
+    ]
+  },
+  {
+    "name": "Yorba Linda",
+    "slug": "yorbalinda",
+    "path": "/yorbalinda",
+    "url": "https://propertytrue.com/yorbalinda",
+    "repo_folder": "sites/yorbalinda-path",
+    "home_value_url": "https://propertytrue.com/yorbalinda/tools/home-value",
+    "submarkets": [
+      {
+        "name": "Bryant Ranch",
+        "path": "/yorbalinda/bryant-ranch"
+      },
+      {
+        "name": "East Lake Village",
+        "path": "/yorbalinda/east-lake-village"
+      },
+      {
+        "name": "Travis Ranch",
+        "path": "/yorbalinda/travis-ranch"
+      },
+      {
+        "name": "Vista Del Verde",
+        "path": "/yorbalinda/vista-del-verde"
+      }
+    ],
+    "zips": [
+      "92886",
+      "92887"
+    ]
+  },
+  {
+    "name": "La Habra",
+    "slug": "lahabra",
+    "path": "/lahabra",
+    "url": "https://propertytrue.com/lahabra",
+    "repo_folder": "sites/lahabra-path",
+    "home_value_url": "https://propertytrue.com/lahabra/tools/home-value",
+    "submarkets": [],
+    "zips": [
+      "90631"
+    ]
+  },
+  {
+    "name": "Buena Park",
+    "slug": "buenapark",
+    "path": "/buenapark",
+    "url": "https://propertytrue.com/buenapark",
+    "repo_folder": "sites/buenapark-path",
+    "home_value_url": "https://propertytrue.com/buenapark/tools/home-value",
+    "submarkets": [],
+    "zips": [
+      "90620",
+      "90621"
+    ]
+  },
+  {
+    "name": "Cypress",
+    "slug": "cypress",
+    "path": "/cypress",
+    "url": "https://propertytrue.com/cypress",
+    "repo_folder": "sites/cypress-path",
+    "home_value_url": "https://propertytrue.com/cypress/tools/home-value",
+    "submarkets": [],
+    "zips": [
+      "90630"
+    ]
+  },
+  {
+    "name": "Stanton",
+    "slug": "stanton",
+    "path": "/stanton",
+    "url": "https://propertytrue.com/stanton",
+    "repo_folder": "sites/stanton-path",
+    "home_value_url": "https://propertytrue.com/stanton/tools/home-value",
+    "submarkets": [],
+    "zips": [
+      "90680"
+    ]
+  },
+  {
+    "name": "La Palma",
+    "slug": "lapalma",
+    "path": "/lapalma",
+    "url": "https://propertytrue.com/lapalma",
+    "repo_folder": "sites/lapalma-path",
+    "home_value_url": "https://propertytrue.com/lapalma/tools/home-value",
+    "submarkets": [],
+    "zips": [
+      "90623"
+    ]
+  },
+  {
+    "name": "Los Alamitos",
+    "slug": "losalamitos",
+    "path": "/losalamitos",
+    "url": "https://propertytrue.com/losalamitos",
+    "repo_folder": "sites/losalamitos-path",
+    "home_value_url": "https://propertytrue.com/losalamitos/tools/home-value",
+    "submarkets": [],
+    "zips": [
+      "90720"
+    ]
+  }
+]

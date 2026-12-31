@@ -1,0 +1,436 @@
+{
+  "name": "Huntington Harbour",
+  "url": "https://propertytrue.com/huntingtonbeach/huntington-harbour",
+  "basis": "neighborhood",
+  "neighborhood": {
+    "name": "Huntington Harbour",
+    "url": "https://propertytrue.com/huntingtonbeach/huntington-harbour",
+    "metrics": {
+      "zhvi": {
+        "value": 2520098.680722983,
+        "as_of": "2026-11-30",
+        "previous_year": 2260705.134503747,
+        "yoy_percent": 11.474,
+        "yoy_difference": 259393.546,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 2279516.2210448626
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 2309952.7953264997
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 2357782.82282711
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 2400493.9403454787
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 2425284.045232234
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 2439877.526424574
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 2465875.9800364566
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 2499476.496001072
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 2523507.360684488
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 2526354.103262384
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 2520500.8505473556
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 2520098.680722983
+          }
+        ]
+      },
+      "mlp": {
+        "value": 3112667,
+        "as_of": "2026-11-30",
+        "previous_year": null,
+        "yoy_percent": null,
+        "yoy_difference": null,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": null
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": null
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 2849617
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 2898117
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 2946467
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 2911500
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 2993333
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 2991667
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 2992333
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 2995333
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 3061667
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 3112667
+          }
+        ]
+      },
+      "inventory": {
+        "value": 32,
+        "as_of": "2026-11-30",
+        "previous_year": 19,
+        "yoy_percent": 68.421,
+        "yoy_difference": 13,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 17
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 17
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 18
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 20
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 24
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 27
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 30
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 32
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 33
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 35
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 33
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 32
+          }
+        ]
+      },
+      "sfr": {
+        "value": 2785679.0890324935,
+        "as_of": "2026-11-30",
+        "previous_year": 2503386.4204381392,
+        "yoy_percent": 11.276,
+        "yoy_difference": 282292.669,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 2521999.093468823
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 2556564.373559676
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 2612862.3886224655
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 2664128.8747743517
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 2692900.0448675677
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 2708653.8282028805
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 2736514.254922672
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 2773459.095561488
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 2797988.733372789
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 2798698.7922573746
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 2788843.0760062137
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 2785679.0890324935
+          }
+        ]
+      },
+      "condo": {
+        "value": 1088379.3642848332,
+        "as_of": "2026-11-30",
+        "previous_year": 1088840.9086299415,
+        "yoy_percent": -0.042,
+        "yoy_difference": -461.544,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 1088630.619980257
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 1087805.1971553653
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 1093327.9035979935
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 1098749.180225074
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 1099252.4258381447
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 1097733.3151437084
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 1100259.485241209
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 1102826.398587263
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 1104036.0614580612
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 1099664.9260125335
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 1095093.835764966
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 1088379.3642848332
+          }
+        ]
+      }
+    }
+  },
+  "zips": [],
+  "faq": [
+    {
+      "question": "What are Huntington Harbour home values right now?",
+      "answer": "Zillow's typical home value in Huntington Harbour, Huntington Beach, was $2,520,099 as of November 30, 2026, up 11.5% from a year earlier."
+    }
+  ],
+  "chart": {
+    "id": "neighborhood-home-values",
+    "type": "line",
+    "title": "Huntington Harbour typical home value",
+    "x": {
+      "field": "date",
+      "label": "Month end"
+    },
+    "y": {
+      "label": "US dollars"
+    },
+    "data": [
+      {
+        "date": "2025-12-31",
+        "zhvi": 2279516.2210448626
+      },
+      {
+        "date": "2026-01-31",
+        "zhvi": 2309952.7953264997
+      },
+      {
+        "date": "2026-02-28",
+        "zhvi": 2357782.82282711
+      },
+      {
+        "date": "2026-03-31",
+        "zhvi": 2400493.9403454787
+      },
+      {
+        "date": "2026-04-30",
+        "zhvi": 2425284.045232234
+      },
+      {
+        "date": "2026-05-31",
+        "zhvi": 2439877.526424574
+      },
+      {
+        "date": "2026-06-30",
+        "zhvi": 2465875.9800364566
+      },
+      {
+        "date": "2026-07-31",
+        "zhvi": 2499476.496001072
+      },
+      {
+        "date": "2026-08-31",
+        "zhvi": 2523507.360684488
+      },
+      {
+        "date": "2026-09-30",
+        "zhvi": 2526354.103262384
+      },
+      {
+        "date": "2026-10-31",
+        "zhvi": 2520500.8505473556
+      },
+      {
+        "date": "2026-11-30",
+        "zhvi": 2520098.680722983
+      }
+    ],
+    "attribution": "Data Provided by Zillow Group."
+  },
+  "report_month": "2026-11",
+  "city": "Huntington Beach",
+  "usage_terms": {
+    "zillow": {
+      "name": "Zillow Research",
+      "url": "https://www.zillow.com/corp/Terms.htm",
+      "status": "allowed_with_attribution",
+      "note": "Zillow describes its downloadable research data as free for public use, consistent with its Terms of Use. The use-of-content terms permit real estate market analysis using aggregate data and display of derivative works, provided every page includes “Data Provided by Zillow Group,” without Zillow logos or any implied relationship."
+    }
+  }
+}

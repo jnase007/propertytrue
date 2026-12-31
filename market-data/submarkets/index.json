@@ -1,0 +1,594 @@
+[
+  {
+    "city": "Costa Mesa",
+    "status": "built",
+    "name": "Eastside",
+    "url": "https://propertytrue.com/costamesa/eastside",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/costa-mesa/eastside.md"
+  },
+  {
+    "city": "Costa Mesa",
+    "status": "built",
+    "name": "Mesa Verde",
+    "url": "https://propertytrue.com/costamesa/mesa-verde",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/costa-mesa/mesa-verde.md"
+  },
+  {
+    "city": "Costa Mesa",
+    "status": "built",
+    "name": "Westside",
+    "url": "https://propertytrue.com/costamesa/westside",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/costa-mesa/westside.md"
+  },
+  {
+    "city": "Costa Mesa",
+    "status": "built",
+    "name": "South Coast Metro",
+    "url": "https://propertytrue.com/costamesa/south-coast-metro",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/costa-mesa/south-coast-metro.md"
+  },
+  {
+    "city": "Costa Mesa",
+    "status": "built",
+    "name": "SoBeCa",
+    "url": "https://propertytrue.com/costamesa/sobeca",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/costa-mesa/sobeca.md"
+  },
+  {
+    "city": "Costa Mesa",
+    "status": "built",
+    "name": "College Park and Mesa del Mar",
+    "url": "https://propertytrue.com/costamesa/college-park",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/costa-mesa/college-park-and-mesa-del-mar.md"
+  },
+  {
+    "city": "Costa Mesa",
+    "status": "built",
+    "name": "Bird Streets",
+    "url": "https://propertytrue.com/costamesa/mesa-verde/bird-streets",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/costa-mesa/bird-streets.md"
+  },
+  {
+    "city": "Costa Mesa",
+    "status": "built",
+    "name": "Inner Loop",
+    "url": "https://propertytrue.com/costamesa/mesa-verde/inner-loop",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/costa-mesa/inner-loop.md"
+  },
+  {
+    "city": "Costa Mesa",
+    "status": "built",
+    "name": "Outer Loop",
+    "url": "https://propertytrue.com/costamesa/mesa-verde/outer-loop",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/costa-mesa/outer-loop.md"
+  },
+  {
+    "city": "Costa Mesa",
+    "status": "built",
+    "name": "State Streets",
+    "url": "https://propertytrue.com/costamesa/mesa-verde/state-streets",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/costa-mesa/state-streets.md"
+  },
+  {
+    "city": "Aliso Viejo",
+    "status": "built",
+    "name": "Laguna Audubon",
+    "url": "https://propertytrue.com/alisoviejo/laguna-audubon",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/aliso-viejo/laguna-audubon.md"
+  },
+  {
+    "city": "Anaheim",
+    "status": "built",
+    "name": "Anaheim Hills",
+    "url": "https://propertytrue.com/anaheim/anaheim-hills",
+    "basis": "neighborhood",
+    "markdown": "submarkets/anaheim/anaheim-hills.md"
+  },
+  {
+    "city": "Anaheim",
+    "status": "built",
+    "name": "The Colony",
+    "url": "https://propertytrue.com/anaheim/the-colony",
+    "basis": "neighborhood",
+    "markdown": "submarkets/anaheim/the-colony.md"
+  },
+  {
+    "city": "Corona del Mar",
+    "status": "built",
+    "name": "Cameo Highlands",
+    "url": "https://propertytrue.com/coronadelmar/cameo-highlands",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/corona-del-mar/cameo-highlands.md"
+  },
+  {
+    "city": "Corona del Mar",
+    "status": "built",
+    "name": "Cameo Shores",
+    "url": "https://propertytrue.com/coronadelmar/cameo-shores",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/corona-del-mar/cameo-shores.md"
+  },
+  {
+    "city": "Corona del Mar",
+    "status": "built",
+    "name": "Flower Streets",
+    "url": "https://propertytrue.com/coronadelmar/flower-streets",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/corona-del-mar/flower-streets.md"
+  },
+  {
+    "city": "Corona del Mar",
+    "status": "built",
+    "name": "Harbor View",
+    "url": "https://propertytrue.com/coronadelmar/harbor-view",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/corona-del-mar/harbor-view.md"
+  },
+  {
+    "city": "Corona del Mar",
+    "status": "built",
+    "name": "Shore Cliffs",
+    "url": "https://propertytrue.com/coronadelmar/shore-cliffs",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/corona-del-mar/shore-cliffs.md"
+  },
+  {
+    "city": "Corona del Mar",
+    "status": "built",
+    "name": "Spyglass Hill",
+    "url": "https://propertytrue.com/coronadelmar/spyglass-hill",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/corona-del-mar/spyglass-hill.md"
+  },
+  {
+    "city": "Dana Point",
+    "status": "built",
+    "name": "Capistrano Beach",
+    "url": "https://propertytrue.com/danapoint/capistrano-beach",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/dana-point/capistrano-beach.md"
+  },
+  {
+    "city": "Dana Point",
+    "status": "built",
+    "name": "Lantern Village",
+    "url": "https://propertytrue.com/danapoint/lantern-village",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/dana-point/lantern-village.md"
+  },
+  {
+    "city": "Fullerton",
+    "status": "built",
+    "name": "Amerige Heights",
+    "url": "https://propertytrue.com/fullerton/amerige-heights",
+    "basis": "neighborhood",
+    "markdown": "submarkets/fullerton/amerige-heights.md"
+  },
+  {
+    "city": "Garden Grove",
+    "status": "built",
+    "name": "West Garden Grove",
+    "url": "https://propertytrue.com/gardengrove/west-garden-grove",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/garden-grove/west-garden-grove.md"
+  },
+  {
+    "city": "Huntington Beach",
+    "status": "built",
+    "name": "Bolsa Chica Heil",
+    "url": "https://propertytrue.com/huntingtonbeach/bolsa-chica-heil",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/huntington-beach/bolsa-chica-heil.md"
+  },
+  {
+    "city": "Huntington Beach",
+    "status": "built",
+    "name": "Downtown",
+    "url": "https://propertytrue.com/huntingtonbeach/downtown",
+    "basis": "neighborhood",
+    "markdown": "submarkets/huntington-beach/downtown.md"
+  },
+  {
+    "city": "Huntington Beach",
+    "status": "built",
+    "name": "Huntington Harbour",
+    "url": "https://propertytrue.com/huntingtonbeach/huntington-harbour",
+    "basis": "neighborhood",
+    "markdown": "submarkets/huntington-beach/huntington-harbour.md"
+  },
+  {
+    "city": "Huntington Beach",
+    "status": "built",
+    "name": "Northwest",
+    "url": "https://propertytrue.com/huntingtonbeach/northwest",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/huntington-beach/northwest.md"
+  },
+  {
+    "city": "Huntington Beach",
+    "status": "built",
+    "name": "Seacliff",
+    "url": "https://propertytrue.com/huntingtonbeach/seacliff",
+    "basis": "neighborhood",
+    "markdown": "submarkets/huntington-beach/seacliff.md"
+  },
+  {
+    "city": "Huntington Beach",
+    "status": "built",
+    "name": "Southeast",
+    "url": "https://propertytrue.com/huntingtonbeach/southeast",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/huntington-beach/southeast.md"
+  },
+  {
+    "city": "Irvine",
+    "status": "built",
+    "name": "Great Park",
+    "url": "https://propertytrue.com/irvine/great-park",
+    "basis": "neighborhood",
+    "markdown": "submarkets/irvine/great-park.md"
+  },
+  {
+    "city": "Irvine",
+    "status": "built",
+    "name": "Northwood",
+    "url": "https://propertytrue.com/irvine/northwood",
+    "basis": "neighborhood",
+    "markdown": "submarkets/irvine/northwood.md"
+  },
+  {
+    "city": "Irvine",
+    "status": "built",
+    "name": "Portola Springs",
+    "url": "https://propertytrue.com/irvine/portola-springs",
+    "basis": "neighborhood",
+    "markdown": "submarkets/irvine/portola-springs.md"
+  },
+  {
+    "city": "Irvine",
+    "status": "built",
+    "name": "Quail Hill",
+    "url": "https://propertytrue.com/irvine/quail-hill",
+    "basis": "neighborhood",
+    "markdown": "submarkets/irvine/quail-hill.md"
+  },
+  {
+    "city": "Irvine",
+    "status": "built",
+    "name": "Turtle Rock",
+    "url": "https://propertytrue.com/irvine/turtle-rock",
+    "basis": "neighborhood",
+    "markdown": "submarkets/irvine/turtle-rock.md"
+  },
+  {
+    "city": "Irvine",
+    "status": "built",
+    "name": "University Park",
+    "url": "https://propertytrue.com/irvine/university-park",
+    "basis": "neighborhood",
+    "markdown": "submarkets/irvine/university-park.md"
+  },
+  {
+    "city": "Irvine",
+    "status": "built",
+    "name": "Woodbridge",
+    "url": "https://propertytrue.com/irvine/woodbridge",
+    "basis": "neighborhood",
+    "markdown": "submarkets/irvine/woodbridge.md"
+  },
+  {
+    "city": "Laguna Beach",
+    "status": "built",
+    "name": "Emerald Bay",
+    "url": "https://propertytrue.com/lagunabeach/emerald-bay",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/laguna-beach/emerald-bay.md"
+  },
+  {
+    "city": "Laguna Beach",
+    "status": "built",
+    "name": "North Laguna",
+    "url": "https://propertytrue.com/lagunabeach/north-laguna",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/laguna-beach/north-laguna.md"
+  },
+  {
+    "city": "Laguna Beach",
+    "status": "built",
+    "name": "South Laguna",
+    "url": "https://propertytrue.com/lagunabeach/south-laguna",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/laguna-beach/south-laguna.md"
+  },
+  {
+    "city": "Laguna Beach",
+    "status": "built",
+    "name": "Temple Hills",
+    "url": "https://propertytrue.com/lagunabeach/temple-hills",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/laguna-beach/temple-hills.md"
+  },
+  {
+    "city": "Laguna Beach",
+    "status": "built",
+    "name": "Three Arch Bay",
+    "url": "https://propertytrue.com/lagunabeach/three-arch-bay",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/laguna-beach/three-arch-bay.md"
+  },
+  {
+    "city": "Laguna Beach",
+    "status": "built",
+    "name": "Top Of The World",
+    "url": "https://propertytrue.com/lagunabeach/top-of-the-world",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/laguna-beach/top-of-the-world.md"
+  },
+  {
+    "city": "Laguna Niguel",
+    "status": "built",
+    "name": "Bear Brand",
+    "url": "https://propertytrue.com/lagunaniguel/bear-brand",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/laguna-niguel/bear-brand.md"
+  },
+  {
+    "city": "Laguna Niguel",
+    "status": "built",
+    "name": "Crown Valley Highlands",
+    "url": "https://propertytrue.com/lagunaniguel/crown-valley-highlands",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/laguna-niguel/crown-valley-highlands.md"
+  },
+  {
+    "city": "Laguna Niguel",
+    "status": "built",
+    "name": "Kite Hill",
+    "url": "https://propertytrue.com/lagunaniguel/kite-hill",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/laguna-niguel/kite-hill.md"
+  },
+  {
+    "city": "Laguna Niguel",
+    "status": "built",
+    "name": "Niguel Summit",
+    "url": "https://propertytrue.com/lagunaniguel/niguel-summit",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/laguna-niguel/niguel-summit.md"
+  },
+  {
+    "city": "Laguna Niguel",
+    "status": "built",
+    "name": "Ocean Ranch",
+    "url": "https://propertytrue.com/lagunaniguel/ocean-ranch",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/laguna-niguel/ocean-ranch.md"
+  },
+  {
+    "city": "Laguna Niguel",
+    "status": "built",
+    "name": "Rancho Niguel",
+    "url": "https://propertytrue.com/lagunaniguel/rancho-niguel",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/laguna-niguel/rancho-niguel.md"
+  },
+  {
+    "city": "Lake Forest",
+    "status": "built",
+    "name": "Rancho De Los Alisos",
+    "url": "https://propertytrue.com/lakeforest/rancho-de-los-alisos",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/lake-forest/rancho-de-los-alisos.md"
+  },
+  {
+    "city": "Mission Viejo",
+    "status": "built",
+    "name": "Casta Del Sol",
+    "url": "https://propertytrue.com/missionviejo/casta-del-sol",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/mission-viejo/casta-del-sol.md"
+  },
+  {
+    "city": "Mission Viejo",
+    "status": "built",
+    "name": "Deane",
+    "url": "https://propertytrue.com/missionviejo/deane",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/mission-viejo/deane.md"
+  },
+  {
+    "city": "Mission Viejo",
+    "status": "built",
+    "name": "Mission Viejo Central",
+    "url": "https://propertytrue.com/missionviejo/mission-viejo-central",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/mission-viejo/mission-viejo-central.md"
+  },
+  {
+    "city": "Mission Viejo",
+    "status": "built",
+    "name": "Pacific Hills",
+    "url": "https://propertytrue.com/missionviejo/pacific-hills",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/mission-viejo/pacific-hills.md"
+  },
+  {
+    "city": "Mission Viejo",
+    "status": "built",
+    "name": "Palmia",
+    "url": "https://propertytrue.com/missionviejo/palmia",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/mission-viejo/palmia.md"
+  },
+  {
+    "city": "Newport Beach",
+    "status": "built",
+    "name": "Balboa",
+    "url": "https://propertytrue.com/newportbeach/balboa",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/newport-beach/balboa.md"
+  },
+  {
+    "city": "Newport Beach",
+    "status": "built",
+    "name": "Corona Del Mar",
+    "url": "https://propertytrue.com/newportbeach/corona-del-mar",
+    "basis": "neighborhood",
+    "markdown": "submarkets/newport-beach/corona-del-mar.md"
+  },
+  {
+    "city": "Newport Beach",
+    "status": "built",
+    "name": "Eastbluff",
+    "url": "https://propertytrue.com/newportbeach/eastbluff",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/newport-beach/eastbluff.md"
+  },
+  {
+    "city": "Newport Beach",
+    "status": "built",
+    "name": "Newport Coast",
+    "url": "https://propertytrue.com/newportbeach/newport-coast",
+    "basis": "neighborhood",
+    "markdown": "submarkets/newport-beach/newport-coast.md"
+  },
+  {
+    "city": "Newport Beach",
+    "status": "built",
+    "name": "Newport Heights",
+    "url": "https://propertytrue.com/newportbeach/newport-heights",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/newport-beach/newport-heights.md"
+  },
+  {
+    "city": "Newport Beach",
+    "status": "built",
+    "name": "Westcliff",
+    "url": "https://propertytrue.com/newportbeach/westcliff",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/newport-beach/westcliff.md"
+  },
+  {
+    "city": "Orange",
+    "status": "built",
+    "name": "Old Towne",
+    "url": "https://propertytrue.com/orange/old-towne",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/orange/old-towne.md"
+  },
+  {
+    "city": "Orange",
+    "status": "built",
+    "name": "Orange Park Acres",
+    "url": "https://propertytrue.com/orange/orange-park-acres",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/orange/orange-park-acres.md"
+  },
+  {
+    "city": "San Clemente",
+    "status": "built",
+    "name": "Forster Ranch",
+    "url": "https://propertytrue.com/sanclemente/forster-ranch",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/san-clemente/forster-ranch.md"
+  },
+  {
+    "city": "San Clemente",
+    "status": "built",
+    "name": "Talega",
+    "url": "https://propertytrue.com/sanclemente/talega",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/san-clemente/talega.md"
+  },
+  {
+    "city": "Santa Ana",
+    "status": "built",
+    "name": "Downtown Santa Ana",
+    "url": "https://propertytrue.com/santaana/downtown-santa-ana",
+    "basis": "neighborhood",
+    "markdown": "submarkets/santa-ana/downtown-santa-ana.md"
+  },
+  {
+    "city": "Santa Ana",
+    "status": "built",
+    "name": "Riverview West",
+    "url": "https://propertytrue.com/santaana/riverview-west",
+    "basis": "neighborhood",
+    "markdown": "submarkets/santa-ana/riverview-west.md"
+  },
+  {
+    "city": "Seal Beach",
+    "status": "built",
+    "name": "College Park East",
+    "url": "https://propertytrue.com/sealbeach/college-park-east",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/seal-beach/college-park-east.md"
+  },
+  {
+    "city": "Seal Beach",
+    "status": "built",
+    "name": "Leisure World",
+    "url": "https://propertytrue.com/sealbeach/leisure-world",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/seal-beach/leisure-world.md"
+  },
+  {
+    "city": "Tustin",
+    "status": "built",
+    "name": "Tustin Legacy",
+    "url": "https://propertytrue.com/tustin/tustin-legacy",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/tustin/tustin-legacy.md"
+  },
+  {
+    "city": "Tustin",
+    "status": "built",
+    "name": "Tustin Ranch",
+    "url": "https://propertytrue.com/tustin/tustin-ranch",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/tustin/tustin-ranch.md"
+  },
+  {
+    "city": "Yorba Linda",
+    "status": "built",
+    "name": "Bryant Ranch",
+    "url": "https://propertytrue.com/yorbalinda/bryant-ranch",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/yorba-linda/bryant-ranch.md"
+  },
+  {
+    "city": "Yorba Linda",
+    "status": "built",
+    "name": "East Lake Village",
+    "url": "https://propertytrue.com/yorbalinda/east-lake-village",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/yorba-linda/east-lake-village.md"
+  },
+  {
+    "city": "Yorba Linda",
+    "status": "built",
+    "name": "Travis Ranch",
+    "url": "https://propertytrue.com/yorbalinda/travis-ranch",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/yorba-linda/travis-ranch.md"
+  },
+  {
+    "city": "Yorba Linda",
+    "status": "built",
+    "name": "Vista Del Verde",
+    "url": "https://propertytrue.com/yorbalinda/vista-del-verde",
+    "basis": "citywide ZIP-code context",
+    "markdown": "submarkets/yorba-linda/vista-del-verde.md"
+  }
+]

@@ -10,3 +10,5 @@ node_modules/
 # Private investor materials — never deploy or commit
 private/
 .data/
+__pycache__/
+market-data/.cache/
