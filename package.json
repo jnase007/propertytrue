@@ -2,8 +2,15 @@
   "name": "propertytrue",
   "private": true,
   "scripts": {
+    "build": "node scripts/prepare-deploy.mjs",
     "build:markdown": "node scripts/build-agent-markdown.mjs",
-    "build:costamesa": "node scripts/build-costamesa.mjs"
+    "build:costamesa": "node scripts/build-costamesa.mjs",
+    "seo:inject": "node scripts/inject-entity-jsonld.mjs",
+    "seo:market-report": "node scripts/apply-city-market-report.mjs costa-mesa",
+    "seo:sitemap": "node scripts/refresh-sitemap-lastmod.mjs",
+    "seo:robots": "node scripts/validate-robots.mjs",
+    "indexnow": "node scripts/indexnow-submit.mjs",
+    "indexnow:dry": "node scripts/indexnow-submit.mjs --dry-run"
   },
   "dependencies": {
     "@vercel/functions": "^4.0.8"

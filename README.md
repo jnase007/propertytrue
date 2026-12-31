@@ -55,6 +55,13 @@ Optional: point nameservers to `ns1.vercel-dns.com` / `ns2.vercel-dns.com` inste
    - Optional `www` `CNAME` → `jnase007.github.io`
 5. Wait for HTTPS certificate (can take minutes–hours)
 
+## Search, IndexNow, and Bing
+
+- `robots.txt` allows public pages and the major AI crawlers, and blocks `/admin` and thank-you URLs.
+- Site-wide Organization and Person JSON-LD is injected with `npm run seo:inject`.
+- IndexNow setup and submit commands are in [docs/indexnow.md](docs/indexnow.md).
+- Bing Webmaster verification reads `BING_MSVALIDATE_01` or `config/seo.json` during the Vercel build.
+
 ## Local preview
 
 ```bash

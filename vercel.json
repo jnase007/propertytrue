@@ -1,5 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "node scripts/prepare-deploy.mjs",
+  "outputDirectory": ".",
   "crons": [
     {
       "path": "/api/costamesa-equity-cron",
@@ -2033,6 +2035,15 @@
         {
           "key": "X-Robots-Tag",
           "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/0e1af727c3613f74ac9889944a810d80.txt",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
         }
       ]
     }
