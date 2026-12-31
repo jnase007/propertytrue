@@ -123,6 +123,9 @@ function isCostamesaStatic(pathname: string): boolean {
     pathname === "/costamesa/retention.js" ||
     pathname === "/costamesa/market-report.css" ||
     pathname === "/costamesa/market-report.js" ||
+    pathname === "/costamesa/address-autocomplete.css" ||
+    pathname === "/costamesa/address-autocomplete.js" ||
+    pathname === "/costamesa/market-catalog.json" ||
     pathname === "/costamesa/README.md"
   );
 }
