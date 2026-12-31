@@ -38,18 +38,206 @@
   text-underline-offset: 0.15em;
 }
 .cm-market-chart {
-  margin: 1rem 0 1.4rem;
+  margin: 1.1rem 0 1.6rem;
 }
-.cm-market-chart svg {
-  width: 100%;
-  height: auto;
+.cm-chart-title {
+  margin: 0 0 0.35rem;
+  color: #04183b;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.35rem;
+  font-weight: 500;
+}
+.cm-chart-callout,
+.cm-chart-source,
+.cm-chart-legend-single {
+  margin: 0.25rem 0 0.55rem;
+  color: #04183b;
+  font-size: 0.95rem;
+}
+.cm-chart-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem 1rem;
+  list-style: none;
+  margin: 0 0 0.6rem;
+  padding: 0;
+  color: #04183b;
+}
+.cm-chart-swatch {
+  display: inline-block;
+  width: 0.85rem;
+  height: 0.85rem;
+  margin-right: 0.35rem;
+  vertical-align: -0.1rem;
+  border: 1px solid #04183b;
+}
+.cm-chart-frame {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0.2rem 0.45rem;
+  padding: 0.7rem 0.65rem 0.45rem 0.4rem;
   background: #fff;
   border: 1px solid rgba(4, 24, 59, 0.14);
+  overflow: visible;
+}
+.cm-chart-y {
+  display: flex;
+  align-items: stretch;
+  gap: 0.28rem;
+  height: 240px;
+}
+.cm-chart-y-title,
+.cm-chart-x-title {
+  color: #04183b;
+  font-family: Manrope, system-ui, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+.cm-chart-y-title {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  text-align: center;
+  line-height: 1.15;
+}
+.cm-chart-y-ticks {
+  position: relative;
+  width: 4.15rem;
+}
+.cm-chart-y-tick {
+  position: absolute;
+  right: 0;
+  transform: translateY(-50%);
+  color: #04183b;
+  font-family: Manrope, system-ui, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+}
+.cm-chart-main {
+  min-width: 0;
+}
+.cm-chart-plot {
+  position: relative;
+  height: 240px;
+}
+.cm-market-chart svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  background: transparent;
+  border: 0;
+}
+.cm-chart-x {
+  position: relative;
+  height: 2.7rem;
+  margin-top: 0.2rem;
+}
+.cm-chart-x-tick {
+  position: absolute;
+  top: 0;
+  transform: translateX(-50%);
+  color: #04183b;
+  font-family: Manrope, system-ui, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+.cm-chart-x-tick.is-first {
+  transform: none;
+}
+.cm-chart-x-tick.is-last {
+  transform: translateX(-100%);
+}
+.cm-chart-x-title {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+}
+.cm-chart-point {
+  appearance: none;
+  position: absolute;
+  z-index: 2;
+  width: 14px;
+  height: 14px;
+  margin: -7px 0 0 -7px;
+  padding: 0;
+  border: 2.5px solid #1a4fbf;
+  border-radius: 50%;
+  background: #fff;
+  cursor: pointer;
+}
+.cm-chart-point::before {
+  content: "";
+  position: absolute;
+  inset: -8px;
+}
+.cm-chart-point:hover,
+.cm-chart-point:focus {
+  background: #1a4fbf;
+}
+.cm-chart-point:focus {
+  outline: 2px solid #04183b;
+  outline-offset: 3px;
+}
+.cm-chart-tooltip {
+  position: absolute;
+  z-index: 4;
+  transform: translate(-50%, calc(-100% - 10px));
+  max-width: min(18rem, calc(100% - 1rem));
+  padding: 0.4rem 0.55rem;
+  background: #04183b;
+  color: #fff;
+  font-size: 0.85rem;
+  line-height: 1.35;
+  pointer-events: none;
+}
+.cm-chart-tooltip.is-below {
+  transform: translate(-50%, 12px);
+}
+.cm-chart-values {
+  margin-top: 0.55rem;
+}
+.cm-chart-values summary {
+  cursor: pointer;
+  color: #1a4fbf;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
 }
 .cm-market-chart figcaption {
-  margin-top: 0.45rem;
-  color: #31405c;
-  font-size: 0.92rem;
+  margin-top: 0;
+  color: #04183b;
+  font-size: 1.35rem;
+}
+@media (max-width: 640px) {
+  .cm-chart-month-alt {
+    display: none;
+  }
+  .cm-chart-y,
+  .cm-chart-plot {
+    height: 220px;
+  }
+  .cm-chart-y-ticks {
+    width: 3.9rem;
+  }
+  .cm-chart-y-tick,
+  .cm-chart-x-tick,
+  .cm-chart-y-title,
+  .cm-chart-x-title {
+    font-size: 0.72rem;
+  }
+  .cm-chart-point {
+    width: 16px;
+    height: 16px;
+    margin: -8px 0 0 -8px;
+  }
+  .cm-market-chart {
+    scroll-margin-bottom: 5.5rem;
+  }
 }
 #monthly-market-report {
   scroll-margin-top: 7.5rem;
