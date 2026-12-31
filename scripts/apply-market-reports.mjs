@@ -53,14 +53,26 @@ function upsertHead(html, id, json) {
 }
 
 function upsertCss(html) {
-  if (html.includes("market-report.css")) return html;
+  if (html.includes("market-report.css")) {
+    return html.replace(/market-report\.css\?v=[^"]+/, "market-report.css?v=mr-5");
+  }
   if (html.includes("costamesa.css")) {
     return html.replace(
       /(<link rel="stylesheet" href="\/costamesa\/costamesa\.css[^"]*" \/>)/,
-      `$1\n  <link rel="stylesheet" href="/costamesa/market-report.css?v=mr-1" />`,
+      `$1\n  <link rel="stylesheet" href="/costamesa/market-report.css?v=mr-5" />`,
     );
   }
-  return html.replace("</head>", `  <link rel="stylesheet" href="/costamesa/market-report.css?v=mr-1" />\n</head>`);
+  return html.replace("</head>", `  <link rel="stylesheet" href="/costamesa/market-report.css?v=mr-5" />\n</head>`);
+}
+
+function upsertJs(html) {
+  if (html.includes("market-report.js")) {
+    return html.replace(/market-report\.js\?v=[^"]+/, "market-report.js?v=mr-5");
+  }
+  if (html.includes("</body>")) {
+    return html.replace("</body>", `  <script src="/costamesa/market-report.js?v=mr-5" defer></script>\n</body>`);
+  }
+  return html;
 }
 
 function upsertSection(html, section) {
@@ -77,6 +89,7 @@ function upsertSection(html, section) {
 function applyFile(file, section, dataset, faq, url) {
   let html = readFileSync(file, "utf8");
   html = upsertCss(html);
+  html = upsertJs(html);
   html = upsertHead(html, "propertytrue-market-dataset", dataset);
   html = upsertHead(html, "propertytrue-market-faq", faqJsonLd(faq, url));
   html = upsertSection(html, section);
