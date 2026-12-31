@@ -11,6 +11,13 @@ import {
   renderCityReport,
   renderNeighborhoodReport,
 } from "../lib/render-market-report.mjs";
+import {
+  breakdownHtml,
+  briefHtml,
+  buildCommunityModel,
+  communityJsonLd,
+  heroFiguresHtml,
+} from "../lib/community-score.mjs";
 
 const ROOT = new URL("..", import.meta.url).pathname;
 const DATA = join(ROOT, "market-data");
@@ -54,23 +61,23 @@ function upsertHead(html, id, json) {
 
 function upsertCss(html) {
   if (html.includes("market-report.css")) {
-    return html.replace(/market-report\.css\?v=[^"]+/, "market-report.css?v=mr-5");
+    return html.replace(/market-report\.css\?v=[^"]+/, "market-report.css?v=mr-6");
   }
   if (html.includes("costamesa.css")) {
     return html.replace(
       /(<link rel="stylesheet" href="\/costamesa\/costamesa\.css[^"]*" \/>)/,
-      `$1\n  <link rel="stylesheet" href="/costamesa/market-report.css?v=mr-5" />`,
+      `$1\n  <link rel="stylesheet" href="/costamesa/market-report.css?v=mr-6" />`,
     );
   }
-  return html.replace("</head>", `  <link rel="stylesheet" href="/costamesa/market-report.css?v=mr-5" />\n</head>`);
+  return html.replace("</head>", `  <link rel="stylesheet" href="/costamesa/market-report.css?v=mr-6" />\n</head>`);
 }
 
 function upsertJs(html) {
   if (html.includes("market-report.js")) {
-    return html.replace(/market-report\.js\?v=[^"]+/, "market-report.js?v=mr-5");
+    return html.replace(/market-report\.js\?v=[^"]+/, "market-report.js?v=mr-6");
   }
   if (html.includes("</body>")) {
-    return html.replace("</body>", `  <script src="/costamesa/market-report.js?v=mr-5" defer></script>\n</body>`);
+    return html.replace("</body>", `  <script src="/costamesa/market-report.js?v=mr-6" defer></script>\n</body>`);
   }
   return html;
 }
@@ -86,13 +93,31 @@ function upsertSection(html, section) {
   throw new Error("No insertion point for market report section");
 }
 
-function applyFile(file, section, dataset, faq, url) {
+function upsertHero(html, figures, brief) {
+  html = html.replace(/<div class="cm-hero-figures[\s\S]*?<\/div>/, "");
+  html = html.replace(/<section class="cm-market-brief"[\s\S]*?<\/section>\s*/, "");
+  if (!figures) return html;
+  if (html.includes("cm-hero-copy")) {
+    html = html.replace(/(<div class="cm-wrap cm-hero-copy">[\s\S]*?<\/h1>)/, (match) => `${match}\n          ${figures}`);
+    html = html.replace(/(<section class="cm-hero-scroll"[\s\S]*?<\/section>)/, (match) => `${match}\n    ${brief}`);
+    return html;
+  }
+  if (html.includes('<section class="cm-hero">')) {
+    html = html.replace(/(<section class="cm-hero">[\s\S]*?<\/h1>)/, (match) => `${match}${figures}`);
+    html = html.replace(/(<section class="cm-hero">[\s\S]*?<\/section>)/, (match) => `${match}${brief}`);
+  }
+  return html;
+}
+
+function applyFile(file, section, dataset, faq, url, community) {
   let html = readFileSync(file, "utf8");
   html = upsertCss(html);
   html = upsertJs(html);
   html = upsertHead(html, "propertytrue-market-dataset", dataset);
   html = upsertHead(html, "propertytrue-market-faq", faqJsonLd(faq, url));
-  html = upsertSection(html, section);
+  if (community) html = upsertHead(html, "propertytrue-community-score", communityJsonLd(community.model, url));
+  html = upsertSection(html, community ? section.replace("<!--COMMUNITY-SCORE-->", () => community.breakdown) : section);
+  if (community) html = upsertHero(html, community.figures, community.brief);
   if (html.includes("cm-jump-row") && !html.includes('href="#monthly-market-report"')) {
     html = html.replace(
       '<a href="#local-data">Local data</a>',
@@ -100,6 +125,25 @@ function applyFile(file, section, dataset, faq, url) {
     );
   }
   writeFileSync(file, html);
+}
+
+const inputsPath = join(DATA, "community-inputs.json");
+const inputs = existsSync(inputsPath) ? JSON.parse(readFileSync(inputsPath, "utf8")) : null;
+
+function zipList(rows) {
+  return (rows || []).map((row) => (typeof row === "string" ? row : row.zip)).filter(Boolean);
+}
+
+function communityFor(options) {
+  if (!inputs) return null;
+  const model = buildCommunityModel({ ...options, inputs });
+  const plain = options.plainHero;
+  return {
+    model,
+    figures: heroFiguresHtml(model, plain),
+    brief: briefHtml(model),
+    breakdown: breakdownHtml(model),
+  };
 }
 
 const built = [];
@@ -115,8 +159,18 @@ for (const file of cityFiles()) {
     missing.push(report.site.url);
     continue;
   }
+  const community = communityFor({
+    placeName: report.city,
+    cityName: report.city,
+    neighborhood: false,
+    metrics: report.current,
+    cityMetrics: report.current,
+    zipCodes: zipList(report.site?.zips || report.zips),
+    zipFallback: false,
+    plainHero: false,
+  });
   for (const htmlFile of files) {
-    applyFile(htmlFile, rendered.html, datasetJsonLd(report), rendered.faq, report.site.url);
+    applyFile(htmlFile, rendered.html, datasetJsonLd(report), rendered.faq, report.site.url, community);
     built.push(htmlFile.replace(ROOT, ""));
   }
 }
@@ -153,8 +207,21 @@ for (const entry of index) {
     },
     citation: [{ "@type": "CreativeWork", "name": "Zillow Research", url: "https://www.zillow.com/research/data/" }],
   };
+  const ownZips = zipList(sub.zips);
+  const cityZips = zipList(cityReport?.site?.zips || cityReport?.zips);
   for (const htmlFile of files) {
-    applyFile(htmlFile, rendered.html, dataset, rendered.faq, entry.url);
+    const page = readFileSync(htmlFile, "utf8");
+    const community = communityFor({
+      placeName: entry.name,
+      cityName: entry.city,
+      neighborhood: true,
+      metrics: sub.neighborhood?.metrics || {},
+      cityMetrics: cityReport?.current || {},
+      zipCodes: ownZips.length ? ownZips : cityZips,
+      zipFallback: ownZips.length === 0,
+      plainHero: !page.includes("cm-hero-copy"),
+    });
+    applyFile(htmlFile, rendered.html, dataset, rendered.faq, entry.url, community);
     built.push(htmlFile.replace(ROOT, ""));
   }
 }
