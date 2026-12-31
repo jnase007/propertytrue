@@ -34,7 +34,7 @@ node scripts/indexnow-submit.mjs --all
 node scripts/indexnow-submit.mjs --base https://propertytrue.com
 ```
 
-A `200` or `202` response means IndexNow received the batch. It does not mean every URL is indexed.
+A `200` or `202` response means IndexNow received the batch. It does not mean every URL is indexed. If IndexNow returns `403 SiteVerificationNotCompleted`, the script retries for about a minute while the key file is verified.
 
 ## Post-deploy
 

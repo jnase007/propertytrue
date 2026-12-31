@@ -137,13 +137,22 @@ async function main() {
     await waitForKeyFile();
   }
 
-  const response = await fetch(endpoint, {
-    method: "POST",
-    headers: { "Content-Type": "application/json; charset=utf-8" },
-    body: JSON.stringify(payload),
-  });
-  const text = await response.text();
-  console.log(`IndexNow response ${response.status}${text ? `: ${text}` : ""}`);
+  let response;
+  let text = "";
+  for (let attempt = 1; attempt <= 6; attempt += 1) {
+    response = await fetch(endpoint, {
+      method: "POST",
+      headers: { "Content-Type": "application/json; charset=utf-8" },
+      body: JSON.stringify(payload),
+    });
+    text = await response.text();
+    console.log(`IndexNow response ${response.status}${text ? `: ${text}` : ""}`);
+    if (response.status === 200 || response.status === 202) break;
+    const pendingVerify = response.status === 403 && text.includes("SiteVerificationNotCompleted");
+    if (!pendingVerify || attempt === 6) break;
+    console.log(`IndexNow key verification still pending; retry ${attempt}/6`);
+    await new Promise((resolve) => setTimeout(resolve, 15000));
+  }
   if (response.status !== 200 && response.status !== 202) {
     process.exitCode = 1;
   }
