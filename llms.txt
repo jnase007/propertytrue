@@ -26,6 +26,10 @@ Public pages are listed at https://propertytrue.com/sitemap.xml. Public pages ar
 - [Home](https://propertytrue.com/): Principal real estate capital brand for operators and investors.
 - [Markets](https://propertytrue.com/markets): Orange County market guides grouped by region, with labeled median sale prices.
 
+## Market reports
+
+City pages are set up for monthly housing-market reports. Each report slot covers median price, days on market, inventory, year-over-year change, and price cuts, and cites public Redfin Data Center and Zillow Research data. The Costa Mesa city page is the first page with that slot: https://propertytrue.com/costamesa. Placeholder labels on that page are not live market statistics.
+
 ## Brand
 
 - [About](https://propertytrue.com/about.html): About Justin Nassie, Principal of Property True — private real estate capital, operator partnerships, and long-horizon investing.

@@ -11,9 +11,12 @@ import { MESA_VERDE_FAQS, MESA_VERDE_SECTIONS, MESA_VERDE_SEO } from "../costame
 import { SUBMARKET_GUIDES } from "../costamesa/data/submarket-guides.mjs";
 import { POCKETS } from "../costamesa/data/pockets.mjs";
 import { GUIDES } from "../costamesa/data/guides.mjs";
+import { entityJsonLdScript } from "../lib/entity-jsonld.mjs";
+import { marketReportJsonLdScript, marketReportSectionHtml } from "../lib/market-report.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const updates = JSON.parse(readFileSync(join(ROOT, "costamesa/data/updates.json"), "utf8"));
+const costaMesaMarketReport = JSON.parse(readFileSync(join(ROOT, "data/market-reports/costa-mesa.json"), "utf8"));
 
 const SITES = {
   re: {
@@ -833,6 +836,8 @@ writeFile("sites/costamesa-path/index.html", `<!DOCTYPE html>
   <meta property="og:url" content="https://propertytrue.com/costamesa" />
   <meta property="og:image" content="https://propertytrue.com/costamesa/assets/heroes/hub-day.jpg" />
   <script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@graph": [{ "@type": "WebPage", name: "Costa Mesa", url: "https://propertytrue.com/costamesa" }, { "@type": "Place", name: "Costa Mesa", containedInPlace: { "@type": "AdministrativeArea", name: "Orange County, California" } }, { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Costa Mesa", item: "https://propertytrue.com/costamesa" }] }, faqSchema(hubFaqsLive, "https://propertytrue.com/costamesa")] })}</script>
+  ${entityJsonLdScript()}
+  ${marketReportJsonLdScript(costaMesaMarketReport)}
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
@@ -892,6 +897,7 @@ writeFile("sites/costamesa-path/index.html", `<!DOCTYPE html>
     <section class="cm-section" id="alerts" data-section="Listing alerts"><div class="cm-wrap" style="max-width:760px"><div class="cm-kicker">Listing alerts</div><h2>New-listing alerts</h2><p class="cm-lead">Tell us the Costa Mesa area you want to watch. Live MLS search is not on this site yet.</p>${tools("Costa Mesa").alerts}</div></section>
     <section class="cm-section cm-section-soft" id="overview" data-section="Overview"><div class="cm-wrap cm-prose"><div class="cm-kicker">City overview</div><h2>Costa Mesa at a glance</h2><p>Costa Mesa is an Orange County city between Newport Beach, Santa Ana, Irvine, and Huntington Beach. The city history page says it incorporated in 1953. This hub groups the city into six submarkets used in Justin Nassie’s late-2026 research: Eastside, Mesa Verde, Westside, South Coast Metro, Central and SoBeCa, and College Park and Mesa del Mar.</p><p>All six neighborhood guides are live: Eastside, Mesa Verde, Westside, South Coast Metro, Central and SoBeCa, and College Park and Mesa del Mar. Market figures below are approximate list-price benchmarks, not live MLS data.</p><p>Source: <a href="https://www.costamesaca.gov/community/about/history">City of Costa Mesa history</a>. Price source: Justin Nassie neighborhood research, compiled Dec. 29, 2026.</p></div></section>
     <section class="cm-section cm-section-soft" id="market" data-section="Market"><div class="cm-wrap"><div class="cm-kicker">Market snapshot</div><h2>Costa Mesa submarkets, late 2026</h2>${marketTable()}</div></section>
+    ${marketReportSectionHtml(costaMesaMarketReport)}
     <section class="cm-section" id="submarkets" data-section="Submarkets"><div class="cm-wrap"><div class="cm-kicker">Neighborhoods</div><h2>Costa Mesa submarkets</h2><div class="cm-hood-grid">${NEIGHBORHOODS.map(hubCard).join("")}</div></div></section>
     <section class="cm-section" id="siblings" data-section="Markets"><div class="cm-wrap"><div class="cm-kicker">Nearby markets</div><h2>Sibling markets</h2><div class="cm-related"><a href="/irvine">Irvine</a><a href="/newportbeach">Newport Beach</a></div></div></section>
     <section class="cm-section cm-section-soft" id="qa" data-section="Q&amp;A"><div class="cm-wrap"><h2>Costa Mesa questions</h2>${faqHtml(hubFaqsLive)}</div></section>

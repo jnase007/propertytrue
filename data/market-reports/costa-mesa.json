@@ -1,0 +1,19 @@
+{
+  "city": "Costa Mesa",
+  "slug": "costamesa",
+  "url": "https://propertytrue.com/costamesa",
+  "datasetName": "Costa Mesa monthly housing market report",
+  "datasetDescription": "Monthly Costa Mesa housing-market slot for median price, days on market, inventory, year-over-year change, and price cuts. Figures will be compiled from public Redfin Data Center and Zillow Research data. Values are unpublished until a sourced monthly drop is wired.",
+  "asOfMonth": "December",
+  "asOfYear": 2026,
+  "temporalCoverage": "2026-12",
+  "dateModified": "2026-12-31",
+  "status": "placeholder",
+  "metrics": {
+    "medianPrice": null,
+    "daysOnMarket": null,
+    "inventory": null,
+    "yoy": null,
+    "priceCuts": null
+  }
+}

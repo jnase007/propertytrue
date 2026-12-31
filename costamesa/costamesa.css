@@ -594,6 +594,50 @@ html { scroll-padding-bottom: 7.5rem; }
   color: var(--muted);
   line-height: 1.6;
 }
+.cm-h2-answer {
+  margin: -0.35rem 0 1rem;
+  max-width: 62ch;
+  color: #31405c;
+  font-size: 1.02rem;
+  line-height: 1.65;
+}
+.cm-market-asof {
+  margin: 0 0 0.85rem;
+  color: var(--navy);
+  font-weight: 600;
+  font-size: 0.98rem;
+}
+.cm-market-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin: 1.2rem 0 1rem;
+}
+.cm-market-metric {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  padding: 1rem 1.05rem 1.1rem;
+}
+.cm-market-metric h2 {
+  font-size: 1.35rem;
+  margin: 0 0 0.45rem;
+}
+.cm-market-value {
+  margin: 0;
+  color: var(--navy);
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+.cm-market-metric a,
+.cm-section .cm-fine a {
+  color: var(--blue-deep);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+#monthly-market-report {
+  scroll-margin-top: 7.5rem;
+  padding-bottom: 6.5rem;
+}
 .cm-idx-slot { display: none; }
 
 .cm-homes { display: grid; gap: 2rem; }
