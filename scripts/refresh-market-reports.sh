@@ -10,6 +10,7 @@ else
   echo "Market data refresh failed. Keeping the previous month's JSON."
 fi
 
+python3 scripts/build-community-inputs.py
 node scripts/apply-market-reports.mjs
 node scripts/refresh-sitemap-lastmod.mjs
 node scripts/update-market-llms.mjs
