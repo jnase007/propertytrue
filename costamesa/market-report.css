@@ -332,7 +332,7 @@
 }
 .cm-hero-sticky {
   position: relative;
-  height: 420px;
+  height: 610px;
 }
 .cm-hero-copy,
 body:has(#monthly-market-report) .cm-hero-scroll .cm-hero-copy {
@@ -363,7 +363,7 @@ body:has(#monthly-market-report) .cm-hero-scroll .cm-hero-copy {
   }
   .cm-hero-sticky {
     position: relative;
-    height: 420px;
+    height: 610px;
   }
 }
 .cm-hero h1 {
@@ -372,11 +372,11 @@ body:has(#monthly-market-report) .cm-hero-scroll .cm-hero-copy {
 }
 @media (max-width: 759px) {
   .cm-hero-sticky {
-    height: 372px;
+    height: 608px;
   }
   @media (prefers-reduced-motion: reduce) {
     .cm-hero-sticky {
-      height: 372px;
+      height: 608px;
     }
   }
   .cm-hero {
