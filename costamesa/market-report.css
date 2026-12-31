@@ -327,6 +327,83 @@
     min-width: 7.4rem;
   }
 }
+.cm-hero-scroll {
+  height: auto;
+}
+.cm-hero-sticky {
+  position: relative;
+  height: 420px;
+}
+.cm-hero-copy,
+body:has(#monthly-market-report) .cm-hero-scroll .cm-hero-copy {
+  bottom: 1.15rem;
+}
+.cm-hero-copy h1 {
+  font-size: clamp(2.15rem, 4.2vw, 3.35rem);
+  margin: 0.4rem 0 0.35rem;
+}
+.cm-hero-figures {
+  margin-top: 0.45rem;
+}
+.cm-hero-actions {
+  margin-top: 0.7rem;
+}
+.cm-hero {
+  padding: 1.25rem 0 0.85rem;
+}
+.cm-market-brief {
+  padding: 0.85rem 0 0.9rem;
+}
+.cm-market-brief p {
+  line-height: 1.5;
+}
+@media (prefers-reduced-motion: reduce) {
+  .cm-hero-scroll {
+    height: auto;
+  }
+  .cm-hero-sticky {
+    position: relative;
+    height: 420px;
+  }
+}
+.cm-hero h1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin: 0.45rem 0 0.4rem;
+}
+@media (max-width: 759px) {
+  .cm-hero-sticky {
+    height: 372px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .cm-hero-sticky {
+      height: 372px;
+    }
+  }
+  .cm-hero {
+    padding: 0.7rem 0 0.55rem;
+  }
+  .cm-hero h1 {
+    font-size: 1.7rem;
+  }
+  .cm-market-brief {
+    padding: 0.75rem 0 0.8rem;
+  }
+  .cm-market-brief p {
+    font-size: 0.95rem;
+    line-height: 1.45;
+  }
+  .cm-hero-copy,
+  body:has(#monthly-market-report) .cm-hero-scroll .cm-hero-copy {
+    bottom: 0.85rem;
+  }
+  .cm-hero-scroll .cm-hero-copy h1 {
+    font-size: 1.78rem;
+  }
+  .cm-hero-copy .cm-lead {
+    font-size: 0.92rem;
+    line-height: 1.4;
+  }
+}
 #monthly-market-report h2 {
   margin-top: 1.8rem;
 }

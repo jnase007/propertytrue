@@ -165,3 +165,9 @@
   .cm-hero-copy .cm-lead { font-size: 1rem; }
   .cm-bar { grid-template-columns: 1fr; }
 }
+body:has(#monthly-market-report) .cm-hero-copy { bottom: 1.15rem; }
+@media (max-width: 759px) {
+  body:has(#monthly-market-report) .cm-hero-copy { bottom: 0.85rem; }
+  body:has(#monthly-market-report) .cm-hero-scroll .cm-hero-copy h1 { font-size: 1.78rem; }
+  body:has(#monthly-market-report) .cm-hero-copy .cm-lead { font-size: 0.92rem; line-height: 1.35; }
+}
