@@ -4,9 +4,9 @@
   --muted: #6b7280;
   --line: rgba(15, 17, 20, 0.08);
   --line-strong: rgba(47, 111, 237, 0.28);
-  --paper: #f7f9fc;
-  --paper-soft: #eef3f9;
-  --paper-warm: #e6edf6;
+  --paper: #faf8f5;
+  --paper-soft: #f3efe7;
+  --paper-warm: #e9e1d4;
   --gold: #2f6fed;
   --gold-deep: #1a4fbf;
   --gold-soft: #7eb0ff;
@@ -4881,4 +4881,275 @@ body.is-scrolled .site-header .nav-group-btn:focus-visible,
 body.is-scrolled .site-header .nav-group.is-open .nav-group-btn {
   color: #fff;
   background: #1d4ed8;
+}
+
+/* ── SoCal soften: warmer paper, photo heroes, readable overlays ── */
+:root {
+  --paper: #faf8f5;
+  --paper-soft: #f3efe7;
+  --paper-warm: #e9e1d4;
+  --line: rgba(42, 36, 28, 0.09);
+}
+html { background: #f7f4ef; }
+body {
+  background-color: #f7f4ef;
+  background-image:
+    radial-gradient(1100px 520px at 92% -10%, rgba(47,111,237,0.07), transparent 58%),
+    radial-gradient(900px 480px at -12% 12%, rgba(196,165,116,0.12), transparent 52%),
+    linear-gradient(180deg, #fbf8f3 0%, #f6f1e8 48%, #f1ebe1 100%);
+}
+.site-header {
+  background-color: #faf8f5 !important;
+}
+.deal-tabs {
+  background-color: #faf8f5 !important;
+}
+.section-soft {
+  background:
+    radial-gradient(900px 300px at 0% 0%, rgba(196,165,116,0.10), transparent 55%),
+    linear-gradient(180deg, #efe8dc 0%, #f7f4ef 100%);
+}
+.page-hero + .section,
+.page-hero + .section-soft,
+.section-after-hero {
+  background: #f7f4ef;
+}
+.page-hero + .section::before,
+.page-hero + .section-soft::before,
+.section-after-hero::before {
+  background: linear-gradient(180deg, rgba(28, 36, 52, 0.05), transparent);
+}
+
+.page-hero.page-hero-photo,
+.page-hero.page-hero-about {
+  background-color: #0b1628 !important;
+  background-repeat: no-repeat !important;
+  background-size: cover !important;
+  background-position: center !important;
+}
+.page-hero.page-hero-photo::before,
+.page-hero.page-hero-about::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  right: 0;
+  top: 0;
+  border-radius: 0;
+  filter: none;
+  animation: none;
+  opacity: 1;
+  z-index: 1;
+  background:
+    linear-gradient(105deg, rgba(8,14,26,0.78) 0%, rgba(11,22,40,0.64) 44%, rgba(12,28,52,0.42) 100%),
+    linear-gradient(180deg, rgba(8,14,26,0.32) 0%, rgba(11,22,40,0.16) 52%, rgba(8,14,26,0.42) 100%);
+  pointer-events: none;
+}
+.page-hero .container,
+.page-hero .container.reveal,
+.page-hero .about-hero-grid,
+.deal-page .page-hero .container,
+.deal-page .page-hero .container.reveal {
+  position: relative;
+  z-index: 2 !important;
+}
+.page-hero.page-hero-photo .bg-type,
+.page-hero.page-hero-about .bg-type {
+  opacity: 0.28;
+}
+.page-hero.page-hero-photo::after,
+.page-hero.page-hero-about::after {
+  background: linear-gradient(90deg, transparent, rgba(196,176,140,0.42), transparent);
+  box-shadow: none;
+}
+.page-hero.page-hero-photo p,
+.page-hero.page-hero-photo .lead,
+.page-hero.page-hero-about p,
+.page-hero.page-hero-about .lead {
+  color: rgba(255,255,255,0.9) !important;
+  -webkit-text-fill-color: rgba(255,255,255,0.9) !important;
+}
+.page-hero.page-hero-photo .kicker,
+.page-hero.page-hero-about .kicker {
+  color: #d7e6ff !important;
+  background: rgba(8,16,30,0.38) !important;
+  border-color: rgba(196,176,140,0.38) !important;
+}
+.page-hero.page-hero-photo h1,
+.page-hero.page-hero-about h1,
+.page-hero.page-hero-photo h1 em,
+.page-hero.page-hero-about h1 em {
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+}
+.page-hero.page-hero-photo h1 em,
+.page-hero.page-hero-about h1 em {
+  color: #d7e6ff !important;
+  -webkit-text-fill-color: #d7e6ff !important;
+}
+.page-hero .report-meta {
+  color: rgba(255,255,255,0.9) !important;
+}
+.page-hero .btn-outline {
+  border-color: rgba(255,255,255,0.42);
+  background: rgba(255,255,255,0.12);
+  color: #fff;
+}
+.page-hero .btn-outline:hover,
+.page-hero .btn-outline:focus-visible {
+  background: rgba(255,255,255,0.22);
+  border-color: rgba(255,255,255,0.7);
+  color: #fff;
+}
+
+.page-hero-approach {
+  background-image: url("/assets/socal/laguna-sunset-palms.jpg") !important;
+  background-image:
+    image-set(url("/assets/socal/laguna-sunset-palms.webp") type("image/webp"), url("/assets/socal/laguna-sunset-palms.jpg") type("image/jpeg")) !important;
+  background-position: center 42% !important;
+}
+.page-hero-partners {
+  background-image: url("/assets/socal/newport-aerial-sunset.jpg") !important;
+  background-image:
+    image-set(url("/assets/socal/newport-aerial-sunset.webp") type("image/webp"), url("/assets/socal/newport-aerial-sunset.jpg") type("image/jpeg")) !important;
+  background-position: center 38% !important;
+}
+.page-hero-network {
+  background-image: url("/assets/socal/corona-del-mar-cliffs.jpg") !important;
+  background-image:
+    image-set(url("/assets/socal/corona-del-mar-cliffs.webp") type("image/webp"), url("/assets/socal/corona-del-mar-cliffs.jpg") type("image/jpeg")) !important;
+  background-position: 62% 40% !important;
+}
+.page-hero-thesis {
+  background-image: url("/assets/socal/laguna-cove-dusk.jpg") !important;
+  background-image:
+    image-set(url("/assets/socal/laguna-cove-dusk.webp") type("image/webp"), url("/assets/socal/laguna-cove-dusk.jpg") type("image/jpeg")) !important;
+  background-position: center 46% !important;
+}
+.page-hero-track-record {
+  background-image: url("/assets/socal/newport-harbor.jpg") !important;
+  background-image:
+    image-set(url("/assets/socal/newport-harbor.webp") type("image/webp"), url("/assets/socal/newport-harbor.jpg") type("image/jpeg")) !important;
+  background-position: center 55% !important;
+}
+.page-hero-access {
+  background-image: url("/assets/socal/newport-waterfront.jpg") !important;
+  background-image:
+    image-set(url("/assets/socal/newport-waterfront.webp") type("image/webp"), url("/assets/socal/newport-waterfront.jpg") type("image/jpeg")) !important;
+  background-position: center 48% !important;
+}
+.page-hero-markets {
+  background-image: url("/assets/socal/laguna-palms-coast.jpg") !important;
+  background-image:
+    image-set(url("/assets/socal/laguna-palms-coast.webp") type("image/webp"), url("/assets/socal/laguna-palms-coast.jpg") type("image/jpeg")) !important;
+  background-position: center 40% !important;
+}
+.page-hero-truestorage {
+  background-image: url("/assets/socal/newport-homes-palms.jpg") !important;
+  background-image:
+    image-set(url("/assets/socal/newport-homes-palms.webp") type("image/webp"), url("/assets/socal/newport-homes-palms.jpg") type("image/jpeg")) !important;
+  background-position: center 58% !important;
+}
+.page-hero-plan {
+  background-image: url("/assets/socal/laguna-coast-aerial.jpg") !important;
+  background-image:
+    image-set(url("/assets/socal/laguna-coast-aerial.webp") type("image/webp"), url("/assets/socal/laguna-coast-aerial.jpg") type("image/jpeg")) !important;
+  background-position: center 52% !important;
+}
+.page-hero-report {
+  background-image: url("/assets/socal/laguna-coast-day.jpg") !important;
+  background-image:
+    image-set(url("/assets/socal/laguna-coast-day.webp") type("image/webp"), url("/assets/socal/laguna-coast-day.jpg") type("image/jpeg")) !important;
+  background-position: center 62% !important;
+}
+.page-hero-privacy {
+  background-image: url("/assets/socal/laguna-palm-street.jpg") !important;
+  background-image:
+    image-set(url("/assets/socal/laguna-palm-street.webp") type("image/webp"), url("/assets/socal/laguna-palm-street.jpg") type("image/jpeg")) !important;
+  background-position: center 36% !important;
+}
+.page-hero-accessibility {
+  background-image: url("/assets/socal/laguna-golden-hour.jpg") !important;
+  background-image:
+    image-set(url("/assets/socal/laguna-golden-hour.webp") type("image/webp"), url("/assets/socal/laguna-golden-hour.jpg") type("image/jpeg")) !important;
+  background-position: center 58% !important;
+}
+.page-hero-404 {
+  background-image: url("/assets/socal/newport-canal-home.jpg") !important;
+  background-image:
+    image-set(url("/assets/socal/newport-canal-home.webp") type("image/webp"), url("/assets/socal/newport-canal-home.jpg") type("image/jpeg")) !important;
+  background-position: center 42% !important;
+}
+.page-hero-about {
+  background-image:
+    linear-gradient(180deg, #0b1628 0%, #102038 100%) !important;
+  padding-bottom: 3.4rem;
+}
+.page-hero-about::before {
+  background:
+    linear-gradient(105deg, rgba(8,14,26,0.9) 0%, rgba(11,22,40,0.78) 52%, rgba(12,28,52,0.55) 100%);
+}
+.about-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(240px, 0.95fr);
+  gap: 2.2rem 2.6rem;
+  align-items: center;
+}
+.page-hero-about h1 {
+  max-width: min(16ch, 100%) !important;
+}
+.about-hero-visual {
+  margin: 0;
+  border-radius: 22px;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.16);
+  box-shadow: 0 24px 60px rgba(0,0,0,0.28);
+  background: #102038;
+}
+.about-hero-visual img {
+  width: 100%;
+  height: min(52vh, 460px);
+  object-fit: cover;
+  object-position: center 42%;
+}
+.deal-page .page-hero h1,
+.deal-page .page-hero p {
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+}
+.deal-page .page-hero p {
+  color: rgba(255,255,255,0.9) !important;
+  -webkit-text-fill-color: rgba(255,255,255,0.9) !important;
+}
+.deal-page .page-hero .hero-chip {
+  background: rgba(255,255,255,0.08);
+  border-color: rgba(196,176,140,0.32);
+  color: #f3eadc;
+}
+.deal-page .page-hero .hero-chip span { display: none; }
+
+@media (max-width: 980px) {
+  .page-hero.page-hero-photo,
+  .page-hero.page-hero-about {
+    background-size: cover !important;
+  }
+  .about-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 1.4rem;
+  }
+  .about-hero-visual img {
+    height: 240px;
+  }
+  .page-hero-about h1 {
+    max-width: none !important;
+  }
+}
+
+/* Soften: no tiny colored status dots */
+.latest-offering-dot,
+.eyebrow-dot,
+.pill-dot,
+.hero-chip span {
+  display: none !important;
 }
