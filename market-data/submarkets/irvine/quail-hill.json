@@ -1,0 +1,375 @@
+{
+  "name": "Quail Hill",
+  "url": "https://propertytrue.com/irvine/quail-hill",
+  "basis": "neighborhood",
+  "neighborhood": {
+    "name": "Quail Hill",
+    "url": "https://propertytrue.com/irvine/quail-hill",
+    "metrics": {
+      "zhvi": {
+        "value": 1421225.9488696659,
+        "as_of": "2026-11-30",
+        "previous_year": 1437445.169241273,
+        "yoy_percent": -1.128,
+        "yoy_difference": -16219.22,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 1434615.8466878224
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 1435003.1178922707
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 1441002.701619328
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 1448319.1199458807
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 1450642.4459452496
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 1447464.6267900057
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 1441605.074161455
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 1437207.2566708867
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 1434907.2236480005
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 1432628.0993406365
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 1426660.4295980164
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 1421225.9488696659
+          }
+        ]
+      },
+      "mlp": {
+        "value": null,
+        "as_of": null,
+        "previous_year": null,
+        "yoy_percent": null,
+        "yoy_difference": null,
+        "history": []
+      },
+      "inventory": {
+        "value": 17,
+        "as_of": "2026-11-30",
+        "previous_year": 12,
+        "yoy_percent": 41.667,
+        "yoy_difference": 5,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 10
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 8
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 9
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 8
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 10
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 11
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 15
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 19
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 21
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 21
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 19
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 17
+          }
+        ]
+      },
+      "sfr": {
+        "value": 2513734.3436230966,
+        "as_of": "2026-11-30",
+        "previous_year": 2465022.6947585796,
+        "yoy_percent": 1.976,
+        "yoy_difference": 48711.649,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 2470954.023676429
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 2479072.1363982926
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 2496351.208482481
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 2519212.8874171074
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 2535710.52200106
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 2534987.626738367
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 2525590.9003837425
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 2520452.5118023963
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 2523600.8015575297
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 2525047.600574492
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 2519521.4636221565
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 2513734.3436230966
+          }
+        ]
+      },
+      "condo": {
+        "value": 1175589.2698299207,
+        "as_of": "2026-11-30",
+        "previous_year": 1197795.8042173432,
+        "yoy_percent": -1.854,
+        "yoy_difference": -22206.534,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 1194926.1352264462
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 1194800.2446294616
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 1199918.4537165537
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 1205704.8040791822
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 1206862.9868635088
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 1202280.1608441977
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 1196045.6095524114
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 1191509.281656205
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 1189150.0704055575
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 1186630.8922953831
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 1181148.4016747572
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 1175589.2698299207
+          }
+        ]
+      }
+    }
+  },
+  "zips": [],
+  "faq": [
+    {
+      "question": "What are Quail Hill home values right now?",
+      "answer": "Zillow's typical home value in Quail Hill, Irvine, was $1,421,226 as of November 30, 2026, down 1.1% from a year earlier."
+    }
+  ],
+  "chart": {
+    "id": "neighborhood-home-values",
+    "type": "line",
+    "title": "Quail Hill typical home value",
+    "x": {
+      "field": "date",
+      "label": "Month end"
+    },
+    "y": {
+      "label": "US dollars"
+    },
+    "data": [
+      {
+        "date": "2025-12-31",
+        "zhvi": 1434615.8466878224
+      },
+      {
+        "date": "2026-01-31",
+        "zhvi": 1435003.1178922707
+      },
+      {
+        "date": "2026-02-28",
+        "zhvi": 1441002.701619328
+      },
+      {
+        "date": "2026-03-31",
+        "zhvi": 1448319.1199458807
+      },
+      {
+        "date": "2026-04-30",
+        "zhvi": 1450642.4459452496
+      },
+      {
+        "date": "2026-05-31",
+        "zhvi": 1447464.6267900057
+      },
+      {
+        "date": "2026-06-30",
+        "zhvi": 1441605.074161455
+      },
+      {
+        "date": "2026-07-31",
+        "zhvi": 1437207.2566708867
+      },
+      {
+        "date": "2026-08-31",
+        "zhvi": 1434907.2236480005
+      },
+      {
+        "date": "2026-09-30",
+        "zhvi": 1432628.0993406365
+      },
+      {
+        "date": "2026-10-31",
+        "zhvi": 1426660.4295980164
+      },
+      {
+        "date": "2026-11-30",
+        "zhvi": 1421225.9488696659
+      }
+    ],
+    "attribution": "Data Provided by Zillow Group."
+  },
+  "report_month": "2026-11",
+  "city": "Irvine",
+  "usage_terms": {
+    "zillow": {
+      "name": "Zillow Research",
+      "url": "https://www.zillow.com/corp/Terms.htm",
+      "status": "allowed_with_attribution",
+      "note": "Zillow describes its downloadable research data as free for public use, consistent with its Terms of Use. The use-of-content terms permit real estate market analysis using aggregate data and display of derivative works, provided every page includes “Data Provided by Zillow Group,” without Zillow logos or any implied relationship."
+    }
+  }
+}

@@ -4375,6 +4375,17 @@ body.is-scrolled .site-header .nav-desktop a:not(.btn):focus-visible {
   background: linear-gradient(180deg, rgba(4,24,59,0.15) 0%, rgba(4,24,59,0.92) 40%, #04183b 100%);
 }
 .audience-card:focus-visible { outline: 3px solid #04183b; outline-offset: 3px; }
+.markets-index a,
+.audience-doors + .container a,
+.page-hero + .container > p a {
+  color: #1a4fbf;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+.market-report-links {
+  line-height: 1.8;
+  color: #1c2430;
+}
 .mobile-menu .nav-group-btn {
   width: 100%;
   min-height: 44px;

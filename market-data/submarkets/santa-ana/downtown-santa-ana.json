@@ -1,0 +1,314 @@
+{
+  "name": "Downtown Santa Ana",
+  "url": "https://propertytrue.com/santaana/downtown-santa-ana",
+  "basis": "neighborhood",
+  "neighborhood": {
+    "name": "Downtown",
+    "url": "https://propertytrue.com/santaana/downtown-santa-ana",
+    "metrics": {
+      "zhvi": {
+        "value": 334489.0428133438,
+        "as_of": "2026-11-30",
+        "previous_year": 345275.5442098494,
+        "yoy_percent": -3.124,
+        "yoy_difference": -10786.501,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 346490.6327075327
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 348434.34284810914
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 349094.0021914729
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 347165.0309586914
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 343899.24853238114
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 341191.82977011026
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 340569.44226045185
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 340679.530209241
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 340870.6486003797
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 339723.88032805175
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 337281.2705276254
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 334489.0428133438
+          }
+        ]
+      },
+      "mlp": {
+        "value": null,
+        "as_of": null,
+        "previous_year": null,
+        "yoy_percent": null,
+        "yoy_difference": null,
+        "history": []
+      },
+      "inventory": {
+        "value": 10,
+        "as_of": "2026-11-30",
+        "previous_year": 7,
+        "yoy_percent": 42.857,
+        "yoy_difference": 3,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 9
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 11
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 10
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 11
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 11
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 11
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 9
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 8
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 8
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 9
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 10
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 10
+          }
+        ]
+      },
+      "sfr": {
+        "value": null,
+        "as_of": null,
+        "previous_year": null,
+        "yoy_percent": null,
+        "yoy_difference": null,
+        "history": []
+      },
+      "condo": {
+        "value": 332552.2766144126,
+        "as_of": "2026-11-30",
+        "previous_year": 343109.5011873748,
+        "yoy_percent": -3.077,
+        "yoy_difference": -10557.225,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 344261.4372922066
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 346202.6144241106
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 346915.6492420634
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 345091.39765625354
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 341919.523246892
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 339299.6597155318
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 338721.60774523485
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 338832.14185984054
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 338979.9014161031
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 337806.99625238567
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 335366.3849950745
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 332552.2766144126
+          }
+        ]
+      }
+    }
+  },
+  "zips": [],
+  "faq": [
+    {
+      "question": "What are Downtown Santa Ana home values right now?",
+      "answer": "Zillow's typical home value in Downtown Santa Ana, Santa Ana, was $334,489 as of November 30, 2026, down 3.1% from a year earlier."
+    }
+  ],
+  "chart": {
+    "id": "neighborhood-home-values",
+    "type": "line",
+    "title": "Downtown Santa Ana typical home value",
+    "x": {
+      "field": "date",
+      "label": "Month end"
+    },
+    "y": {
+      "label": "US dollars"
+    },
+    "data": [
+      {
+        "date": "2025-12-31",
+        "zhvi": 346490.6327075327
+      },
+      {
+        "date": "2026-01-31",
+        "zhvi": 348434.34284810914
+      },
+      {
+        "date": "2026-02-28",
+        "zhvi": 349094.0021914729
+      },
+      {
+        "date": "2026-03-31",
+        "zhvi": 347165.0309586914
+      },
+      {
+        "date": "2026-04-30",
+        "zhvi": 343899.24853238114
+      },
+      {
+        "date": "2026-05-31",
+        "zhvi": 341191.82977011026
+      },
+      {
+        "date": "2026-06-30",
+        "zhvi": 340569.44226045185
+      },
+      {
+        "date": "2026-07-31",
+        "zhvi": 340679.530209241
+      },
+      {
+        "date": "2026-08-31",
+        "zhvi": 340870.6486003797
+      },
+      {
+        "date": "2026-09-30",
+        "zhvi": 339723.88032805175
+      },
+      {
+        "date": "2026-10-31",
+        "zhvi": 337281.2705276254
+      },
+      {
+        "date": "2026-11-30",
+        "zhvi": 334489.0428133438
+      }
+    ],
+    "attribution": "Data Provided by Zillow Group."
+  },
+  "report_month": "2026-11",
+  "city": "Santa Ana",
+  "usage_terms": {
+    "zillow": {
+      "name": "Zillow Research",
+      "url": "https://www.zillow.com/corp/Terms.htm",
+      "status": "allowed_with_attribution",
+      "note": "Zillow describes its downloadable research data as free for public use, consistent with its Terms of Use. The use-of-content terms permit real estate market analysis using aggregate data and display of derivative works, provided every page includes “Data Provided by Zillow Group,” without Zillow logos or any implied relationship."
+    }
+  }
+}

@@ -1,0 +1,75 @@
+.cm-market-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin: 1.2rem 0 1rem;
+}
+.cm-market-metric {
+  background: #fff;
+  border: 1px solid rgba(4, 24, 59, 0.14);
+  padding: 1rem 1.05rem 1.1rem;
+}
+.cm-market-metric h3 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  color: #04183b;
+  font-size: 1.25rem;
+  margin: 0 0 0.45rem;
+  font-weight: 500;
+}
+.cm-market-value {
+  margin: 0;
+  color: #04183b;
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+.cm-market-asof,
+.cm-market-attrib {
+  margin: 0 0 0.85rem;
+  color: #04183b;
+  font-weight: 600;
+  font-size: 0.98rem;
+}
+.cm-market-attrib a,
+.cm-market-sources a,
+.cm-market-chart a,
+#monthly-market-report a {
+  color: #1a4fbf;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+.cm-market-chart {
+  margin: 1rem 0 1.4rem;
+}
+.cm-market-chart svg {
+  width: 100%;
+  height: auto;
+  background: #fff;
+  border: 1px solid rgba(4, 24, 59, 0.14);
+}
+.cm-market-chart figcaption {
+  margin-top: 0.45rem;
+  color: #31405c;
+  font-size: 0.92rem;
+}
+#monthly-market-report {
+  scroll-margin-top: 7.5rem;
+  padding-bottom: 6.5rem;
+}
+#monthly-market-report h2 {
+  margin-top: 1.8rem;
+}
+#monthly-market-report .cm-table-wrap {
+  overflow-x: auto;
+}
+#monthly-market-report table {
+  width: 100%;
+  border-collapse: collapse;
+}
+#monthly-market-report th,
+#monthly-market-report td {
+  text-align: left;
+  padding: 0.55rem 0.6rem;
+  border-bottom: 1px solid rgba(4, 24, 59, 0.14);
+  color: #1c2430;
+  vertical-align: top;
+}

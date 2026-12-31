@@ -55,6 +55,18 @@ Optional: point nameservers to `ns1.vercel-dns.com` / `ns2.vercel-dns.com` inste
    - Optional `www` `CNAME` → `jnase007.github.io`
 5. Wait for HTTPS certificate (can take minutes–hours)
 
+## Monthly market reports
+
+City and neighborhood pages render from `market-data/*-data.json` and `market-data/submarkets/`. The pages use Zillow Research, FHFA HPI, and Census ACS. Redfin, Realtor.com, and C.A.R. data are not used.
+
+Refresh locally:
+
+```bash
+bash scripts/refresh-market-reports.sh
+```
+
+`.github/workflows/market-reports.yml` runs at 16:00 UTC on the 20th of each month. If a source download fails, the previous month's JSON stays in place and the pages are rebuilt from that data. After a successful commit to `main`, Vercel deploys the site and the workflow pings IndexNow for changed sitemap URLs.
+
 ## Search, IndexNow, and Bing
 
 - `robots.txt` allows public pages and the major AI crawlers, and blocks `/admin` and thank-you URLs.

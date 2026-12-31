@@ -1,0 +1,436 @@
+{
+  "name": "The Colony",
+  "url": "https://propertytrue.com/anaheim/the-colony",
+  "basis": "neighborhood",
+  "neighborhood": {
+    "name": "The Colony",
+    "url": "https://propertytrue.com/anaheim/the-colony",
+    "metrics": {
+      "zhvi": {
+        "value": 850279.6670142895,
+        "as_of": "2026-11-30",
+        "previous_year": 837215.2141513121,
+        "yoy_percent": 1.56,
+        "yoy_difference": 13064.453,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 840804.9553749718
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 845052.7912942739
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 847938.5126775441
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 848863.0225956038
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 848462.1372661516
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 849666.9261777789
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 850996.9445421216
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 852473.1275848234
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 853176.9031485881
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 852453.0038653834
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 851046.6668333019
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 850279.6670142895
+          }
+        ]
+      },
+      "mlp": {
+        "value": 878150,
+        "as_of": "2026-11-30",
+        "previous_year": 897333,
+        "yoy_percent": -2.138,
+        "yoy_difference": -19183,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 893667
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 883833
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 872167
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 844167
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 854000
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 879500
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 907800
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 895617
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 887417
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 879117
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 874967
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 878150
+          }
+        ]
+      },
+      "inventory": {
+        "value": 50,
+        "as_of": "2026-11-30",
+        "previous_year": 41,
+        "yoy_percent": 21.951,
+        "yoy_difference": 9,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 38
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 36
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 33
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 33
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 34
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 36
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 36
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 37
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 41
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 45
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 51
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 50
+          }
+        ]
+      },
+      "sfr": {
+        "value": 884051.74277221,
+        "as_of": "2026-11-30",
+        "previous_year": 867337.0428881609,
+        "yoy_percent": 1.927,
+        "yoy_difference": 16714.7,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 871563.3123789852
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 876476.0464051167
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 879871.8200237065
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 881112.5612266028
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 880929.3356666561
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 882272.6525463451
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 883708.944373013
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 885321.028187055
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 886246.9178820984
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 885593.7982221172
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 884383.6650009252
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 884051.74277221
+          }
+        ]
+      },
+      "condo": {
+        "value": 703956.9228736823,
+        "as_of": "2026-11-30",
+        "previous_year": 711742.4637472155,
+        "yoy_percent": -1.094,
+        "yoy_difference": -7785.541,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 713237.2926447309
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 715795.6929915879
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 718041.3422901895
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 719014.826422034
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 717540.1890799621
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 716711.7667117832
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 716140.4967543179
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 715678.4658425985
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 713758.9308138875
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 711122.5929715509
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 707365.6344114632
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 703956.9228736823
+          }
+        ]
+      }
+    }
+  },
+  "zips": [],
+  "faq": [
+    {
+      "question": "What are The Colony home values right now?",
+      "answer": "Zillow's typical home value in The Colony, Anaheim, was $850,280 as of November 30, 2026, up 1.6% from a year earlier."
+    }
+  ],
+  "chart": {
+    "id": "neighborhood-home-values",
+    "type": "line",
+    "title": "The Colony typical home value",
+    "x": {
+      "field": "date",
+      "label": "Month end"
+    },
+    "y": {
+      "label": "US dollars"
+    },
+    "data": [
+      {
+        "date": "2025-12-31",
+        "zhvi": 840804.9553749718
+      },
+      {
+        "date": "2026-01-31",
+        "zhvi": 845052.7912942739
+      },
+      {
+        "date": "2026-02-28",
+        "zhvi": 847938.5126775441
+      },
+      {
+        "date": "2026-03-31",
+        "zhvi": 848863.0225956038
+      },
+      {
+        "date": "2026-04-30",
+        "zhvi": 848462.1372661516
+      },
+      {
+        "date": "2026-05-31",
+        "zhvi": 849666.9261777789
+      },
+      {
+        "date": "2026-06-30",
+        "zhvi": 850996.9445421216
+      },
+      {
+        "date": "2026-07-31",
+        "zhvi": 852473.1275848234
+      },
+      {
+        "date": "2026-08-31",
+        "zhvi": 853176.9031485881
+      },
+      {
+        "date": "2026-09-30",
+        "zhvi": 852453.0038653834
+      },
+      {
+        "date": "2026-10-31",
+        "zhvi": 851046.6668333019
+      },
+      {
+        "date": "2026-11-30",
+        "zhvi": 850279.6670142895
+      }
+    ],
+    "attribution": "Data Provided by Zillow Group."
+  },
+  "report_month": "2026-11",
+  "city": "Anaheim",
+  "usage_terms": {
+    "zillow": {
+      "name": "Zillow Research",
+      "url": "https://www.zillow.com/corp/Terms.htm",
+      "status": "allowed_with_attribution",
+      "note": "Zillow describes its downloadable research data as free for public use, consistent with its Terms of Use. The use-of-content terms permit real estate market analysis using aggregate data and display of derivative works, provided every page includes “Data Provided by Zillow Group,” without Zillow logos or any implied relationship."
+    }
+  }
+}

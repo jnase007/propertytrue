@@ -1,0 +1,314 @@
+{
+  "name": "Seacliff",
+  "url": "https://propertytrue.com/huntingtonbeach/seacliff",
+  "basis": "neighborhood",
+  "neighborhood": {
+    "name": "Seacliff",
+    "url": "https://propertytrue.com/huntingtonbeach/seacliff",
+    "metrics": {
+      "zhvi": {
+        "value": 1896340.5079222776,
+        "as_of": "2026-11-30",
+        "previous_year": 1776647.3207296573,
+        "yoy_percent": 6.737,
+        "yoy_difference": 119693.187,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 1789957.1182141646
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 1799465.567567692
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 1807540.9849609456
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 1812176.6639340557
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 1812134.1406078462
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 1814077.7023609243
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 1818649.7534036601
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 1831977.1934605986
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 1848638.483815714
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 1868368.1616200928
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 1884200.2356245674
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 1896340.5079222776
+          }
+        ]
+      },
+      "mlp": {
+        "value": null,
+        "as_of": null,
+        "previous_year": null,
+        "yoy_percent": null,
+        "yoy_difference": null,
+        "history": []
+      },
+      "inventory": {
+        "value": 8,
+        "as_of": "2026-11-30",
+        "previous_year": null,
+        "yoy_percent": null,
+        "yoy_difference": null,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": null
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": null
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": null
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 5
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 6
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 9
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 10
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 10
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 11
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 11
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 9
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 8
+          }
+        ]
+      },
+      "sfr": {
+        "value": 1999353.8667223295,
+        "as_of": "2026-11-30",
+        "previous_year": 1863418.7790994702,
+        "yoy_percent": 7.295,
+        "yoy_difference": 135935.088,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 1878521.6885521952
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 1888652.202426618
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 1896956.0653054444
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 1901370.394638316
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 1901835.9948667653
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 1904676.1365042739
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 1910497.6567226208
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 1925418.5758407938
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 1943971.7024584974
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 1966075.470693553
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 1984606.8738003268
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 1999353.8667223295
+          }
+        ]
+      },
+      "condo": {
+        "value": null,
+        "as_of": null,
+        "previous_year": null,
+        "yoy_percent": null,
+        "yoy_difference": null,
+        "history": []
+      }
+    }
+  },
+  "zips": [],
+  "faq": [
+    {
+      "question": "What are Seacliff home values right now?",
+      "answer": "Zillow's typical home value in Seacliff, Huntington Beach, was $1,896,341 as of November 30, 2026, up 6.7% from a year earlier."
+    }
+  ],
+  "chart": {
+    "id": "neighborhood-home-values",
+    "type": "line",
+    "title": "Seacliff typical home value",
+    "x": {
+      "field": "date",
+      "label": "Month end"
+    },
+    "y": {
+      "label": "US dollars"
+    },
+    "data": [
+      {
+        "date": "2025-12-31",
+        "zhvi": 1789957.1182141646
+      },
+      {
+        "date": "2026-01-31",
+        "zhvi": 1799465.567567692
+      },
+      {
+        "date": "2026-02-28",
+        "zhvi": 1807540.9849609456
+      },
+      {
+        "date": "2026-03-31",
+        "zhvi": 1812176.6639340557
+      },
+      {
+        "date": "2026-04-30",
+        "zhvi": 1812134.1406078462
+      },
+      {
+        "date": "2026-05-31",
+        "zhvi": 1814077.7023609243
+      },
+      {
+        "date": "2026-06-30",
+        "zhvi": 1818649.7534036601
+      },
+      {
+        "date": "2026-07-31",
+        "zhvi": 1831977.1934605986
+      },
+      {
+        "date": "2026-08-31",
+        "zhvi": 1848638.483815714
+      },
+      {
+        "date": "2026-09-30",
+        "zhvi": 1868368.1616200928
+      },
+      {
+        "date": "2026-10-31",
+        "zhvi": 1884200.2356245674
+      },
+      {
+        "date": "2026-11-30",
+        "zhvi": 1896340.5079222776
+      }
+    ],
+    "attribution": "Data Provided by Zillow Group."
+  },
+  "report_month": "2026-11",
+  "city": "Huntington Beach",
+  "usage_terms": {
+    "zillow": {
+      "name": "Zillow Research",
+      "url": "https://www.zillow.com/corp/Terms.htm",
+      "status": "allowed_with_attribution",
+      "note": "Zillow describes its downloadable research data as free for public use, consistent with its Terms of Use. The use-of-content terms permit real estate market analysis using aggregate data and display of derivative works, provided every page includes “Data Provided by Zillow Group,” without Zillow logos or any implied relationship."
+    }
+  }
+}

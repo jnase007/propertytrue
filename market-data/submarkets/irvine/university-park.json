@@ -1,0 +1,375 @@
+{
+  "name": "University Park",
+  "url": "https://propertytrue.com/irvine/university-park",
+  "basis": "neighborhood",
+  "neighborhood": {
+    "name": "University Park",
+    "url": "https://propertytrue.com/irvine/university-park",
+    "metrics": {
+      "zhvi": {
+        "value": 1421491.7523400395,
+        "as_of": "2026-11-30",
+        "previous_year": 1432962.3938426364,
+        "yoy_percent": -0.8,
+        "yoy_difference": -11470.642,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 1436092.6216479547
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 1438483.1575146588
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 1442142.0408600867
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 1445978.3987352967
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 1447550.1362115422
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 1444301.9028796728
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 1438678.158275282
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 1434476.7337597113
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 1432375.9509852212
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 1429154.2360006021
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 1424318.2175315015
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 1421491.7523400395
+          }
+        ]
+      },
+      "mlp": {
+        "value": null,
+        "as_of": null,
+        "previous_year": null,
+        "yoy_percent": null,
+        "yoy_difference": null,
+        "history": []
+      },
+      "inventory": {
+        "value": 19,
+        "as_of": "2026-11-30",
+        "previous_year": 15,
+        "yoy_percent": 26.667,
+        "yoy_difference": 4,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 12
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 11
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 15
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 19
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 23
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 23
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 25
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 26
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 27
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 25
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 20
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 19
+          }
+        ]
+      },
+      "sfr": {
+        "value": 1440712.053390029,
+        "as_of": "2026-11-30",
+        "previous_year": 1452111.7075374397,
+        "yoy_percent": -0.785,
+        "yoy_difference": -11399.654,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 1454988.6499462237
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 1457033.3459288466
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 1460431.7901027736
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 1464307.4898622762
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 1466165.212330591
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 1463232.7439426926
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 1457885.2217978677
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 1453885.7684755365
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 1451916.6089590471
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 1448629.9321608357
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 1443595.5503529403
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 1440712.053390029
+          }
+        ]
+      },
+      "condo": {
+        "value": 1076604.3789429942,
+        "as_of": "2026-11-30",
+        "previous_year": 1092265.308228741,
+        "yoy_percent": -1.434,
+        "yoy_difference": -15660.929,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 1095744.8368912367
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 1099043.6356583815
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 1106483.8380934373
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 1113268.2464429885
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 1114886.0805943345
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 1109700.5762354808
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 1103302.1600547053
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 1098301.2340092137
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 1094833.3350223207
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 1090220.8484890796
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 1082903.6732162095
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 1076604.3789429942
+          }
+        ]
+      }
+    }
+  },
+  "zips": [],
+  "faq": [
+    {
+      "question": "What are University Park home values right now?",
+      "answer": "Zillow's typical home value in University Park, Irvine, was $1,421,492 as of November 30, 2026, down 0.8% from a year earlier."
+    }
+  ],
+  "chart": {
+    "id": "neighborhood-home-values",
+    "type": "line",
+    "title": "University Park typical home value",
+    "x": {
+      "field": "date",
+      "label": "Month end"
+    },
+    "y": {
+      "label": "US dollars"
+    },
+    "data": [
+      {
+        "date": "2025-12-31",
+        "zhvi": 1436092.6216479547
+      },
+      {
+        "date": "2026-01-31",
+        "zhvi": 1438483.1575146588
+      },
+      {
+        "date": "2026-02-28",
+        "zhvi": 1442142.0408600867
+      },
+      {
+        "date": "2026-03-31",
+        "zhvi": 1445978.3987352967
+      },
+      {
+        "date": "2026-04-30",
+        "zhvi": 1447550.1362115422
+      },
+      {
+        "date": "2026-05-31",
+        "zhvi": 1444301.9028796728
+      },
+      {
+        "date": "2026-06-30",
+        "zhvi": 1438678.158275282
+      },
+      {
+        "date": "2026-07-31",
+        "zhvi": 1434476.7337597113
+      },
+      {
+        "date": "2026-08-31",
+        "zhvi": 1432375.9509852212
+      },
+      {
+        "date": "2026-09-30",
+        "zhvi": 1429154.2360006021
+      },
+      {
+        "date": "2026-10-31",
+        "zhvi": 1424318.2175315015
+      },
+      {
+        "date": "2026-11-30",
+        "zhvi": 1421491.7523400395
+      }
+    ],
+    "attribution": "Data Provided by Zillow Group."
+  },
+  "report_month": "2026-11",
+  "city": "Irvine",
+  "usage_terms": {
+    "zillow": {
+      "name": "Zillow Research",
+      "url": "https://www.zillow.com/corp/Terms.htm",
+      "status": "allowed_with_attribution",
+      "note": "Zillow describes its downloadable research data as free for public use, consistent with its Terms of Use. The use-of-content terms permit real estate market analysis using aggregate data and display of derivative works, provided every page includes “Data Provided by Zillow Group,” without Zillow logos or any implied relationship."
+    }
+  }
+}

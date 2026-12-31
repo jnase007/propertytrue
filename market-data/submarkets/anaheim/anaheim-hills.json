@@ -1,0 +1,436 @@
+{
+  "name": "Anaheim Hills",
+  "url": "https://propertytrue.com/anaheim/anaheim-hills",
+  "basis": "neighborhood",
+  "neighborhood": {
+    "name": "Anaheim Hills",
+    "url": "https://propertytrue.com/anaheim/anaheim-hills",
+    "metrics": {
+      "zhvi": {
+        "value": 1233071.0284455435,
+        "as_of": "2026-11-30",
+        "previous_year": 1207050.5795855662,
+        "yoy_percent": 2.156,
+        "yoy_difference": 26020.449,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 1210724.6310886561
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 1214494.914311284
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 1218262.6410930716
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 1221006.472707363
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 1221453.3835137
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 1221528.2284477449
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 1219628.835848083
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 1219143.537299067
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 1221432.632728468
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 1226081.503286875
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 1230818.7903449095
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 1233071.0284455435
+          }
+        ]
+      },
+      "mlp": {
+        "value": 1199666,
+        "as_of": "2026-11-30",
+        "previous_year": 1180983,
+        "yoy_percent": 1.582,
+        "yoy_difference": 18683,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 1130983
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 1130983
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 1169000
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 1219667
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 1219667
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 1198333
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 1164997
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 1164980
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 1139963
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 1123300
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 1156483
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 1199666
+          }
+        ]
+      },
+      "inventory": {
+        "value": 127,
+        "as_of": "2026-11-30",
+        "previous_year": 109,
+        "yoy_percent": 16.514,
+        "yoy_difference": 18,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 91
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 78
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 74
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 80
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 85
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 94
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 100
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 110
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 119
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 127
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 131
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 127
+          }
+        ]
+      },
+      "sfr": {
+        "value": 1301966.1384901784,
+        "as_of": "2026-11-30",
+        "previous_year": 1273730.302946467,
+        "yoy_percent": 2.217,
+        "yoy_difference": 28235.836,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 1277718.8893880853
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 1281799.8666922587
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 1285750.1851155395
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 1288915.7375302492
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 1289695.0461625375
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 1289947.6538173296
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 1287740.7359763456
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 1287006.374756958
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 1289415.258891803
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 1294542.6241690118
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 1299647.1800955876
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 1301966.1384901784
+          }
+        ]
+      },
+      "condo": {
+        "value": 721466.8634973125,
+        "as_of": "2026-11-30",
+        "previous_year": 724153.9410859002,
+        "yoy_percent": -0.371,
+        "yoy_difference": -2687.078,
+        "history": [
+          {
+            "month": "2025-12",
+            "date": "2025-12-31",
+            "value": 723462.0811744895
+          },
+          {
+            "month": "2026-01",
+            "date": "2026-01-31",
+            "value": 724341.8629885208
+          },
+          {
+            "month": "2026-02",
+            "date": "2026-02-28",
+            "value": 726380.0172542781
+          },
+          {
+            "month": "2026-03",
+            "date": "2026-03-31",
+            "value": 727695.2464785784
+          },
+          {
+            "month": "2026-04",
+            "date": "2026-04-30",
+            "value": 726444.0096682832
+          },
+          {
+            "month": "2026-05",
+            "date": "2026-05-31",
+            "value": 724840.0144362507
+          },
+          {
+            "month": "2026-06",
+            "date": "2026-06-30",
+            "value": 723302.5658914597
+          },
+          {
+            "month": "2026-07",
+            "date": "2026-07-31",
+            "value": 722334.2499915132
+          },
+          {
+            "month": "2026-08",
+            "date": "2026-08-31",
+            "value": 721822.600889664
+          },
+          {
+            "month": "2026-09",
+            "date": "2026-09-30",
+            "value": 722046.7445200648
+          },
+          {
+            "month": "2026-10",
+            "date": "2026-10-31",
+            "value": 721920.7264846005
+          },
+          {
+            "month": "2026-11",
+            "date": "2026-11-30",
+            "value": 721466.8634973125
+          }
+        ]
+      }
+    }
+  },
+  "zips": [],
+  "faq": [
+    {
+      "question": "What are Anaheim Hills home values right now?",
+      "answer": "Zillow's typical home value in Anaheim Hills, Anaheim, was $1,233,071 as of November 30, 2026, up 2.2% from a year earlier."
+    }
+  ],
+  "chart": {
+    "id": "neighborhood-home-values",
+    "type": "line",
+    "title": "Anaheim Hills typical home value",
+    "x": {
+      "field": "date",
+      "label": "Month end"
+    },
+    "y": {
+      "label": "US dollars"
+    },
+    "data": [
+      {
+        "date": "2025-12-31",
+        "zhvi": 1210724.6310886561
+      },
+      {
+        "date": "2026-01-31",
+        "zhvi": 1214494.914311284
+      },
+      {
+        "date": "2026-02-28",
+        "zhvi": 1218262.6410930716
+      },
+      {
+        "date": "2026-03-31",
+        "zhvi": 1221006.472707363
+      },
+      {
+        "date": "2026-04-30",
+        "zhvi": 1221453.3835137
+      },
+      {
+        "date": "2026-05-31",
+        "zhvi": 1221528.2284477449
+      },
+      {
+        "date": "2026-06-30",
+        "zhvi": 1219628.835848083
+      },
+      {
+        "date": "2026-07-31",
+        "zhvi": 1219143.537299067
+      },
+      {
+        "date": "2026-08-31",
+        "zhvi": 1221432.632728468
+      },
+      {
+        "date": "2026-09-30",
+        "zhvi": 1226081.503286875
+      },
+      {
+        "date": "2026-10-31",
+        "zhvi": 1230818.7903449095
+      },
+      {
+        "date": "2026-11-30",
+        "zhvi": 1233071.0284455435
+      }
+    ],
+    "attribution": "Data Provided by Zillow Group."
+  },
+  "report_month": "2026-11",
+  "city": "Anaheim",
+  "usage_terms": {
+    "zillow": {
+      "name": "Zillow Research",
+      "url": "https://www.zillow.com/corp/Terms.htm",
+      "status": "allowed_with_attribution",
+      "note": "Zillow describes its downloadable research data as free for public use, consistent with its Terms of Use. The use-of-content terms permit real estate market analysis using aggregate data and display of derivative works, provided every page includes “Data Provided by Zillow Group,” without Zillow logos or any implied relationship."
+    }
+  }
+}
