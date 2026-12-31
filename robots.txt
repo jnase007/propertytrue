@@ -2,6 +2,8 @@ User-agent: *
 Allow: /
 Disallow: /admin
 Disallow: /admin/
+Disallow: /admin/plans
+Disallow: /api/admin-plans
 Disallow: /thank-you
 Disallow: /thank-you.html
 
@@ -9,6 +11,8 @@ User-agent: GPTBot
 Allow: /
 Disallow: /admin
 Disallow: /admin/
+Disallow: /admin/plans
+Disallow: /api/admin-plans
 Disallow: /thank-you
 Disallow: /thank-you.html
 
@@ -16,6 +20,8 @@ User-agent: OAI-SearchBot
 Allow: /
 Disallow: /admin
 Disallow: /admin/
+Disallow: /admin/plans
+Disallow: /api/admin-plans
 Disallow: /thank-you
 Disallow: /thank-you.html
 
@@ -23,6 +29,8 @@ User-agent: ChatGPT-User
 Allow: /
 Disallow: /admin
 Disallow: /admin/
+Disallow: /admin/plans
+Disallow: /api/admin-plans
 Disallow: /thank-you
 Disallow: /thank-you.html
 
@@ -30,6 +38,8 @@ User-agent: PerplexityBot
 Allow: /
 Disallow: /admin
 Disallow: /admin/
+Disallow: /admin/plans
+Disallow: /api/admin-plans
 Disallow: /thank-you
 Disallow: /thank-you.html
 
@@ -37,6 +47,8 @@ User-agent: ClaudeBot
 Allow: /
 Disallow: /admin
 Disallow: /admin/
+Disallow: /admin/plans
+Disallow: /api/admin-plans
 Disallow: /thank-you
 Disallow: /thank-you.html
 
@@ -44,6 +56,8 @@ User-agent: Google-Extended
 Allow: /
 Disallow: /admin
 Disallow: /admin/
+Disallow: /admin/plans
+Disallow: /api/admin-plans
 Disallow: /thank-you
 Disallow: /thank-you.html
 
@@ -51,6 +65,8 @@ User-agent: Bingbot
 Allow: /
 Disallow: /admin
 Disallow: /admin/
+Disallow: /admin/plans
+Disallow: /api/admin-plans
 Disallow: /thank-you
 Disallow: /thank-you.html
 
