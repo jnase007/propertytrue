@@ -44,7 +44,9 @@ function mapPath(pathname) {
     pathname === "/costamesa/costamesa.css" ||
     pathname === "/costamesa/costamesa.js" ||
     pathname === "/costamesa/retention.css" ||
-    pathname === "/costamesa/retention.js"
+    pathname === "/costamesa/retention.js" ||
+    pathname === "/costamesa/market-report.css" ||
+    pathname === "/costamesa/market-report.js"
   ) {
     return pathname;
   }
