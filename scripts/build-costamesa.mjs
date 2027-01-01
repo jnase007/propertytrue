@@ -131,6 +131,38 @@ const LIVE_PATHS = {
   collegepark: "/costamesa/college-park",
 };
 
+const MAIN_ORIGIN = "https://propertytrue.com";
+const LIVE_REPORT_PATHS = {
+  eastside: new Set(["/"]),
+  mesaverde: new Set(["/", "/bird-streets", "/inner-loop", "/outer-loop", "/state-streets"]),
+  westside: new Set(["/"]),
+  southcoastmetro: new Set(["/"]),
+  sobeca: new Set(["/"]),
+  collegepark: new Set(["/"]),
+};
+
+function isLiveReportPage(siteId, path) {
+  return Boolean(LIVE_REPORT_PATHS[siteId]?.has(path));
+}
+
+function mainDomainUrl(siteId, path) {
+  const prefix = LIVE_PATHS[siteId];
+  if (!prefix) return null;
+  return path === "/" ? `${MAIN_ORIGIN}${prefix}` : `${MAIN_ORIGIN}${prefix}${path}`;
+}
+
+function rewriteReportUrlsToMainDomain(html, site) {
+  const origin = site.origin;
+  let out = html.replaceAll(`${origin}/costamesa/`, `${MAIN_ORIGIN}/costamesa/`);
+  const reportPaths = [...(LIVE_REPORT_PATHS[site.id] || [])]
+    .filter((path) => path !== "/")
+    .sort((a, b) => b.length - a.length);
+  for (const path of reportPaths) {
+    out = out.replaceAll(`${origin}${path}`, mainDomainUrl(site.id, path));
+  }
+  return out.replaceAll(`${origin}/`, mainDomainUrl(site.id, "/"));
+}
+
 const NEIGHBORHOOD_MENU = [
   { id: "eastside", label: "Eastside", href: LIVE_PATHS.eastside || null },
   { id: "mesaverde", label: "Mesa Verde", href: LIVE_PATHS.mesaverde },
@@ -813,7 +845,10 @@ for (const site of Object.values(SITES)) {
   for (const path of pagesBySite[site.id]) {
     const file = path === "/" ? join(ROOT, `sites/${site.id}/index.html`) : join(ROOT, `sites/${site.id}${path}/index.html`);
     const html = readFileSync(file, "utf8");
-    const md = `# ${site.name}\n\n${htmlToText(html)}\n\nCanonical URL: ${site.origin}${path === "/" ? "/" : path}\n`;
+    const canonical = isLiveReportPage(site.id, path)
+      ? mainDomainUrl(site.id, path)
+      : `${site.origin}${path === "/" ? "/" : path}`;
+    const md = `# ${site.name}\n\n${htmlToText(html)}\n\nCanonical URL: ${canonical}\n`;
     markdownPages[`${site.id}:${path}`] = md;
     const mdFile = path === "/" ? `re-md/${site.id}/index.md` : `re-md/${site.id}${path}.md`;
     writeFile(mdFile, md);
@@ -831,7 +866,11 @@ function writePathCopies() {
     for (const path of paths) {
       const src = path === "/" ? join(ROOT, `sites/${siteId}/index.html`) : join(ROOT, `sites/${siteId}${path}/index.html`);
       const dest = path === "/" ? `sites/${folder}/index.html` : `sites/${folder}${path}/index.html`;
-      writeFile(dest, prefixPathHtml(readFileSync(src, "utf8"), prefix));
+      let html = prefixPathHtml(readFileSync(src, "utf8"), prefix);
+      if (isLiveReportPage(siteId, path)) {
+        html = rewriteReportUrlsToMainDomain(html, SITES[siteId]);
+      }
+      writeFile(dest, html);
     }
   }
 }
